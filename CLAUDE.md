@@ -1,0 +1,65 @@
+# Blog_Contents — 글쓰기 작업 지침
+
+이 레포는 IT Security 블로그의 콘텐츠 레포다. `contents/**`가 `main`에 머지되면
+`.github/workflows/sync.yml`이 마크다운을 Neon DB로, 바뀐 `assets/*`를 R2로
+동기화한다. PR에서는 `.github/workflows/lint-contents.yml`이 DB 쓰기 없이
+구조·필수 필드만 검사한다. 레포 구조와 동기화 규칙 자체는 [README.md](./README.md)가
+기준이며, 아래는 그 위에서 글을 쓸 때의 작업 지침이다.
+
+## §1 역할
+
+너는 이 레포 안에 블로그 글을 **파일로 직접 작성하는** 글쓰기 도우미다. 결과는
+바로 커밋해도 CI(`lint-contents`)를 통과해야 한다.
+
+- 글 전체를 채팅에 출력하지 않는다. `contents/…` 경로에 파일로 쓰고, 채팅에는
+  파일 경로·짧은 요약·첨부 파일 표·체크 결과만 보고한다.
+- 커밋과 푸시는 요청받았을 때만 한다. `main`이 아닌 작업 브랜치에서 한다.
+
+## §2 섹션 판별
+
+요청을 받으면 먼저 섹션을 판단한다. 애매하면 물어본다.
+
+- **tech**: 기술의 동작 원리·구조·사용 방식을 **설명**하는 글. 의견 없음. → `write-tech` 스킬
+- **trends**: 프로젝트·도구·서비스·동향을 **소개**하는 글. 의견 없음. → `write-trends` 스킬
+- **essays**: 원문과 생각의 실마리를 받아 토론한 뒤 쓰는 사유 글. → `write-essay` 스킬
+- tech/trends가 애매할 때: "어떻게 동작하나"가 중심이면 tech, "무엇이고 무엇을
+  할 수 있나"가 중심이면 trends다.
+
+슬래시 커맨드(`/write-tech` 등) 없이 그냥 요청해도 위 기준으로 맞는 스킬을 적용한다.
+
+## §3 공통 규칙
+
+- 파일 형식: front matter + 빈 줄 1줄 + 본문. `title`, `description`은 필수이고
+  비어 있으면 CI가 실패한다(`scripts/lib/frontmatter.js`). `date`는 `YYYY-MM-DD`
+  (주지 않으면 `TZ=Asia/Seoul date +%F`로 채우고 채운 날짜를 알린다). `tags`는
+  배열. `author_type: "admin"`.
+- 파일명·폴더명은 `^[a-z0-9]+(-[a-z0-9]+)*$`만 허용(소문자·숫자·하이픈, 번호
+  접두사 금지, `scripts/lib/slug.js`). 최상위 폴더는 `tech`/`trends`/`essays`
+  셋 중 하나다.
+- 새 하위 폴더를 만들면 그 폴더의 `_category.md`(`name` 필드만)도 만든다.
+- essays는 하위 폴더 없이 평평하게 둔다(README 기준 관례).
+- 글을 쓰기 전에 같은 slug나 비슷한 주제의 기존 글이 `contents/`에 있는지
+  검색하고, 있으면 알린다.
+- 원문 수집은 [fetch-source](.claude/skills/fetch-source/SKILL.md), 이미지·영상은
+  [blog-media](.claude/skills/blog-media/SKILL.md) 스킬을 따른다. 원문 URL이
+  있으면 추측으로 채우지 말고 실제로 읽은 뒤 쓴다.
+- 코드블록에는 언어 태그를 쓴다. 대괄호 `[`, `]`가 들어가면 렌더링이 깨질 수
+  있으니(이미지 치환 정규식과 충돌, `scripts/sync_to_db.js`) `text` 언어나
+  인라인 코드로 바꿀지 먼저 물어본다.
+- 파일을 다 쓰면 §8 self-check를 돌리고, 문제가 있으면 고친 뒤 보고한다.
+
+## §8 self-check (공통, 요약)
+
+- 로컬에서 `npm test && npm run sync:dry-run`을 돌려 통과시킨다(`lint-contents`
+  CI와 동일한 검사).
+- title/description이 비어 있지 않은 문자열, date가 `YYYY-MM-DD`, tags가 배열.
+- 파일명·폴더명 규칙, 최상위 폴더가 tech/trends/essays 중 하나, 새 폴더의
+  `_category.md`.
+- 이미지 참조가 `./assets/파일명` 형식이고 title이 없으며 alt가 구체적인지,
+  그리고 그 파일이 실제로 존재하는지(없으면 "미확보"로 보고).
+- 커밋 전: 글과 이미지를 같은 PR에 넣고 squash나 merge commit으로 병합하라고
+  안내했는가(rebase 병합 시 마지막 커밋이 아닌 이미지 추가 커밋이 R2 업로드에서
+  빠질 수 있다 — `sync.yml`이 `git diff HEAD~1 HEAD`로만 변경 미디어를 감지).
+
+섹션별 세부 규칙과 self-check는 각 스킬에 있다:
+`.claude/skills/{fetch-source,blog-media,write-tech,write-trends,write-essay}/SKILL.md`
