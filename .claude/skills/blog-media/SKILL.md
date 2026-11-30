@@ -81,10 +81,10 @@ description: Use when a Blog_Contents post (tech/trends/essays) needs an image, 
   `git diff HEAD~1 HEAD`로 변경된 미디어를 감지해 R2에 올리고, 동기화 때 본문
   주소가 바뀐다. `lint-contents`는 **파일 존재 여부를 검사하지 않으므로**,
   본문의 모든 `./assets/…`가 실제 파일과 일치하는지 직접 확인한다.
-- 이미지를 추가한 커밋이 PR의 마지막 커밋이 아니면(rebase 병합처럼 여러
-  커밋이 그대로 push되는 경우) `git diff HEAD~1 HEAD`가 앞선 커밋의 변경을
-  놓쳐 업로드에서 빠질 수 있다. 글과 이미지를 같은 PR에 넣고 squash나 merge
-  commit으로 병합하라고 안내한다.
+- 이 레포는 `main`에 직접 push한다. 한 번에 여러 커밋을 push하면
+  `git diff HEAD~1 HEAD`가 마지막 커밋만 보므로, 앞선 커밋에서 추가한 이미지는
+  업로드에서 빠진다. 글과 이미지는 한 커밋에 넣고, 이미지가 든 커밋이 여러
+  개면 하나씩 push한다.
 
 ## 4. 유튜브 영상과 참고 링크
 

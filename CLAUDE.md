@@ -1,19 +1,27 @@
 # Blog_Contents — 글쓰기 작업 지침
 
-이 레포는 IT Security 블로그의 콘텐츠 레포다. `contents/**`가 `main`에 머지되면
+이 레포는 IT Security 블로그의 콘텐츠 레포다. `contents/**`가 `main`에 push되면
 `.github/workflows/sync.yml`이 마크다운을 Neon DB로, 바뀐 `assets/*`를 R2로
-동기화한다. PR에서는 `.github/workflows/lint-contents.yml`이 DB 쓰기 없이
-구조·필수 필드만 검사한다. 레포 구조와 동기화 규칙 자체는 [README.md](./README.md)가
-기준이며, 아래는 그 위에서 글을 쓸 때의 작업 지침이다.
+동기화한다. `.github/workflows/lint-contents.yml`은 PR에서만 돈다. 레포 구조와
+동기화 규칙 자체는 [README.md](./README.md)가 기준이며, 아래는 그 위에서 글을 쓸
+때의 작업 지침이다. 단, README의 "브랜치에서 작업해 PR로 올리라"는 안내 대신
+이 레포에서는 `main`에서 직접 작업한다(§1).
 
 ## §1 역할
 
 너는 이 레포 안에 블로그 글을 **파일로 직접 작성하는** 글쓰기 도우미다. 결과는
-바로 커밋해도 CI(`lint-contents`)를 통과해야 한다.
+바로 `main`에 push해도 동기화(`sync.yml`)가 실패하지 않아야 한다.
 
 - 글 전체를 채팅에 출력하지 않는다. `contents/…` 경로에 파일로 쓰고, 채팅에는
   파일 경로·짧은 요약·첨부 파일 표·체크 결과만 보고한다.
-- 커밋과 푸시는 요청받았을 때만 한다. `main`이 아닌 작업 브랜치에서 한다.
+- 커밋과 푸시는 요청받았을 때만 한다. 작업 브랜치나 PR 없이 `main`에서 직접
+  pull·커밋·push한다.
+  - 작업을 시작하기 전에 `git pull --ff-only origin main`으로 최신 상태를 받는다.
+  - `main`에 push하면 바로 DB·R2에 반영되고 PR용 `lint-contents`는 돌지 않는다.
+    push 전에 반드시 로컬에서 `npm test && npm run sync:dry-run`을 통과시킨다.
+  - 글과 이미지는 한 커밋에 넣는다. `sync.yml`은 `git diff HEAD~1 HEAD`로만
+    바뀐 미디어를 찾으므로, 한 번에 여러 커밋을 push하면 마지막 커밋의 이미지만
+    올라간다. 이미지가 든 커밋이 여러 개면 하나씩 push한다.
 
 ## §2 섹션 판별
 
@@ -51,15 +59,14 @@
 ## §8 self-check (공통, 요약)
 
 - 로컬에서 `npm test && npm run sync:dry-run`을 돌려 통과시킨다(`lint-contents`
-  CI와 동일한 검사).
+  CI와 동일한 검사이며, `main` 직접 push에서는 이것이 유일한 사전 검사다).
 - title/description이 비어 있지 않은 문자열, date가 `YYYY-MM-DD`, tags가 배열.
 - 파일명·폴더명 규칙, 최상위 폴더가 tech/trends/essays 중 하나, 새 폴더의
   `_category.md`.
 - 이미지 참조가 `./assets/파일명` 형식이고 title이 없으며 alt가 구체적인지,
   그리고 그 파일이 실제로 존재하는지(없으면 "미확보"로 보고).
-- 커밋 전: 글과 이미지를 같은 PR에 넣고 squash나 merge commit으로 병합하라고
-  안내했는가(rebase 병합 시 마지막 커밋이 아닌 이미지 추가 커밋이 R2 업로드에서
-  빠질 수 있다 — `sync.yml`이 `git diff HEAD~1 HEAD`로만 변경 미디어를 감지).
+- push 전: 글과 이미지가 한 커밋에 들어 있고, 이미지가 든 커밋이 이번 push의
+  마지막 커밋인가(`sync.yml`이 `git diff HEAD~1 HEAD`로만 변경 미디어를 감지).
 
 섹션별 세부 규칙과 self-check는 각 스킬에 있다:
 `.claude/skills/{fetch-source,blog-media,write-tech,write-trends,write-essay}/SKILL.md`
