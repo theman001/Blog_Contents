@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="675" fill="#f8fafc"/>
+  <text x="600" y="50" text-anchor="middle" font-size="30" font-weight="700" fill="#0f172a">하네스가 컨텍스트 창을 관리하는 네 가지 방법</text>
+
+  <text x="40" y="98" font-size="20" font-weight="700" fill="#1d4ed8">① 압축: 오래된 턴은 요약하고 최근 턴은 원문으로 남긴다</text>
+
+  <text x="40" y="150" font-size="17" font-weight="700" fill="#0f172a">압축 전</text>
+  <rect x="150" y="118" width="100" height="50" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+  <text x="200" y="149" text-anchor="middle" font-size="15" fill="#0f172a">초기</text>
+  <rect x="250" y="118" width="760" height="50" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="630" y="149" text-anchor="middle" font-size="16" fill="#0f172a">대화 기록: 턴 1 ~ 40</text>
+  <rect x="1010" y="118" width="150" height="50" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 5"/>
+  <line x1="1010" y1="110" x2="1010" y2="176" stroke="#dc2626" stroke-width="3"/>
+  <text x="1085" y="149" text-anchor="middle" font-size="15" fill="#b91c1c">임계값 도달</text>
+
+  <line x1="600" y1="172" x2="600" y2="204" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="616" y="194" font-size="15" fill="#475569">턴 1~38을 LLM으로 요약</text>
+
+  <text x="40" y="242" font-size="17" font-weight="700" fill="#0f172a">압축 후</text>
+  <rect x="150" y="210" width="100" height="50" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+  <text x="200" y="241" text-anchor="middle" font-size="15" fill="#0f172a">초기</text>
+  <rect x="250" y="210" width="230" height="50" fill="#dcfce7" stroke="#059669" stroke-width="2"/>
+  <text x="365" y="241" text-anchor="middle" font-size="16" fill="#0f172a">턴 1~38 요약</text>
+  <rect x="480" y="210" width="200" height="50" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="580" y="241" text-anchor="middle" font-size="16" fill="#0f172a">턴 39~40 원문</text>
+  <rect x="680" y="210" width="480" height="50" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="920" y="241" text-anchor="middle" font-size="16" fill="#475569">다시 확보된 공간</text>
+
+  <text x="40" y="294" font-size="15" fill="#475569">초기 = 첫 턴부터 들어가는 시스템 프롬프트·작업 공간 파일·도구 스키마. 길이 비율은 개념도다.</text>
+  <text x="40" y="320" font-size="15" fill="#475569">Pi는 200k 창에서 184k에 압축하고 최근 20k를 남긴다. OpenClaw는 압축 직전에 중요한 내용을 파일로 먼저 기록한다.</text>
+
+  <g font-size="17" fill="#0f172a">
+    <rect x="40" y="345" width="355" height="300" rx="14" fill="#fff7ed" stroke="#ea580c" stroke-width="2.5"/>
+    <text x="62" y="385" font-size="19" font-weight="700" fill="#c2410c">② 출력 잘라내기 (Pi)</text>
+    <text x="62" y="425">pytest 로그 15,000줄</text>
+    <text x="62" y="459">→ 전체는 디스크에 저장</text>
+    <text x="62" y="493">→ 마지막 2,000줄과 파일 경로만</text>
+    <text x="62" y="527">    프롬프트에 넣는다</text>
+    <text x="62" y="573" fill="#475569">더 필요하면 모델이</text>
+    <text x="62" y="603" fill="#475569">저장된 파일을 검색한다</text>
+
+    <rect x="422" y="345" width="355" height="300" rx="14" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2.5"/>
+    <text x="444" y="385" font-size="19" font-weight="700" fill="#6d28d9">③ 서브에이전트 격리 (OpenCode)</text>
+    <text x="444" y="425">read · grep · glob 탐색을</text>
+    <text x="444" y="459">읽기 전용 서브에이전트가 수행</text>
+    <text x="444" y="493">25개 파일, 약 40k 토큰 사용</text>
+    <text x="444" y="527">→ 메인 에이전트에는</text>
+    <text x="444" y="561">    약 200 토큰 요약만 반환</text>
+    <text x="444" y="603" fill="#475569">탐색 기록은 버려진다</text>
+
+    <rect x="805" y="345" width="355" height="300" rx="14" fill="#ecfdf5" stroke="#059669" stroke-width="2.5"/>
+    <text x="827" y="385" font-size="19" font-weight="700" fill="#047857">④ 지연 로딩 (Hermes 스킬)</text>
+    <text x="827" y="425">첫 턴에는 스킬 이름과 설명</text>
+    <text x="827" y="459">(YAML 헤더)만 넣는다</text>
+    <text x="827" y="493">필요할 때 skill_view로</text>
+    <text x="827" y="527">본문 전체를 불러온다</text>
+    <text x="827" y="573" fill="#475569">예: 목록 약 30 토큰,</text>
+    <text x="827" y="603" fill="#475569">본문 약 1,200 토큰</text>
+  </g>
+</svg>

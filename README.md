@@ -2,9 +2,24 @@
 
 IT Security Blog의 콘텐츠 레포입니다. `contents/**` 가 `main` 에 push 되면
 `.github/workflows/sync.yml` 이 돌아가 마크다운을 Neon DB(`reports`/`categories`)에
-동기화하고, 변경된 `assets/*` 를 R2에 업로드합니다. `main` 에 직접 커밋/push 하지
-말고 브랜치에서 작업해 PR로 올리세요 — PR에는 `.github/workflows/lint-contents.yml`
-이 DB 쓰기 없이 구조/필수 필드를 검사합니다.
+동기화하고, 변경된 `assets/*` 를 R2에 업로드합니다.
+
+## 작업 방식
+
+브랜치나 PR 없이 `main` 에서 직접 pull/커밋/push 합니다.
+
+```bash
+git pull --ff-only origin main        # 작업 전 최신화
+npm test && npm run sync:dry-run      # push 전 필수 확인
+git push origin main
+```
+
+- `main` 에 push하면 바로 DB·R2에 반영됩니다. `.github/workflows/lint-contents.yml`
+  은 PR에서만 돌기 때문에 직접 push에는 적용되지 않습니다. push 전에 로컬에서
+  `npm test && npm run sync:dry-run` 을 반드시 통과시키세요.
+- 글과 이미지는 한 커밋에 넣으세요. `sync.yml` 은 `git diff HEAD~1 HEAD` 로만
+  바뀐 미디어를 찾으므로, 여러 커밋을 한 번에 push하면 마지막 커밋의 이미지만
+  업로드됩니다. 이미지가 든 커밋이 여러 개면 하나씩 push하세요.
 
 ## 디렉터리 구조
 
@@ -75,7 +90,7 @@ npm run sync:dry-run  # 파일만 읽어 upsert/delete 될 내용을 출력, DB�
 
 `DATABASE_URL` 환경변수가 설정돼 있으면 dry-run이 현재 DB와 비교해 삭제될
 slug까지 보여줍니다(SELECT만 수행, 쓰기 없음). 설정돼 있지 않으면 파일 기준
-upsert 목록만 보여줍니다 — PR의 `lint-contents.yml` 이 바로 이 모드로 돕니다.
+upsert 목록만 보여줍니다(PR이 열리면 `lint-contents.yml` 이 이 모드로 돕니다).
 
 ## 안전장치
 

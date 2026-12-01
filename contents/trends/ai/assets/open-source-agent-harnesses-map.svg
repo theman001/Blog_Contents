@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="sans-serif">
+  <rect width="1200" height="675" fill="#f8fafc"/>
+  <text x="600" y="50" text-anchor="middle" font-size="30" font-weight="700" fill="#0f172a">오픈소스 에이전트 하네스 4종 한눈에 보기</text>
+
+  <g font-size="16" fill="#0f172a">
+    <rect x="40" y="80" width="265" height="370" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="2.5"/>
+    <text x="60" y="122" font-size="26" font-weight="700" fill="#1d4ed8">Pi</text>
+    <text x="60" y="150" font-size="15" fill="#475569">TypeScript · earendil-works</text>
+    <text x="60" y="190" font-size="18" font-weight="700" fill="#1d4ed8">최소 구성 터미널 하네스</text>
+    <line x1="60" y1="208" x2="285" y2="208" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="60" y="240">• 기본 도구 4개</text>
+    <text x="60" y="272">• JSONL 세션 트리·분기</text>
+    <text x="60" y="304">• 실행 중 지시 끼워 넣기</text>
+    <text x="60" y="336">• 확장·스킬·패키지로 조립</text>
+    <line x1="60" y1="360" x2="285" y2="360" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="60" y="390">코어 116K줄 · 전체 176K줄</text>
+    <text x="60" y="420">첫 턴 약 1.4k 토큰</text>
+
+    <rect x="325" y="80" width="265" height="370" rx="14" fill="#ffffff" stroke="#7c3aed" stroke-width="2.5"/>
+    <text x="345" y="122" font-size="26" font-weight="700" fill="#6d28d9">OpenCode</text>
+    <text x="345" y="150" font-size="15" fill="#475569">TypeScript · anomalyco</text>
+    <text x="345" y="190" font-size="18" font-weight="700" fill="#6d28d9">클라이언트·서버 구조</text>
+    <line x1="345" y1="208" x2="570" y2="208" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="345" y="240">• HTTP 서버 + SQLite 세션</text>
+    <text x="345" y="272">• 터미널·데스크톱·웹 공유</text>
+    <text x="345" y="304">• Plan / Build 모드 전환</text>
+    <text x="345" y="336">• Code Mode·서브에이전트</text>
+    <line x1="345" y1="360" x2="570" y2="360" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="345" y="390">코어 115K줄 · 전체 385K줄</text>
+    <text x="345" y="420">첫 턴 약 5.4k 토큰</text>
+
+    <rect x="610" y="80" width="265" height="370" rx="14" fill="#ffffff" stroke="#059669" stroke-width="2.5"/>
+    <text x="630" y="122" font-size="26" font-weight="700" fill="#047857">Hermes Agent</text>
+    <text x="630" y="150" font-size="15" fill="#475569">Python · Nous Research</text>
+    <text x="630" y="190" font-size="18" font-weight="700" fill="#047857">스스로 학습하는 비서</text>
+    <line x1="630" y1="208" x2="855" y2="208" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="630" y="240">• 채팅 게이트웨이</text>
+    <text x="630" y="272">• MEMORY.md·USER.md</text>
+    <text x="630" y="304">• 작업 후 스킬 자동 생성</text>
+    <text x="630" y="336">• 병렬 서브에이전트·cron</text>
+    <line x1="630" y1="360" x2="855" y2="360" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="630" y="390">코어 344K줄 · 전체 1.3M줄</text>
+    <text x="630" y="420">첫 턴 약 13.9k 토큰</text>
+
+    <rect x="895" y="80" width="265" height="370" rx="14" fill="#ffffff" stroke="#ea580c" stroke-width="2.5"/>
+    <text x="915" y="122" font-size="26" font-weight="700" fill="#c2410c">OpenClaw</text>
+    <text x="915" y="150" font-size="15" fill="#475569">TypeScript · OpenClaw 재단</text>
+    <text x="915" y="190" font-size="17" font-weight="700" fill="#c2410c">상시 실행 개인 게이트웨이</text>
+    <line x1="915" y1="208" x2="1140" y2="208" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="915" y="240">• 20개 이상 채팅 채널</text>
+    <text x="915" y="272">• 30분 하트비트</text>
+    <text x="915" y="304">• 하이브리드 메모리 검색</text>
+    <text x="915" y="336">• 야간 메모리 정리(드리밍)</text>
+    <line x1="915" y1="360" x2="1140" y2="360" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="915" y="390">코어 1.6M줄 · 전체 4.9M줄</text>
+    <text x="915" y="420">첫 턴 약 14.2k 토큰</text>
+  </g>
+
+  <rect x="40" y="470" width="1120" height="56" rx="12" fill="#e0f2fe" stroke="#0284c7" stroke-width="2.5"/>
+  <text x="60" y="505" font-size="19" font-weight="700" fill="#0369a1">코딩 코어</text>
+  <text x="200" y="505" font-size="17" fill="#0f172a">코드 읽기·편집·실행, 컨텍스트 압축, 세션 저장 — 네 하네스 공통</text>
+
+  <rect x="40" y="540" width="550" height="56" rx="12" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="315" y="575" text-anchor="middle" font-size="16" fill="#64748b">개인 비서 계층 없음 (코딩 중심)</text>
+  <rect x="610" y="540" width="550" height="56" rx="12" fill="#fce7f3" stroke="#db2777" stroke-width="2.5"/>
+  <text x="630" y="575" font-size="19" font-weight="700" fill="#be185d">개인 비서 계층</text>
+  <text x="790" y="575" font-size="17" fill="#0f172a">채팅 연결·개인 메모리·예약 실행</text>
+
+  <text x="600" y="636" text-anchor="middle" font-size="14" fill="#64748b">원문 스냅샷 기준: Pi v1.2.0 · OpenCode v2.0.29 · Hermes 0e427d7 · OpenClaw v2026.10.3 / 줄 수는 테스트·문서·예제·생성 코드 제외</text>
+</svg>

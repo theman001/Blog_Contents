@@ -4,8 +4,8 @@
 `.github/workflows/sync.yml`이 마크다운을 Neon DB로, 바뀐 `assets/*`를 R2로
 동기화한다. `.github/workflows/lint-contents.yml`은 PR에서만 돈다. 레포 구조와
 동기화 규칙 자체는 [README.md](./README.md)가 기준이며, 아래는 그 위에서 글을 쓸
-때의 작업 지침이다. 단, README의 "브랜치에서 작업해 PR로 올리라"는 안내 대신
-이 레포에서는 `main`에서 직접 작업한다(§1).
+때의 작업 지침이다. 브랜치나 PR 없이 `main`에서 직접 작업한다(§1, README "작업
+방식").
 
 ## §1 역할
 
