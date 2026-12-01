@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="560" fill="#f8fafc"/>
+  <text x="600" y="50" text-anchor="middle" font-size="30" font-weight="700" fill="#0f172a">복습 방식: 다시 읽기와 인출 연습</text>
+  <line x1="580" y1="85" x2="580" y2="530" stroke="#cbd5e1" stroke-width="2"/>
+
+  <!-- 왼쪽: 다시 읽기 -->
+  <text x="300" y="105" text-anchor="middle" font-size="22" font-weight="700" fill="#475569">다시 읽기·다시 베끼기</text>
+  <g font-size="17" fill="#0f172a" text-anchor="middle">
+    <rect x="150" y="130" width="300" height="80" rx="12" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+    <text x="300" y="177" font-weight="700" fill="#334155">노트</text>
+
+    <rect x="150" y="240" width="300" height="80" rx="12" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+    <text x="300" y="274">눈으로 따라 읽기</text>
+    <text x="300" y="300">그대로 옮겨 쓰기</text>
+
+    <rect x="150" y="350" width="300" height="80" rx="12" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+    <text x="300" y="397" font-weight="700" fill="#334155">배우고 있다는 느낌</text>
+  </g>
+  <g stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)">
+    <line x1="300" y1="212" x2="300" y2="236"/>
+    <line x1="300" y1="322" x2="300" y2="346"/>
+  </g>
+  <g font-size="17" fill="#475569" text-anchor="middle">
+    <text x="300" y="475">꺼내는 과정이 없어 정신적 노력이 적다</text>
+    <text x="300" y="505">아는 것과 모르는 것이 드러나지 않는다</text>
+  </g>
+
+  <!-- 오른쪽: 인출 연습 -->
+  <text x="880" y="105" text-anchor="middle" font-size="22" font-weight="700" fill="#047857">인출 연습</text>
+  <g font-size="15" fill="#0f172a" text-anchor="middle">
+    <rect x="630" y="135" width="220" height="86" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2.5"/>
+    <text x="740" y="170" font-size="18" font-weight="700" fill="#047857">① 단서·질문 보기</text>
+    <text x="740" y="198">코넬 단서, 퀴즈 문제</text>
+
+    <rect x="910" y="135" width="220" height="86" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2.5"/>
+    <text x="1020" y="170" font-size="18" font-weight="700" fill="#047857">② 노트 덮고 떠올리기</text>
+    <text x="1020" y="198">기억만으로 답하기</text>
+
+    <rect x="910" y="315" width="220" height="86" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2.5"/>
+    <text x="1020" y="350" font-size="18" font-weight="700" fill="#047857">③ 노트와 대조</text>
+    <text x="1020" y="378">정확성 확인</text>
+
+    <rect x="630" y="315" width="220" height="86" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2.5"/>
+    <text x="740" y="350" font-size="18" font-weight="700" fill="#047857">④ 빈틈 채우기</text>
+    <text x="740" y="378">모르는 부분이 드러남</text>
+  </g>
+  <g stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)">
+    <line x1="852" y1="178" x2="906" y2="178"/>
+    <line x1="1020" y1="223" x2="1020" y2="311"/>
+    <line x1="908" y1="358" x2="854" y2="358"/>
+    <line x1="740" y1="313" x2="740" y2="225"/>
+  </g>
+  <text x="880" y="274" text-anchor="middle" font-size="17" font-weight="700" fill="#047857">반복</text>
+  <g font-size="16" fill="#334155" text-anchor="middle">
+    <text x="880" y="475">도구: 코넬 단서 · 퀴즈 문제 · 질문형 플래시카드 · 브레인 덤프</text>
+    <text x="880" y="505">정신적 노력이 들고, 아는 것과 모르는 것이 드러난다</text>
+  </g>
+</svg>
