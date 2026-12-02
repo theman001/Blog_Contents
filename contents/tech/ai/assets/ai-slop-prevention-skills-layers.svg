@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" font-family="sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4a5560"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="660" fill="#ffffff"/>
+  <text x="600" y="50" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2933">슬롭을 막는 세 단계</text>
+  <text x="600" y="80" text-anchor="middle" font-size="16" fill="#4a5560">코드 작성 요청 → 편집 → 커밋 전 순서로 동작한다</text>
+
+  <!-- arrows between cards -->
+  <line x1="380" y1="145" x2="424" y2="145" stroke="#4a5560" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="775" y1="145" x2="819" y2="145" stroke="#4a5560" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- card 1 -->
+  <rect x="35" y="110" width="340" height="520" rx="12" fill="#e8f1fb" stroke="#2f6fad" stroke-width="2"/>
+  <path d="M35,122 a12,12 0 0 1 12,-12 h316 a12,12 0 0 1 12,12 v58 h-340 z" fill="#2f6fad"/>
+  <text x="205" y="143" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">① 작성 지침</text>
+  <text x="205" y="168" text-anchor="middle" font-size="15" fill="#ffffff">slop-guard 스킬 본문</text>
+  <g font-size="14" font-weight="700" fill="#2f6fad">
+    <text x="55" y="212">언제 동작하나</text>
+    <text x="55" y="298">어떻게 막나</text>
+    <text x="55" y="384">주로 막는 패턴</text>
+    <text x="55" y="566">한계</text>
+  </g>
+  <g font-size="16" fill="#1f2933">
+    <text x="55" y="238">코드 작성·수정 요청이</text>
+    <text x="55" y="262">description과 맞으면 자동 로드</text>
+    <text x="55" y="324">대화에 남는 상시 지침,</text>
+    <text x="55" y="348">따를지는 모델의 판단</text>
+    <text x="55" y="410">1 MacGyver Class</text>
+    <text x="55" y="434">2 Validate, Don’t Parse</text>
+    <text x="55" y="458">4·5 Paranoia/Insanity Tests</text>
+    <text x="55" y="482">7 Thesaurus-Oriented Naming</text>
+    <text x="55" y="506">9 Parsing XML with Regexes</text>
+    <text x="55" y="592">규칙을 건너뛸 수 있음</text>
+  </g>
+
+  <!-- card 2 -->
+  <rect x="430" y="110" width="340" height="520" rx="12" fill="#fff4de" stroke="#a86b00" stroke-width="2"/>
+  <path d="M430,122 a12,12 0 0 1 12,-12 h316 a12,12 0 0 1 12,12 v58 h-340 z" fill="#a86b00"/>
+  <text x="600" y="143" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">② 편집 직후 검사</text>
+  <text x="600" y="168" text-anchor="middle" font-size="15" fill="#ffffff">PostToolUse 훅 · check_slop.py</text>
+  <g font-size="14" font-weight="700" fill="#8a5800">
+    <text x="450" y="212">언제 동작하나</text>
+    <text x="450" y="298">어떻게 막나</text>
+    <text x="450" y="384">주로 막는 패턴</text>
+    <text x="450" y="566">한계</text>
+  </g>
+  <g font-size="16" fill="#1f2933">
+    <text x="450" y="238">Edit·Write 도구가</text>
+    <text x="450" y="262">끝날 때마다 실행</text>
+    <text x="450" y="324">결정적 검사, 지적 사항은</text>
+    <text x="450" y="348">exit 2로 Claude에게 전달</text>
+    <text x="450" y="410">6 Sneaky Dict Side Dish</text>
+    <text x="450" y="434">8 Pinching Keystrokes</text>
+    <text x="450" y="592">기계로 판별되는 신호만</text>
+  </g>
+
+  <!-- card 3 -->
+  <rect x="825" y="110" width="340" height="520" rx="12" fill="#e6f5ea" stroke="#2e7d4f" stroke-width="2"/>
+  <path d="M825,122 a12,12 0 0 1 12,-12 h316 a12,12 0 0 1 12,12 v58 h-340 z" fill="#2e7d4f"/>
+  <text x="995" y="143" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">③ 커밋 전 리뷰</text>
+  <text x="995" y="168" text-anchor="middle" font-size="15" fill="#ffffff">slop-review 스킬 · Explore 서브에이전트</text>
+  <g font-size="14" font-weight="700" fill="#2e7d4f">
+    <text x="845" y="212">언제 동작하나</text>
+    <text x="845" y="298">어떻게 막나</text>
+    <text x="845" y="384">주로 막는 패턴</text>
+    <text x="845" y="566">한계</text>
+  </g>
+  <g font-size="16" fill="#1f2933">
+    <text x="845" y="238">사용자가 /slop-review를</text>
+    <text x="845" y="262">입력할 때만 실행</text>
+    <text x="845" y="324">대화 기록 없이 diff만 보고</text>
+    <text x="845" y="348">호출부까지 검색해 확인</text>
+    <text x="845" y="410">3 Load-bearing Façade</text>
+    <text x="845" y="434">10 Disposable Reusable</text>
+    <text x="845" y="458">그 밖의 패턴 재확인</text>
+    <text x="845" y="592">보고만 하고 고치지 않음</text>
+  </g>
+</svg>

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="740" viewBox="0 0 1200 740" font-family="sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1f2933"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="740" fill="#ffffff"/>
+  <text x="600" y="46" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2933">한 세션에서 두 스킬과 훅이 동작하는 순서</text>
+
+  <!-- lane headers -->
+  <g font-size="17" font-weight="700" text-anchor="middle">
+    <rect x="70" y="72" width="160" height="44" rx="8" fill="#e6ebf0" stroke="#4a5560" stroke-width="2"/>
+    <text x="150" y="100" fill="#1f2933">사용자</text>
+    <rect x="350" y="72" width="200" height="44" rx="8" fill="#e8f1fb" stroke="#2f6fad" stroke-width="2"/>
+    <text x="450" y="100" fill="#1f2933">Claude (메인 대화)</text>
+    <rect x="670" y="72" width="180" height="44" rx="8" fill="#fff4de" stroke="#a86b00" stroke-width="2"/>
+    <text x="760" y="100" fill="#1f2933">훅 check_slop.py</text>
+    <rect x="930" y="72" width="220" height="44" rx="8" fill="#e6f5ea" stroke="#2e7d4f" stroke-width="2"/>
+    <text x="1040" y="100" fill="#1f2933">Explore 서브에이전트</text>
+  </g>
+
+  <!-- lifelines -->
+  <g stroke="#a7b1bb" stroke-width="2" stroke-dasharray="6 6">
+    <line x1="150" y1="116" x2="150" y2="715"/>
+    <line x1="450" y1="116" x2="450" y2="715"/>
+    <line x1="760" y1="116" x2="760" y2="715"/>
+    <line x1="1040" y1="116" x2="1040" y2="715"/>
+  </g>
+
+  <!-- 1. session start note -->
+  <rect x="300" y="132" width="300" height="52" rx="8" fill="#e8f1fb" stroke="#2f6fad" stroke-width="1.5"/>
+  <text x="450" y="154" text-anchor="middle" font-size="15" fill="#1f2933">세션 시작: 스킬 목록에</text>
+  <text x="450" y="174" text-anchor="middle" font-size="15" fill="#1f2933">name과 description만 들어감</text>
+
+  <!-- 2. user request -->
+  <text x="300" y="214" text-anchor="middle" font-size="15" fill="#1f2933">"재시도 기능 추가해 줘"</text>
+  <line x1="150" y1="226" x2="446" y2="226" stroke="#1f2933" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 3. slop-guard loads -->
+  <rect x="300" y="242" width="300" height="52" rx="8" fill="#e8f1fb" stroke="#2f6fad" stroke-width="1.5"/>
+  <text x="450" y="264" text-anchor="middle" font-size="15" fill="#1f2933">slop-guard 호출: 본문이 대화에</text>
+  <text x="450" y="284" text-anchor="middle" font-size="15" fill="#1f2933">들어가고 PostToolUse 훅 등록</text>
+
+  <!-- 4. write -> hook -->
+  <text x="605" y="326" text-anchor="middle" font-size="15" fill="#1f2933">Write retry.py</text>
+  <line x1="450" y1="338" x2="756" y2="338" stroke="#1f2933" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 5. hook -> claude -->
+  <text x="605" y="370" text-anchor="middle" font-size="15" fill="#1f2933">exit 2, stderr: import 별칭 'j'</text>
+  <line x1="760" y1="382" x2="454" y2="382" stroke="#1f2933" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+
+  <!-- 6. fix -->
+  <rect x="300" y="398" width="300" height="34" rx="8" fill="#e8f1fb" stroke="#2f6fad" stroke-width="1.5"/>
+  <text x="450" y="421" text-anchor="middle" font-size="15" fill="#1f2933">지적 사항을 고쳐 다시 Write</text>
+
+  <!-- 7. /slop-review -->
+  <text x="300" y="468" text-anchor="middle" font-size="15" fill="#1f2933">/slop-review</text>
+  <line x1="150" y1="480" x2="446" y2="480" stroke="#1f2933" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 8. claude -> explore -->
+  <rect x="550" y="495" width="390" height="24" fill="#ffffff"/>
+  <text x="745" y="512" text-anchor="middle" font-size="15" fill="#1f2933">git diff 결과가 채워진 스킬 본문 (대화 기록 없음)</text>
+  <line x1="450" y1="524" x2="1036" y2="524" stroke="#1f2933" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 9. explore note -->
+  <rect x="900" y="540" width="280" height="52" rx="8" fill="#e6f5ea" stroke="#2e7d4f" stroke-width="1.5"/>
+  <text x="1040" y="562" text-anchor="middle" font-size="15" fill="#1f2933">patterns.md를 읽고</text>
+  <text x="1040" y="582" text-anchor="middle" font-size="15" fill="#1f2933">호출부를 검색해 확인</text>
+
+  <!-- 10. explore -> claude -->
+  <rect x="630" y="607" width="230" height="24" fill="#ffffff"/>
+  <text x="745" y="624" text-anchor="middle" font-size="15" fill="#1f2933">파일:줄 | 패턴 | 근거 | 처방</text>
+  <line x1="1040" y1="636" x2="454" y2="636" stroke="#1f2933" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+
+  <!-- 11. claude -> user -->
+  <text x="300" y="672" text-anchor="middle" font-size="15" fill="#1f2933">리뷰 결과 전달</text>
+  <line x1="450" y1="684" x2="154" y2="684" stroke="#1f2933" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+</svg>
