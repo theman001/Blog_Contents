@@ -27,6 +27,8 @@ Windows Server를 이해할 때는 운영체제 하나만 보기보다 그 위�
 
 ## 버전, 에디션, 설치 옵션
 
+Windows Server는 LTSC 채널로 2~3년마다 새 버전이 나오며, 설치할 때 에디션과 설치 옵션(Server Core 또는 데스크톱 환경)을 고른다.
+
 ### 출시 채널과 지원 주기
 
 현재 Windows Server의 주력 출시 방식은 **LTSC(Long-Term Servicing Channel)**다. LTSC 버전은 대략 2~3년마다 나오며, 출시 후 5년의 기본 지원(Mainstream Support)과 5년의 연장 지원(Extended Support)을 합쳐 약 10년 동안 보안 업데이트를 받는다. 과거에는 반년마다 새 기능을 내놓는 SAC(Semi-Annual Channel)도 있었지만 Windows Server 2022부터 서버 OS용 SAC는 중단되었고, 컨테이너 호스트용 빠른 주기 채널은 Annual Channel로 바뀌었다.
@@ -247,6 +249,8 @@ New-GPO -Name "Workstation-Baseline" | New-GPLink -Target "OU=Workstations,DC=co
 
 ## DNS와 DHCP
 
+Windows Server의 DNS 서버는 클라이언트가 도메인 컨트롤러를 찾게 하는 AD DS의 전제 조건이고, DHCP 서버는 범위·예약·장애 조치로 IP 주소를 할당한다.
+
 ### DNS 서버
 
 Windows Server의 DNS 서버 역할은 일반적인 권한 DNS 서버이자 캐시 DNS 서버로 동작하지만, AD DS와 결합할 때 특유의 기능을 갖는다.
@@ -404,6 +408,8 @@ New-Website -Name "Intranet" -Port 80 -HostHeader "intranet.corp.example.com" `
 
 ## 관리 도구
 
+Windows Server는 서버 관리자, MMC 스냅인, RSAT, Windows Admin Center, PowerShell로 관리한다.
+
 | 도구 | 용도 |
 | --- | --- |
 | 서버 관리자(Server Manager) | 역할·기능 설치, 여러 서버 상태 대시보드 |
@@ -415,7 +421,7 @@ New-Website -Name "Intranet" -Port 80 -HostHeader "intranet.corp.example.com" `
 
 ## 정리
 
-그림 5는 지금까지 살펴본 구성 요소가 각각 어떤 질문에 답하는지 한눈에 비교한 것이다.
+Windows Server는 계정과 인증을 맡는 AD DS를 중심으로 GPO, DNS·DHCP, WSUS, Hyper-V, IIS가 각각 구성 관리, 네트워크 기반, 업데이트, 가상화, 웹 서비스를 맡는 구조다. 그림 5는 각 구성 요소가 어떤 질문에 답하는지 한눈에 비교한 것이다.
 
 ![Windows Server 구성 요소 비교 요약표: AD DS는 누구인가(계정·인증), GPO는 어떻게 설정할까(구성 관리), DNS·DHCP는 어디에 있나와 어떤 주소를 쓸까(네트워크 기반), WSUS는 무엇을 언제 설치할까(업데이트), Hyper-V는 어디서 실행할까(가상화), IIS는 웹으로 어떻게 제공할까(웹 서비스)라는 질문과 핵심 개념, 주요 포트·경로를 행으로 정리했다](./assets/windows-server-overview-ecosystem-summary.svg)
 *그림 5. 구성 요소별 역할 비교 요약*
@@ -428,4 +434,4 @@ New-Website -Name "Intranet" -Port 80 -HostHeader "intranet.corp.example.com" `
 - **WSUS**는 Microsoft Update와 동기화한 업데이트를 컴퓨터 그룹별로 승인해 배포하며, 클라이언트는 GPO로 WSUS 주소를 받는다. 2024년 사용 중단 예정으로 발표되어 새 기능 개발은 멈췄고, Intune·Windows Autopatch·Azure Update Manager 같은 클라우드 도구가 대안으로 자리 잡고 있다.
 - **Hyper-V**는 Type 1 하이퍼바이저로 부모·자식 파티션 구조를 가지며, **IIS**는 HTTP.sys와 애플리케이션 풀(w3wp.exe)로 웹 애플리케이션을 격리해 실행한다.
 
-다음 편에서는 이 구성 요소들을 실제로 운영하는 방법, 즉 이벤트 로그와 성능 모니터링, 패치 전략, 그리고 AD 보안 강화(계층형 관리 모델, LAPS, Kerberos·NTLM 관련 설정)를 다룬다.
+이 구성 요소들을 실제로 운영하는 방법, 즉 이벤트 로그와 성능 모니터링, 패치 전략, 그리고 AD 보안 강화(계층형 관리 모델, LAPS, Kerberos·NTLM 관련 설정)는 [Windows Server 운영을 다룬 다음 편](/posts/tech/windows-server/windows-server-operations-monitoring-security)에서 다룬다.

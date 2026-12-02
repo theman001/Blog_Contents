@@ -18,9 +18,15 @@ url: https://aresluna.org/ui-style-guides/
 
 이 글에서는 이 아카이브가 어떻게 구성되어 있는지, 어떤 시대와 플랫폼을 다루는지, 대표적인 가이드가 어떤 계보로 이어지는지, 그리고 자료를 어떤 방식으로 보존했는지를 차례로 살펴본다.
 
+> **핵심 요약**
+> - Marcin Wichary의 "UI style guides"는 1980년대 초부터 현재까지 여러 회사의 UI 스타일 가이드 86종을 모아 보존한 아카이브로, 2026년 11월 25일 공개됐다.
+> - Apple·Microsoft·Google 같은 현행 플랫폼뿐 아니라 Amiga, NeXTSTEP, Newton, PenPoint, BeOS처럼 사라진 플랫폼의 가이드도 판본별로 싣는다.
+> - 각 가이드는 PDF, book scan, website mirror, Wayback archive 같은 형식으로 제공되고, 전체를 한 번에 받는 ZIP 아카이브가 따로 있다.
+> - 인쇄본 스캔, 웹 미니사이트 미러링, 독점 e-book 형식 역공학으로 지금은 읽기 어려운 자료를 복원했다.
+
 ## 아카이브의 구성
 
-작성자에 따르면 상당수 PDF는 이미 인터넷에 돌아다니던 것이지만, 이를 한곳에 모으고 주제와 시대별로 묶은 뒤 중요한 것을 강조했다. 일부는 찾기 어려운 자료였고, 몇몇은 작성자가 직접 스캔했으며, 여러 미니사이트는 독립된 미러(사본)로 만들어 두었다.
+UI 스타일 가이드 아카이브는 상당수가 이미 인터넷에 돌아다니던 가이드 PDF를 한곳에 모아 주제와 시대별로 묶고, 그중 중요한 것을 강조한 모음이다. 일부는 찾기 어려운 자료였고, 몇몇은 Wichary가 직접 스캔했으며, 여러 미니사이트는 독립된 미러(사본)로 만들어 두었다.
 
 페이지는 플랫폼별 섹션으로 나뉜다. 각 섹션은 그 플랫폼이 무엇이었는지 설명하는 짧은 소개 문단으로 시작하고, 그 아래에 가이드 문서가 연도·판본별로 나열된다. 하나의 가이드는 다시 여러 형식의 링크로 제공된다. 그림 1처럼 "섹션 → 소개 문단 → 가이드 문서 → 판본·형식 링크"의 구조이고, 전체를 한 번에 받을 수 있는 ZIP 아카이브가 따로 있다.
 
@@ -42,7 +48,7 @@ url: https://aresluna.org/ui-style-guides/
 
 ## 시대와 플랫폼별 수록 범위
 
-수록 범위는 Apple, Microsoft, Google 같은 현재의 주요 플랫폼에 그치지 않는다. 이미 사라졌거나 실패한 플랫폼의 가이드도 함께 다룬다. 그림 2는 아카이브 목록의 연도를 기준으로 시대별 대표 항목을 골라 배치한 것이다.
+UI 스타일 가이드 아카이브의 수록 범위는 Apple, Microsoft, Google 같은 현재의 주요 플랫폼에 그치지 않는다. 이미 사라졌거나 실패한 플랫폼의 가이드도 함께 다룬다. 그림 2는 아카이브 목록의 연도를 기준으로 시대별 대표 항목을 골라 배치한 것이다.
 
 ![1980년대부터 2020년대까지 10년 단위 다섯 칸으로 나눈 UI 스타일 가이드 연표. 1980년대에는 Apple Lisa, Apple IIe, Windows SDK, Apple Desktop HIG, DECwindows XUI, OPEN LOOK, 1990년대에는 NeXTstep, Amiga, CUA, Motif, PenPoint, Macintosh HIG, SGI, Taligent, Newton, CDE, Java, BeOS, 2000년대에는 Aqua, Windows XP, GNOME, BlackBerry, Palm OS, Nokia, Office, Windows Mobile, iPhone, Surface, 2010년대에는 iPad, Windows Phone 7, webOS, Android, iOS 7, Glass, Kinect, Material Design, Windows 10, Cardboard, One UI, 2020년대에는 KDE, Samsung Smart TV, RISC OS, 현재 공식 사이트가 적혀 있다](./assets/ui-style-guides-archive-timeline.svg)
 *그림 2. 시대별 대표 가이드 (아카이브 목록에서 일부를 골라 재구성)*
@@ -61,7 +67,7 @@ url: https://aresluna.org/ui-style-guides/
 
 ## 주요 플랫폼의 가이드 계보
 
-판본이 가장 촘촘하게 남아 있는 것은 Apple과 Microsoft의 가이드다. 그림 3은 두 회사의 가이드를 아카이브 목록의 연도대로 이은 것이다.
+아카이브에서 판본이 가장 촘촘하게 남아 있는 것은 Apple과 Microsoft의 가이드다. 그림 3은 두 회사의 가이드를 아카이브 목록의 연도대로 이은 것이다.
 
 ![1980년부터 2026년까지의 가로 연표 위에 세 줄의 계보가 있다. Mac 줄은 1980 Lisa, 1986 Apple Desktop HIG, 1992 Macintosh HIG, 1996 Mac OS 8 HIG, 2000 Aqua, 2004 Apple HIG, 2012 OS X 가이드라인, 2026 Apple HIG로 이어진다. iOS 줄은 2008 iPhone HIG, 2010 iPad HIG, 2013 iOS 7 이후 HIG, 2026 Apple HIG로 이어진다. Windows 줄은 1986 SDK 스타일 가이드, 1992 The Windows Interface, 1995 Interface Guidelines, 1999 UX 공식 가이드, 2001 XP Visual, 2010 Windows 7·Vista, 2012 Windows 8, 2015 Windows 10 UWP, 2026 Design basics로 이어지며 1990년 전후에 공백이 표시되어 있다](./assets/ui-style-guides-archive-lineage.svg)
 *그림 3. Apple과 Microsoft 가이드의 계보 (아카이브 목록의 연도 기준)*
@@ -76,7 +82,7 @@ url: https://aresluna.org/ui-style-guides/
 
 ## 보존과 복원 방식
 
-이 아카이브의 상당 부분은 원래 형태 그대로는 지금 읽기 어려운 자료다. 아카이브에 드러난 보존 방식은 다음과 같다.
+UI 스타일 가이드 아카이브의 상당 부분은 원래 형태 그대로는 지금 읽기 어려운 자료다. 아카이브에 드러난 보존 방식은 다음과 같다.
 
 - **스캔**: Macintosh HIG(1992), NeXTSTEP UI Guidelines(1993), Java Look and Feel Design Guidelines(1999), The Windows Interface Guidelines for Software Design(1995) 등은 인쇄본을 스캔한 book scan PDF로 제공된다.
 - **웹사이트 미러**: 웹으로만 공개되었다가 사라진 가이드(Android Design 2012, Material Design v1·v2, Glass, Cardboard, Windows XP Visual Guidelines 등)는 독립된 사본으로 만들고 Wayback 기록도 함께 링크한다.
@@ -87,7 +93,7 @@ url: https://aresluna.org/ui-style-guides/
 
 ## 커뮤니티 반응
 
-GeekNews 소개글에는 Hacker News 토론을 요약한 댓글과 국내 사용자 댓글이 달렸다. 주요 반응은 다음과 같다.
+아카이브를 소개한 GeekNews 글에는 Hacker News 토론을 요약한 댓글과 국내 사용자 댓글이 달렸다. 주요 반응은 다음과 같다.
 
 - **오래된 가이드의 내용 자체에 대한 관심**: 1991년 Amiga 가이드의 첫 페이지가 성 중립적 대명사 문제를 다루고, 예시에서 성별을 무작위로 번갈아 썼다는 점이 화제가 되었다.
 - **옛 GUI에 대한 향수와 변화의 원인 분석**: 회색·은색 UI 시절에는 상호작용하는 요소와 정적인 요소를 구분하기 쉬웠다는 의견, 반응형 디자인으로 픽셀 기반 레이아웃이 중첩된 레이아웃 매니저로 바뀐 것이 전환점이었다는 의견이 나왔다. 2000년대 초 Windows UX 가이드라인이 외형보다 기능과 사용성에 집중했다는 평가도 있었다.
@@ -95,6 +101,8 @@ GeekNews 소개글에는 Hacker News 토론을 요약한 댓글과 국내 사용
 - **실사용 경험**: NeXTSTEP 문서를 다시 보니 반갑다는 국내 댓글, PenPoint 자료를 받아 본 경험담, BeOS UI를 재현하는 데 이 자료가 유용하다는 의견이 있었다.
 
 ## 정리
+
+UI 스타일 가이드 아카이브의 기본 정보는 다음과 같다.
 
 | 항목 | 내용 |
 | --- | --- |
@@ -105,4 +113,4 @@ GeekNews 소개글에는 Hacker News 토론을 요약한 댓글과 국내 사용
 | 형식 | PDF, book scan, Internet Archive viewer, website mirror, Wayback archive, 추출한 e-book, 현재 공식 사이트, 전체 ZIP |
 | 보존 작업 | 직접 스캔, 미니사이트 미러링, 이미지·임베드 정리, 독점 형식 역공학 |
 
-이 아카이브는 각 시대 플랫폼 회사가 스스로 정한 인터페이스 원칙을 원래 문서 그대로 나란히 놓고 볼 수 있게 해 준다. 같은 회사의 가이드가 판본별로 이어져 있어 한 플랫폼의 인터페이스 원칙이 어떻게 바뀌었는지 추적할 수 있고, 같은 시기 서로 다른 회사의 가이드를 비교할 수도 있다.
+Wichary의 아카이브는 각 시대 플랫폼 회사가 스스로 정한 인터페이스 원칙을 원래 문서 그대로 나란히 놓고 볼 수 있게 해 준다. 같은 회사의 가이드가 판본별로 이어져 있어 한 플랫폼의 인터페이스 원칙이 어떻게 바뀌었는지 추적할 수 있고, 같은 시기 서로 다른 회사의 가이드를 비교할 수도 있다.

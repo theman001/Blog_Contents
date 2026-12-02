@@ -30,13 +30,15 @@ description: Use when writing a tech-section Blog_Contents post that explains ho
 
 `contents/tech/<하위폴더>/<slug>.md`. 새 하위 폴더면 `_category.md`도 만든다.
 
-`related` 필드는 쓰지 않는다(essays 전용 — `contents/`의 다른 tech 글도
-쓰지 않는다).
+`related` 필드는 같은 대상을 다룬 짝 글이 다른 섹션에 있을 때만 쓴다(예: 이
+글이 동작 원리를 설명하고, 짝이 되는 trends 글이 같은 대상을 소개하는 경우).
+짝 글 양쪽이 서로를 가리키게 하고, 같은 섹션 글끼리는 쓰지 않는다(같은 섹션
+글은 본문 내부 링크로 연결한다, CLAUDE.md §4).
 
 ## self-check (tech 전용, §3 공통 규칙에 더해)
 
 - `##` 소제목이 3개 이상인가
-- `related` 필드를 쓰지 않았는가
+- `related`를 썼다면 다른 섹션의 짝 글을 가리키고, 짝 글도 이 글을 가리키는가
 - 1인칭 의견·감상·추천 문구가 없는가
 - 설명이 3문단 이상 필요한 구조·흐름·절차 지점에 그림이 있는가(없다면 의도적
   생략인지 확인)

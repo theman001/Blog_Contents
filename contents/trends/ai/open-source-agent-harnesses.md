@@ -16,7 +16,7 @@ Pi, OpenCode, Hermes Agent, OpenClaw는 모두 MIT 라이선스의 오픈소스 
 ![Pi, OpenCode, Hermes Agent, OpenClaw 네 개의 카드가 나란히 있고, 각 카드에 언어와 개발 주체, 한 줄 성격, 주요 기능 네 가지, 코어와 전체 코드 줄 수, 첫 턴 토큰 수가 적혀 있다. 아래 띠는 네 하네스가 공유하는 코딩 코어와 Hermes Agent·OpenClaw에만 있는 개인 비서 계층을 구분한다](./assets/open-source-agent-harnesses-map.svg)
 *그림 1. 오픈소스 에이전트 하네스 4종의 성격과 규모 (Grootendorst가 분석한 스냅샷 기준)*
 
-네 하네스의 소스 코드는 Maarten Grootendorst의 "A Visual Guide to Agent Harnesses"(2026년 11월 30일)가 특정 스냅샷(Pi v1.2.0, OpenCode v2.0.29, Hermes 0e427d7, OpenClaw v2026.10.3)을 고정해 30여 장의 그림으로 비교했다. 국내에는 12월 1일 GeekNews에 소개되었다. 이 글의 규모·토큰·압축 수치는 그 스냅샷 기준이고, 설치 방법과 현재 기능은 2026년 12월 1일 각 공식 저장소의 README 기준이다. 압축, 세션 저장, 메모리 검색이 내부에서 어떻게 동작하는지는 관련 tech 글에서 다룬다.
+네 하네스의 소스 코드는 Maarten Grootendorst의 "A Visual Guide to Agent Harnesses"(2026년 11월 30일)가 특정 스냅샷(Pi v1.2.0, OpenCode v2.0.29, Hermes 0e427d7, OpenClaw v2026.10.3)을 고정해 30여 장의 그림으로 비교했다. 국내에는 12월 1일 GeekNews에 소개되었다. 이 글의 규모·토큰·압축 수치는 그 스냅샷 기준이고, 설치 방법과 현재 기능은 2026년 12월 1일 각 공식 저장소의 README 기준이다. 압축, 세션 저장, 메모리 검색이 내부에서 어떻게 동작하는지는 [에이전트 하네스의 구조를 설명한 글](/posts/tech/ai/agent-harness-anatomy)에서 다룬다.
 
 ```link
 url: https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses
@@ -25,6 +25,12 @@ url: https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnes
 ```link
 url: https://news.hada.io/topic?id=38162
 ```
+
+> **핵심 요약**
+> - Pi, OpenCode, Hermes Agent, OpenClaw는 LLM에 도구, 메모리, 세션 저장을 붙여 에이전트로 동작하게 하는 MIT 라이선스 오픈소스 에이전트 하네스다.
+> - Pi는 최소 구성을 사용자가 확장하는 터미널 코딩 하네스이고, OpenCode는 HTTP 서버와 SQLite로 터미널·데스크톱·웹이 같은 세션을 공유하는 코딩 에이전트다.
+> - Hermes Agent와 OpenClaw는 코딩 코어에 채팅 앱 연결, 개인 메모리, 예약 실행으로 이루어진 개인 비서 계층을 더했다.
+> - 네 하네스 모두 공식 설치 스크립트로 설치하며, 2026년 12월 1일 기준 확인한 버전은 Pi v1.7.0, OpenCode v2.4.3, Hermes Agent v0.23.5, OpenClaw v2026.11.13이다.
 
 ## Pi
 
@@ -127,7 +133,7 @@ Windows는 PowerShell에서 `iwr -useb https://openclaw.ai/install.ps1 | iex`로
 
 ## 한눈에 비교
 
-아래 표는 Grootendorst가 분석한 스냅샷 기준이다. 압축 시점은 200k 컨텍스트 창을 기준으로 한 값이다.
+Pi, OpenCode, Hermes Agent, OpenClaw의 설계 초점, 규모, 컨텍스트 사용, 저장 방식을 표 하나로 비교하면 다음과 같다. 수치는 Grootendorst가 분석한 스냅샷 기준이고, 압축 시점은 200k 컨텍스트 창을 기준으로 한 값이다.
 
 | 항목 | Pi | OpenCode | Hermes Agent | OpenClaw |
 | --- | --- | --- | --- | --- |
@@ -144,7 +150,7 @@ Grootendorst의 글은 네 하네스의 출발점으로 책 *An Illustrated Guid
 
 ## 정리
 
-네 하네스는 같은 ReAct 루프 위에서 출발하지만 겨냥하는 사용 방식이 다르다. Pi는 가장 작은 코어를 사용자가 직접 확장하는 방식이고, OpenCode는 서버와 데이터베이스로 여러 화면에서 같은 코딩 세션을 이어 간다. Hermes Agent는 기억과 스킬을 스스로 쌓는 원격 비서이고, OpenClaw는 여러 채팅 앱에 걸쳐 항상 켜져 있는 개인 게이트웨이다.
+Pi, OpenCode, Hermes Agent, OpenClaw는 같은 ReAct 루프 위에서 출발하지만 겨냥하는 사용 방식이 다르다. Pi는 가장 작은 코어를 사용자가 직접 확장하는 방식이고, OpenCode는 서버와 데이터베이스로 여러 화면에서 같은 코딩 세션을 이어 간다. Hermes Agent는 기억과 스킬을 스스로 쌓는 원격 비서이고, OpenClaw는 여러 채팅 앱에 걸쳐 항상 켜져 있는 개인 게이트웨이다.
 
 | 항목 | Pi | OpenCode | Hermes Agent | OpenClaw |
 | --- | --- | --- | --- | --- |

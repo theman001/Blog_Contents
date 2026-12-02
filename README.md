@@ -60,7 +60,7 @@ description: "목록/SEO용 요약" # 필수 — 비어 있으면 CI(lint-conten
 tags: ["reversing"]          # 배열, 소문자 권장
 author_type: "admin"
 date: 2026-11-20             # YYYY-MM-DD, 필수
-related: "tech/security/reversing/sample-android-auth"  # 선택, essays 글에서만 사용
+related: "tech/security/reversing/sample-android-auth"  # 선택, 다른 섹션의 짝 글을 가리킬 때만 사용
 ---
 ```
 

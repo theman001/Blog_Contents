@@ -49,7 +49,8 @@
 - 글을 쓰기 전에 같은 slug나 비슷한 주제의 기존 글이 `contents/`에 있는지
   검색하고, 있으면 알린다.
 - 원문 수집은 [fetch-source](.claude/skills/fetch-source/SKILL.md), 이미지·영상은
-  [blog-media](.claude/skills/blog-media/SKILL.md) 스킬을 따른다. 원문 URL이
+  [blog-media](.claude/skills/blog-media/SKILL.md), tech·trends의 사실 주장 확인은
+  [fact-check](.claude/skills/fact-check/SKILL.md) 스킬을 따른다. 원문 URL이
   있으면 추측으로 채우지 말고 실제로 읽은 뒤 쓴다.
 - 글 안(title·description·본문·표·그림 캡션)에서는 소개하는 글이나 영상을
   "원문"이라고 부르지 않는다. 독자는 무엇이 원문인지 모른다. 대신 누구의
@@ -69,6 +70,36 @@
   인라인 코드로 바꿀지 먼저 물어본다.
 - 파일을 다 쓰면 §8 self-check를 돌리고, 문제가 있으면 고친 뒤 보고한다.
 
+## §4 검색·공유 노출 (tech·trends)
+
+tech·trends 글에만 적용한다. essays에는 적용하지 않는다.
+
+웹 앱(`../functions/_lib/seo.js`)이 title과 description을 `<title>`, 메타 설명,
+OG·Twitter 카드, JSON-LD에 그대로 넣는다. canonical·sitemap·구조화 데이터는
+웹 앱이 만들므로 글에서는 아래만 챙긴다.
+
+- **title**: 글이 다루는 대상(도구·기술·사건 이름)을 넣는다. 검색 결과에서는
+  대략 30자 이후가 잘릴 수 있으니 앞 30자만 읽어도 무엇에 대한 글인지 알 수
+  있게 쓴다. 과장, 낚시성 문구, 느낌표는 쓰지 않는다.
+- **description**: 본문이 실제로 다루는 내용을 1~2문장으로 구체적으로 요약한다.
+  가장 중요한 정보를 앞 70자 안에 두고 전체는 150자 안팎으로 쓴다. 제목을
+  되풀이하거나 키워드를 나열하지 않는다.
+- **헤딩**: title이 페이지의 H1이므로 본문은 `##`부터 쓰고 `#`은
+  쓰지 않는다. `##` 다음에 바로 `####`처럼 단계를 건너뛰지 않는다. 소제목만
+  이어 읽어도 글의 구조가 보이게, 그 절이 다루는 내용으로 이름 붙인다.
+- **내부 링크**: `contents/`에 이어 읽을 만한 글이 있으면 본문 흐름 속에서
+  `[링크 문구](/posts/<slug>)`로 연결한다(slug는 `contents/` 기준 경로에서 `.md`를
+  뗀 값). 링크 문구는 대상 글의 내용을 가리키게 쓰고 "여기", "이 글" 같은 말은
+  쓰지 않는다. 관련 글이 없으면 넣지 않는다. 새 글과 밀접한 기존 글이 있으면
+  그 글에도 새 글 링크를 넣을지 물어본다. front matter의 `related`와는 별개다.
+- **절만 떼어 읽어도 통하게**: 검색 결과와 AI 답변은 글의 한 절만
+  떼어 보여 주기도 한다.
+  - 각 `##` 절의 첫 문장에 그 절의 요점을 쓴다.
+  - "이것", "위 도구"처럼 앞 절에 기대는 말 대신 대상 이름을 다시 쓴다.
+  - 같은 대상은 글 전체에서 같은 이름으로 부른다. 번역하거나 음차한 용어는
+    처음 나올 때 원어를 함께 쓴다(예: 에이전트 하네스(agent harness)).
+  - 수치·버전·날짜에는 기준 시점이나 출처를 붙인다.
+
 ## §8 self-check (공통, 요약)
 
 - 로컬에서 `npm test && npm run sync:dry-run`을 돌려 통과시킨다(`lint-contents`
@@ -82,8 +113,17 @@
   쓰지 않았는가(§3).
 - 이미지 참조가 `./assets/파일명` 형식이고 title이 없으며 alt가 구체적인지,
   그리고 그 파일이 실제로 존재하는지(없으면 "미확보"로 보고).
+- (tech·trends) title 앞 30자로 대상이 드러나는가. description은 핵심이 앞 70자
+  안에 있고 150자 안팎인가(§4).
+- (tech·trends) 코드블록 밖 본문에 `#` 헤딩이 없고 단계를 건너뛰지 않았는가.
+  각 `##` 절이 요점으로 시작하고 앞 절에 기대는 지시어로 시작하지 않는가(§4).
+- (tech·trends) 내부 링크 `/posts/<slug>`마다 `contents/<slug>.md`가 실제로
+  있는가(§4).
+- (tech·trends) 수치·버전·날짜·인용 같은 사실 주장을
+  [fact-check](.claude/skills/fact-check/SKILL.md)로 확인했고 "확인"이 아닌
+  항목을 처리했는가.
 - push 전: 글과 이미지가 한 커밋에 들어 있고, 이미지가 든 커밋이 이번 push의
   마지막 커밋인가(`sync.yml`이 `git diff HEAD~1 HEAD`로만 변경 미디어를 감지).
 
 섹션별 세부 규칙과 self-check는 각 스킬에 있다:
-`.claude/skills/{fetch-source,blog-media,write-tech,write-trends,write-essay}/SKILL.md`
+`.claude/skills/{fetch-source,blog-media,fact-check,write-tech,write-trends,write-essay}/SKILL.md`

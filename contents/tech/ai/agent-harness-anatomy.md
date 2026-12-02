@@ -16,7 +16,7 @@ LLM은 토큰을 읽고 토큰을 생성하는 함수다. 상태가 없어서 �
 ![가운데 상태 없는 LLM을 에이전트 하네스가 감싸고, 하네스 안에 에이전트 루프·컨텍스트 관리·세션 저장·도구 실행·메모리와 스킬·권한과 승인 여섯 구성 요소가 있으며, 하네스가 왼쪽 사용자와 오른쪽 환경을 잇는 도식. 아래에는 네 하네스가 공유하는 코딩 코어와 Hermes·OpenClaw에만 있는 개인 비서 계층이 띠로 표시되어 있다](./assets/agent-harness-anatomy-overview.svg)
 *그림 1. 모델 가중치와 에이전트 하네스의 경계*
 
-이 글은 Maarten Grootendorst의 "A Visual Guide to Agent Harnesses"(2026년 11월 30일)가 소스 코드를 기준으로 분석한 다섯 하네스를 바탕으로, 하네스의 구성 요소가 각각 어떻게 동작하는지 설명한다. 대상은 책 *An Illustrated Guide to AI Agents*의 교육용 하네스 TinyAgent와 오픈소스 하네스 Pi, OpenCode, Hermes Agent, OpenClaw다. 이 프로젝트들은 빠르게 바뀌므로 Grootendorst는 특정 시점의 스냅샷을 고정해 분석했고, 이 글의 수치도 그 스냅샷 기준이다.
+이 글은 Maarten Grootendorst의 "A Visual Guide to Agent Harnesses"(2026년 11월 30일)가 소스 코드를 기준으로 분석한 다섯 하네스를 바탕으로, 하네스의 구성 요소가 각각 어떻게 동작하는지 설명한다. 대상은 책 *An Illustrated Guide to AI Agents*의 교육용 하네스 TinyAgent와 오픈소스 하네스 Pi, OpenCode, Hermes Agent, OpenClaw다. 네 오픈소스 하네스의 기능과 설치 방법은 [오픈소스 에이전트 하네스 4종을 소개한 글](/posts/trends/ai/open-source-agent-harnesses)에 정리되어 있다. 이 프로젝트들은 빠르게 바뀌므로 Grootendorst는 특정 시점의 스냅샷을 고정해 분석했고, 이 글의 수치도 그 스냅샷 기준이다.
 
 | 하네스 | 스냅샷 | 언어 | 코어 / 전체 줄 수 | 성격 |
 | --- | --- | --- | --- | --- |
@@ -117,7 +117,7 @@ Hermes와 OpenClaw는 총량이 비슷하지만 구성이 다르다. Hermes는 �
 
 ## 세션 저장
 
-루프가 남기는 기록을 어디에 어떻게 저장하느냐에 따라, 터미널을 닫은 뒤 작업을 이어 갈 수 있는지와 이전 시점으로 돌아갈 수 있는지가 정해진다.
+하네스가 에이전트 루프의 기록을 어디에 어떻게 저장하느냐에 따라, 터미널을 닫은 뒤 작업을 이어 갈 수 있는지와 이전 시점으로 돌아갈 수 있는지가 정해진다.
 
 TinyAgent는 대화 기록을 메모리의 Python 리스트로만 들고 있어서, 프로세스가 끝나면 기록도 사라진다. Pi는 각 턴을 `session.jsonl` 파일에 한 줄씩 덧붙인다. 각 줄에는 자기 `id`와 앞선 턴을 가리키는 `parent`가 있어 기록이 리스트가 아닌 트리가 된다. 이전 턴을 부모로 삼아 새 줄을 쓰면 git의 브랜치처럼 대화가 갈라진다. 아래는 구조를 보여 주기 위한 예시다.
 
@@ -231,7 +231,7 @@ cron은 "언제 무엇을 할지"가 정해진 작업에, 하트비트는 "지�
 
 ## 정리
 
-다섯 하네스는 모두 같은 ReAct 루프를 돌린다. 차이는 루프 바깥의 구성 요소를 어떻게 구현하느냐에서 나온다.
+TinyAgent, Pi, OpenCode, Hermes Agent, OpenClaw 다섯 하네스는 모두 같은 ReAct 루프를 돌린다. 차이는 루프 바깥의 구성 요소를 어떻게 구현하느냐에서 나온다.
 
 | 구성 요소 | 역할 | 구현 예 |
 | --- | --- | --- |

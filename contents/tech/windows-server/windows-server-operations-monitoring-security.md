@@ -1,6 +1,6 @@
 ---
 title: "Windows Server 운영: 성능 모니터링, 이벤트 로그, 패치 전략, 그리고 AD 보안 강화"
-description: "Windows Server를 운영할 때 쓰는 성능 카운터와 PowerShell 점검 명령, 서비스·이벤트 로그 관리, Patch Tuesday 기반 패치 전략, 계층형 관리 모델·LAPS·Kerberos/NTLM 설정으로 이어지는 Active Directory 보안 강화와 백업을 정리한다."
+description: "Windows Server 운영에 쓰는 성능 카운터와 PowerShell 점검 명령, 서비스·이벤트 로그 관리, Patch Tuesday 기반 패치 전략, 계층형 관리 모델·LAPS·Kerberos/NTLM 설정 중심의 AD 보안 강화와 백업을 정리한다."
 date: 2026-11-29
 tags: ["windows-server", "operations", "monitoring", "event-log", "patch-management", "active-directory", "security", "powershell"]
 author_type: "admin"
@@ -8,7 +8,7 @@ author_type: "admin"
 
 ## 개요
 
-Windows Server의 구성 요소와 생태계를 다룬 이전 글에 이어, 이 글은 서버와 도메인을 실제로 **운영**할 때 필요한 내용을 다룬다. 운영 작업은 크게 세 영역으로 나눌 수 있다.
+[Windows Server의 구성 요소와 생태계를 다룬 이전 글](/posts/tech/windows-server/windows-server-overview-ecosystem)에 이어, 이 글은 서버와 도메인을 실제로 **운영**할 때 필요한 내용을 다룬다. 운영 작업은 크게 세 영역으로 나눌 수 있다.
 
 - **관찰**: 서버가 지금 어떤 상태인지 수치와 로그로 확인한다. 성능 카운터, 프로세스·네트워크 조회, 이벤트 로그가 여기에 속한다.
 - **대응**: 관찰한 결과에 따라 서비스를 재시작하거나, 업데이트를 적용하거나, 삭제된 개체를 복구한다.
@@ -22,6 +22,8 @@ Windows Server의 구성 요소와 생태계를 다룬 이전 글에 이어, 이
 이 글의 명령은 대부분 PowerShell 5.1(Windows Server 기본 탑재) 기준이며, 관리자 권한으로 실행한다고 가정한다. 한국어판 Windows에서는 성능 카운터 이름, 방화벽 규칙 그룹 이름, 감사 정책 하위 범주 이름이 현지화되어 영문 예시와 다를 수 있다.
 
 ## 리소스 모니터링
+
+Windows Server의 리소스 모니터링은 성능 카운터로 CPU·메모리·디스크 지연·네트워크를 보고, 데이터 수집기 집합으로 기준선을 남겨 비교하는 작업이다.
 
 ### GUI 도구: 작업 관리자, 리소스 모니터, 성능 모니터
 
@@ -123,6 +125,8 @@ Test-NetConnection -ComputerName dc01.corp.example.com -Port 389
 
 ## 서비스와 이벤트 로그 관리
 
+Windows Server의 서비스는 서비스 제어 관리자(SCM)가 시작 유형과 실행 계정, 실패 시 복구 동작으로 관리하고, 문제의 원인은 이벤트 로그에서 핵심 이벤트 ID를 `Get-WinEvent`로 검색해 찾는다.
+
 ### 서비스 관리
 
 Windows 서비스는 서비스 제어 관리자(SCM)가 관리하며, 시작 유형(자동, 자동(지연된 시작), 수동, 사용 안 함)과 실행 계정, 실패 시 복구 동작을 가진다.
@@ -213,6 +217,8 @@ wevtutil gl Security
 여러 서버의 로그를 모으는 방법으로는 Windows에 내장된 **WEF(Windows Event Forwarding)**가 있다. 수집 서버(Windows Event Collector)에 구독을 만들고 GPO로 각 서버가 이벤트를 전달하게 하면, 원본 서버의 로그가 지워지더라도 수집 서버에 사본이 남는다. 규모가 크면 SIEM(Microsoft Sentinel, Splunk, Elastic 등)으로 보내 상관 분석을 한다. 크기 설정과 중앙 수집 모두 GPO(`컴퓨터 구성 > 관리 템플릿 > Windows 구성 요소 > 이벤트 로그 서비스`, `이벤트 전달`)로 일괄 적용할 수 있다.
 
 ## 패치 관리
+
+Windows Server의 패치는 Patch Tuesday 주기에 맞춰 WSUS 컴퓨터 그룹으로 업데이트 링을 만들어 단계적으로 배포하고, 설치 상태와 재부팅 필요 여부를 확인한다.
 
 ### Microsoft의 업데이트 주기
 
@@ -399,6 +405,8 @@ auditpol /get /category:*
 ```
 
 ## 백업과 복구
+
+도메인 컨트롤러(DC)는 시스템 상태 백업과 AD 휴지통으로 복구 수단을 미리 갖춰 둔다.
 
 ### 시스템 상태 백업
 

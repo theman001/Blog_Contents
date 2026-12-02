@@ -9,7 +9,7 @@ related: "trends/ai/big-list-of-slop"
 
 ## 개요
 
-슬롭(slop)은 통계적으로 그럴듯하지만 아무 가치도 주지 않는 코드다. 개발자 오하드 라비드(Ohad Ravid)는 실제 코드에서 마주친 슬롭을 MacGyver Class, Validate Don't Parse, Load-bearing Façade, Paranoia-Driven Tests, Insanity-Driven Tests, Sneaky Dict Side Dish, Thesaurus-Oriented Naming, Pinching Keystrokes, Parsing XML with Regexes, Disposable Reusable의 열 가지 패턴으로 정리하고, 패턴마다 처방을 붙였다.
+슬롭(slop)은 통계적으로 그럴듯하지만 아무 가치도 주지 않는 코드다. 개발자 오하드 라비드(Ohad Ravid)는 실제 코드에서 마주친 슬롭을 MacGyver Class, Validate Don't Parse, Load-bearing Façade, Paranoia-Driven Tests, Insanity-Driven Tests, Sneaky Dict Side Dish, Thesaurus-Oriented Naming, Pinching Keystrokes, Parsing XML with Regexes, Disposable Reusable의 열 가지 패턴으로 정리하고, 패턴마다 처방을 붙였다. 패턴별 예시 코드와 등급은 [라비드의 슬롭 패턴 목록을 소개한 글](/posts/trends/ai/big-list-of-slop)에 정리되어 있다.
 
 이 글은 그 처방을 코딩 에이전트에 적용하는 방법을 다룬다. 먼저 처방에서 공통 원칙을 뽑고, 패턴마다 잡히는 시점이 다르다는 점을 이용해 방어를 세 단계로 나눈 뒤, 각 단계를 Claude Code의 스킬(skill)과 훅(hook)으로 구현한 예시를 보인다.
 
@@ -31,7 +31,7 @@ related: "trends/ai/big-list-of-slop"
 
 ## 세 단계 방어
 
-열 가지 패턴은 잡아내는 방법이 서로 다르다.
+라비드의 슬롭 패턴 열 가지는 잡아내는 방법이 서로 다르다.
 
 - **판단이 필요한 패턴**: 테스트가 가치 있는지, 이름이 적절한지는 규칙만으로 판별되지 않는다. 코드를 쓰는 시점에 기준을 컨텍스트에 넣어 두어야 한다.
 - **기계로 판별되는 패턴**: 관례가 아닌 import 별칭이나 타입 없는 `dict` 주석은 구문 트리만 보면 찾을 수 있다. 모델의 판단에 맡길 필요가 없다.
@@ -291,7 +291,7 @@ src/retry.py:20 | Disposable Reusable | 한 곳에서만 호출되는 클로저 
 
 ## 적용 흐름
 
-그림 2는 한 세션에서 두 스킬과 훅이 동작하는 순서를 나타낸 것이다.
+한 세션 안에서 `slop-guard` 스킬, `check_slop.py` 훅, `slop-review` 스킬은 작성 지침 호출, 편집 직후 검사, 커밋 전 리뷰 순서로 동작한다. 그림 2는 그 순서를 나타낸 것이다.
 
 ![사용자, Claude 메인 대화, 훅 check_slop.py, Explore 서브에이전트의 네 개 세로줄로 된 시퀀스 다이어그램이다. 세션 시작 시 스킬 목록에 name과 description만 들어간다. 사용자가 재시도 기능 추가를 요청하면 Claude가 slop-guard를 호출해 본문이 대화에 들어가고 PostToolUse 훅이 등록된다. Claude가 retry.py를 Write하면 훅이 exit 2와 import 별칭 j에 대한 stderr를 돌려주고, Claude는 지적 사항을 고쳐 다시 Write한다. 사용자가 /slop-review를 입력하면 Claude가 git diff 결과가 채워진 스킬 본문을 대화 기록 없이 Explore 서브에이전트에 넘기고, 서브에이전트는 patterns.md를 읽고 호출부를 검색해 확인한 뒤 파일:줄, 패턴, 근거, 처방 형식의 결과를 돌려준다. Claude는 리뷰 결과를 사용자에게 전달한다](./assets/ai-slop-prevention-skills-flow.svg)
 *그림 2. 한 세션에서 slop-guard, check_slop.py, slop-review가 동작하는 순서*

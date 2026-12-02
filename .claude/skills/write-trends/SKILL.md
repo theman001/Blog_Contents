@@ -1,6 +1,6 @@
 ---
 name: write-trends
-description: Use when writing a trends-section Blog_Contents post that introduces a project, tool, service, or development — what it is and what it can do, without opinion or hearsay phrasing — covers structure, fact-checking, path, and the trends-specific self-check.
+description: Use when writing a trends-section Blog_Contents post that introduces a project, tool, service, or development — what it is and what it can do, without opinion or hearsay phrasing — covers structure, the 핵심 요약 summary box, fact-checking, path, and the trends-specific self-check.
 ---
 
 # write-trends — 소개형, 의견 금지
@@ -24,7 +24,8 @@ description: Use when writing a trends-section Blog_Contents post that introduce
 
 권장 구조(소제목은 바꿔도 된다):
 
-1. 개요: 한두 문장 정의, 어떤 문제를 해결하는지
+1. 개요: 한두 문장 정의, 어떤 문제를 해결하는지. 이 절의 끝(다음 `##` 바로
+   앞)에 핵심 요약 박스를 둔다(아래).
 2. 주요 기능·특징
 3. 구조·동작 방식 (필요할 때만, 간단히, 구조도 1장 정도 —
    [blog-media](../blog-media/SKILL.md) 참고)
@@ -33,11 +34,34 @@ description: Use when writing a trends-section Blog_Contents post that introduce
 5. 정리: 기본 정보 표(저장소, 라이선스, 언어·플랫폼, 확인한 버전과 날짜).
    비슷한 도구와의 비교는 필요할 때만, 사실 위주로 쓴다.
 
+### 핵심 요약 박스
+
+박스만 읽고 지나가는 독자도 대상이 무엇이고 무엇을 할 수 있는지 알게 한다.
+blockquote는 tech/trends 글에서 콜아웃으로 보인다.
+
+```markdown
+> **핵심 요약**
+> - Anime.js는 CSS·SVG·자바스크립트 객체 값을 같은 `animate()` 호출로 움직이는 MIT 라이선스 애니메이션 라이브러리다.
+> - 타임라인, 스크롤 연동, 드래그, SVG 모핑, 텍스트 분할 기능을 모듈로 제공한다.
+> - `npm i animejs`로 설치하며, 2026년 12월 1일 기준 최신 버전은 v4.5.0이다.
+```
+
+- bullet은 3~5개, 각각 한 문장이다.
+- 첫 bullet은 대상 이름을 주어로 "무엇인지"를 쓴다. 나머지 순서는 대상에
+  따라 정한다.
+  - 도구·프로젝트·서비스·행사: 무엇을 할 수 있는지, 어떻게 써 보는지(설치·
+    참여 방법, 기준 버전, 라이선스)
+  - 글·발언·사건: 핵심 주장이나 내용, 근거나 경과, 반응이나 확인된 사실
+- 본문에 있는 내용만 넣는다. 수치·버전은 본문에서 출처를 확인한 것만 쓴다.
+- 금지 사항(전달·인용 형식, 의견, 홍보 문구)이 박스에도 그대로 적용된다.
+
 ## 사실 확인
 
 - 버전, 라이선스, 지원 플랫폼, 설치 명령은 [fetch-source](../fetch-source/SKILL.md)로
   공식 저장소나 문서에서 직접 확인한다. 확인하지 못한 것은 쓰지 않거나
   물어본다.
+- 글을 다 쓰면 [fact-check](../fact-check/SKILL.md)로 본문과 핵심 요약 박스의
+  주장을 출처와 대조한다.
 - 사용법 명령을 직접 실행해 보는 것은 요청받았을 때만, 레포 밖 임시 폴더에서
   한다.
 - 공식 저장소나 사이트는 글 앞부분이나 정리 부분에서 링크 카드로 소개해도
@@ -46,12 +70,19 @@ description: Use when writing a trends-section Blog_Contents post that introduce
 ## 경로
 
 `contents/trends/<하위폴더>/<slug>.md`. 새 하위 폴더면 `_category.md`도
-만든다. `related`는 쓰지 않는다.
+만든다.
+
+`related` 필드는 같은 대상을 다룬 짝 글이 다른 섹션에 있을 때만 쓴다(예: 같은
+대상의 동작 원리를 설명한 tech 글, 이 글에 반응한 essays 글). 짝 글 양쪽이
+서로를 가리키게 하고, 같은 섹션 글끼리는 쓰지 않는다(같은 섹션 글은 본문 내부
+링크로 연결한다, CLAUDE.md §4).
 
 ## self-check (trends 전용, §3 공통 규칙에 더해)
 
 - `##` 소제목이 3개 이상인가
-- `related` 필드를 쓰지 않았는가
+- `related`를 썼다면 다른 섹션의 짝 글을 가리키고, 짝 글도 이 글을 가리키는가
 - "~라고 소개했다/설명한다/한다" 같은 전달·인용 문장이 없는가
 - 1인칭 의견, 감상, 홍보 문구가 없는가
 - 버전·라이선스·플랫폼·설치 명령을 공식 소스에서 직접 확인했는가
+- 개요 절 끝에 `> **핵심 요약**` 박스가 있고, bullet이 3~5개이며 본문에 없는
+  내용이나 의견·홍보 문구가 없는가
