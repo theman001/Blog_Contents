@@ -73,5 +73,5 @@
   <line x1="972" y1="415" x2="1006" y2="415" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
 
   <text x="40" y="530" font-size="16" fill="#475569">검색 대상은 일일 노트와 MEMORY.md다. 모델은 이 검색을 도구로 필요할 때 호출한다(Agentic RAG).</text>
-  <text x="40" y="560" font-size="16" fill="#475569">가중치 0.7 / 0.3과 감쇠 기간 30일은 원문이 분석한 스냅샷(v2026.10.3) 기준이다.</text>
+  <text x="40" y="560" font-size="16" fill="#475569">가중치 0.7 / 0.3과 감쇠 기간 30일은 Grootendorst가 분석한 스냅샷(v2026.10.3) 기준이다.</text>
 </svg>

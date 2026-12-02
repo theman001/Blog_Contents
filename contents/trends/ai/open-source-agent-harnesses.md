@@ -14,7 +14,7 @@ related: "tech/ai/agent-harness-anatomy"
 Pi, OpenCode, Hermes Agent, OpenClaw는 모두 MIT 라이선스의 오픈소스 하네스다. 네 프로젝트는 코드를 읽고 고치고 실행하는 코딩 코어를 공유한다. 그중 Hermes Agent와 OpenClaw는 채팅 앱 연결, 개인 메모리, 예약 실행으로 이루어진 개인 비서 계층을 더 갖췄다. 그림 1은 네 하네스의 성격과 규모를 한 장에 모은 것이다.
 
 ![Pi, OpenCode, Hermes Agent, OpenClaw 네 개의 카드가 나란히 있고, 각 카드에 언어와 개발 주체, 한 줄 성격, 주요 기능 네 가지, 코어와 전체 코드 줄 수, 첫 턴 토큰 수가 적혀 있다. 아래 띠는 네 하네스가 공유하는 코딩 코어와 Hermes Agent·OpenClaw에만 있는 개인 비서 계층을 구분한다](./assets/open-source-agent-harnesses-map.svg)
-*그림 1. 오픈소스 에이전트 하네스 4종의 성격과 규모 (원문 스냅샷 기준)*
+*그림 1. 오픈소스 에이전트 하네스 4종의 성격과 규모 (Grootendorst가 분석한 스냅샷 기준)*
 
 네 하네스의 소스 코드는 Maarten Grootendorst의 "A Visual Guide to Agent Harnesses"(2026년 11월 30일)가 특정 스냅샷(Pi v1.2.0, OpenCode v2.0.29, Hermes 0e427d7, OpenClaw v2026.10.3)을 고정해 30여 장의 그림으로 비교했다. 국내에는 12월 1일 GeekNews에 소개되었다. 이 글의 규모·토큰·압축 수치는 그 스냅샷 기준이고, 설치 방법과 현재 기능은 2026년 12월 1일 각 공식 저장소의 README 기준이다. 압축, 세션 저장, 메모리 검색이 내부에서 어떻게 동작하는지는 관련 tech 글에서 다룬다.
 
@@ -32,7 +32,7 @@ Pi는 최소 기능으로 시작해 사용자가 필요한 기능을 붙여 쓰�
 
 주요 기능은 다음과 같다.
 
-- **컨텍스트 압축**: 200k 창 기준으로 184k에 이르면 오래된 턴을 요약하고 최근 20k 토큰은 원문 그대로 남긴다.
+- **컨텍스트 압축**: 200k 창 기준으로 184k에 이르면 오래된 턴을 요약하고 최근 20k 토큰은 요약하지 않고 그대로 남긴다.
 - **분기되는 세션**: 각 턴을 `session.jsonl`에 `id`와 `parent`로 기록한다. 이전 턴으로 돌아가 다른 방향으로 대화를 이어 가면 git 브랜치처럼 갈래가 생긴다.
 - **부분 편집과 출력 잘라내기**: `edit` 도구는 바꿀 줄만 고친다. 긴 명령 출력은 디스크에 저장하고 마지막 2,000줄과 파일 경로만 모델에 넘긴다.
 - **실행 중 지시**: 에이전트가 일하는 동안 메시지를 보낼 수 있다. `steer` 메시지는 다음 LLM 호출에 바로 반영되고, `follow-up` 메시지는 작업이 끝난 뒤 새 턴으로 처리된다.
@@ -127,7 +127,7 @@ Windows는 PowerShell에서 `iwr -useb https://openclaw.ai/install.ps1 | iex`로
 
 ## 한눈에 비교
 
-아래 표는 원문이 분석한 스냅샷 기준이다. 압축 시점은 200k 컨텍스트 창을 기준으로 한 값이다.
+아래 표는 Grootendorst가 분석한 스냅샷 기준이다. 압축 시점은 200k 컨텍스트 창을 기준으로 한 값이다.
 
 | 항목 | Pi | OpenCode | Hermes Agent | OpenClaw |
 | --- | --- | --- | --- | --- |
@@ -140,7 +140,7 @@ Windows는 PowerShell에서 `iwr -useb https://openclaw.ai/install.ps1 | iex`로
 | 세션을 넘는 기억 | `/tree`로 수동 재개 | CLI·웹·앱이 세션 공유 | 에이전트가 쓰고 학습한 파일 | 벡터·BM25 검색, 드리밍 |
 | 구조적 제약 | 단일 프로세스, 내장 권한 제한과 데몬 없음 | 서버 구성이 필요하고 첫 턴 컨텍스트가 Pi보다 큼 | 첫 턴 도구 스키마가 가장 큼 (약 9.9k) | 저장소가 가장 크고 시작 시 작업 공간 파일을 읽음 |
 
-원문은 네 하네스의 출발점으로 책 *An Illustrated Guide to AI Agents*의 교육용 하네스 TinyAgent(약 600줄, Python)도 함께 다룬다. TinyAgent는 ReAct 루프를 처음부터 익히기 위한 구현이라 압축, 출력 잘라내기, 세션 저장이 없다.
+Grootendorst의 글은 네 하네스의 출발점으로 책 *An Illustrated Guide to AI Agents*의 교육용 하네스 TinyAgent(약 600줄, Python)도 함께 다룬다. TinyAgent는 ReAct 루프를 처음부터 익히기 위한 구현이라 압축, 출력 잘라내기, 세션 저장이 없다.
 
 ## 정리
 
@@ -155,7 +155,7 @@ Windows는 PowerShell에서 `iwr -useb https://openclaw.ai/install.ps1 | iex`로
 | 확인한 버전 | v1.7.0 (2026-11-27) | v2.4.3 (2026-11-29) | v0.23.5 (2026-11-28) | v2026.11.13 (2026-12-01) |
 | 공식 사이트 | pi.dev | opencode.ai | hermes-agent.nousresearch.com | openclaw.ai |
 
-버전은 2026년 12월 1일 각 저장소의 릴리스 목록에서 확인했다. OpenCode 저장소는 v1 계열의 v1.19.6에 "Latest" 표시가 붙어 있고, v2 계열의 최신 릴리스는 v2.4.3이다. 원문 분석 이후에도 네 프로젝트 모두 릴리스가 이어지고 있어, 기능과 수치는 최신 버전에서 달라졌을 수 있다.
+버전은 2026년 12월 1일 각 저장소의 릴리스 목록에서 확인했다. OpenCode 저장소는 v1 계열의 v1.19.6에 "Latest" 표시가 붙어 있고, v2 계열의 최신 릴리스는 v2.4.3이다. Grootendorst의 분석 이후에도 네 프로젝트 모두 릴리스가 이어지고 있어, 기능과 수치는 최신 버전에서 달라졌을 수 있다.
 
 ```link
 url: https://github.com/earendil-works/pi

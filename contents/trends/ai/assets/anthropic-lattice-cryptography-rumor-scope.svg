@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="sans-serif">
+  <rect width="1200" height="675" fill="#f8fafc"/>
+  <text x="600" y="58" text-anchor="middle" font-size="32" font-weight="700" fill="#0f172a">이번 결과가 닿는 범위</text>
+  <text x="600" y="96" text-anchor="middle" font-size="19" fill="#475569">CIRG 초기 평가와 Trail of Bits 해설 기준</text>
+
+  <g font-size="19" fill="#0f172a" text-anchor="middle">
+    <!-- column 1 -->
+    <rect x="40" y="130" width="360" height="440" rx="16" fill="#ffffff" stroke="#d97706" stroke-width="3"/>
+    <rect x="40" y="130" width="360" height="64" rx="16" fill="#fef3c7"/>
+    <rect x="40" y="170" width="360" height="24" fill="#fef3c7"/>
+    <text x="220" y="171" font-size="22" font-weight="700" fill="#92400e">양자 공격이 점근적으로 빨라짐</text>
+    <text x="220" y="240" font-weight="700">구조화 격자</text>
+    <text x="220" y="275">저랭크 모듈 격자</text>
+    <text x="220" y="303">(2의 거듭제곱 원분환)</text>
+    <text x="220" y="341">Ring-LWE·Module-LWE 일부</text>
+    <text x="220" y="379">ML-KEM·ML-DSA의 기반 구조</text>
+    <rect x="65" y="415" width="310" height="130" rx="12" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+    <text x="220" y="452" font-size="18" font-weight="700" fill="#92400e">표준 파라미터에서는</text>
+    <text x="220" y="482" font-size="18">기존 공격보다 훨씬 느림</text>
+    <text x="220" y="514" font-size="18">2<tspan baseline-shift="super" font-size="13">1000</tspan>번의 양자 연산으로도 부족</text>
+
+    <!-- column 2 -->
+    <rect x="420" y="130" width="360" height="440" rx="16" fill="#ffffff" stroke="#2563eb" stroke-width="3"/>
+    <rect x="420" y="130" width="360" height="64" rx="16" fill="#dbeafe"/>
+    <rect x="420" y="170" width="360" height="24" fill="#dbeafe"/>
+    <text x="600" y="171" font-size="22" font-weight="700" fill="#1e40af">개선 없음 · 근거 강화</text>
+    <text x="600" y="240" font-weight="700">비구조 격자 (일반 LWE)</text>
+    <text x="600" y="275">고전·양자 공격 모두</text>
+    <text x="600" y="303">개선 없음</text>
+    <text x="600" y="341">논문 2~4가</text>
+    <text x="600" y="369">이론적 근거를 보강</text>
+    <rect x="445" y="415" width="310" height="130" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+    <text x="600" y="452" font-size="18" font-weight="700" fill="#1e40af">구조화 격자도</text>
+    <text x="600" y="482" font-size="18">고전(비양자) 공격은</text>
+    <text x="600" y="514" font-size="18">개선되지 않음</text>
+
+    <!-- column 3 -->
+    <rect x="800" y="130" width="360" height="440" rx="16" fill="#ffffff" stroke="#059669" stroke-width="3"/>
+    <rect x="800" y="130" width="360" height="64" rx="16" fill="#d1fae5"/>
+    <rect x="800" y="170" width="360" height="24" fill="#d1fae5"/>
+    <text x="980" y="171" font-size="22" font-weight="700" fill="#065f46">영향 없음</text>
+    <text x="980" y="240">RSA</text>
+    <text x="980" y="278">타원곡선 암호(ECC)</text>
+    <text x="980" y="316">대칭키 암호, 해시</text>
+    <text x="980" y="354">부호 기반·다변수·</text>
+    <text x="980" y="382">아이소제니 기반 PQC</text>
+    <rect x="825" y="415" width="310" height="130" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+    <text x="980" y="452" font-size="18" font-weight="700" fill="#065f46">소문이 겨냥한</text>
+    <text x="980" y="482" font-size="18">RSA-2048과는</text>
+    <text x="980" y="514" font-size="18">관계없는 결과</text>
+  </g>
+
+  <text x="600" y="625" text-anchor="middle" font-size="18" fill="#475569">랭크 의존성이나 상수가 개선되면 표준 파라미터에 대한 비용이 달라질 수 있어, 후속 연구를 지켜보는 상태</text>
+</svg>

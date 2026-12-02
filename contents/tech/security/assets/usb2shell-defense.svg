@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+    <marker id="garrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#15803d"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="675" fill="#f8fafc"/>
+
+  <text x="600" y="52" text-anchor="middle" font-size="26" font-weight="bold" fill="#0f172a">대응책이 흐름을 끊는 위치</text>
+
+  <!-- flow boxes -->
+  <rect x="40" y="100" width="250" height="110" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+  <text x="165" y="150" text-anchor="middle" font-size="19" font-weight="bold" fill="#7f1d1d">USB 장치 연결</text>
+  <text x="165" y="180" text-anchor="middle" font-size="16" fill="#7f1d1d">공격의 시작점</text>
+
+  <rect x="330" y="100" width="250" height="110" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="455" y="150" text-anchor="middle" font-size="19" font-weight="bold" fill="#1e3a8a">USB 장치 인증</text>
+  <text x="455" y="180" text-anchor="middle" font-size="16" fill="#1e3a8a">드라이버 바인딩 전 단계</text>
+
+  <rect x="620" y="100" width="250" height="110" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="745" y="150" text-anchor="middle" font-size="19" font-weight="bold" fill="#1e3a8a">저장장치 드라이버</text>
+  <text x="745" y="180" text-anchor="middle" font-size="16" fill="#1e3a8a" font-family="monospace">usb-storage / uas</text>
+
+  <rect x="910" y="100" width="250" height="110" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="1035" y="145" text-anchor="middle" font-size="19" font-weight="bold" fill="#1e3a8a">SCSI 스캔</text>
+  <text x="1035" y="180" text-anchor="middle" font-size="15" fill="#1e3a8a" font-family="monospace">scsi_cdl_enable()</text>
+
+  <line x1="292" y1="155" x2="326" y2="155" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="582" y1="155" x2="616" y2="155" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="872" y1="155" x2="906" y2="155" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- defense connectors -->
+  <line x1="455" y1="280" x2="455" y2="216" stroke="#15803d" stroke-width="3" marker-end="url(#garrow)"/>
+  <line x1="745" y1="280" x2="745" y2="216" stroke="#15803d" stroke-width="3" marker-end="url(#garrow)"/>
+  <line x1="1035" y1="280" x2="1035" y2="216" stroke="#15803d" stroke-width="3" marker-end="url(#garrow)"/>
+
+  <!-- defense 1 -->
+  <rect x="330" y="285" width="250" height="200" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="455" y="320" text-anchor="middle" font-size="18" font-weight="bold" fill="#14532d">USB 장치 인증</text>
+  <text x="455" y="354" text-anchor="middle" font-size="15" fill="#14532d" font-family="monospace">authorized_default=0</text>
+  <text x="455" y="380" text-anchor="middle" font-size="16" fill="#14532d">USBGuard 허용 목록</text>
+  <text x="455" y="420" text-anchor="middle" font-size="16" fill="#14532d">허가 전에는 드라이버가</text>
+  <text x="455" y="446" text-anchor="middle" font-size="16" fill="#14532d">붙지 않아 스캔이 없다</text>
+
+  <!-- defense 2 -->
+  <rect x="620" y="285" width="250" height="200" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="745" y="320" text-anchor="middle" font-size="18" font-weight="bold" fill="#14532d">모듈 차단</text>
+  <text x="745" y="354" text-anchor="middle" font-size="16" fill="#14532d">빌드에서 빼거나</text>
+  <text x="745" y="380" text-anchor="middle" font-size="16" fill="#14532d">modprobe로 로드 차단</text>
+  <text x="745" y="420" text-anchor="middle" font-size="16" fill="#14532d">저장장치 경로 자체를</text>
+  <text x="745" y="446" text-anchor="middle" font-size="16" fill="#14532d">없앤다</text>
+
+  <!-- defense 3 -->
+  <rect x="910" y="285" width="250" height="200" rx="10" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/>
+  <text x="1035" y="320" text-anchor="middle" font-size="18" font-weight="bold" fill="#14532d">커널 패치</text>
+  <text x="1035" y="354" text-anchor="middle" font-size="15" fill="#14532d" font-family="monospace">3d676e458fe0</text>
+  <text x="1035" y="380" text-anchor="middle" font-size="16" fill="#14532d">길이 필드를 검증하고</text>
+  <text x="1035" y="406" text-anchor="middle" font-size="16" fill="#14532d">어긋나면 -EINVAL</text>
+  <text x="1035" y="446" text-anchor="middle" font-size="16" font-weight="bold" fill="#14532d">근본 해결</text>
+
+  <!-- labels row -->
+  <text x="455" y="515" text-anchor="middle" font-size="15" fill="#334155">완화: 포트·버스 단위 적용 가능</text>
+  <text x="745" y="515" text-anchor="middle" font-size="15" fill="#334155">완화: 시스템 전체에 적용</text>
+  <text x="1035" y="515" text-anchor="middle" font-size="15" fill="#334155">해결: 취약 코드 자체를 고침</text>
+
+  <!-- bottom note -->
+  <rect x="40" y="550" width="1120" height="90" rx="8" fill="#e2e8f0"/>
+  <text x="600" y="586" text-anchor="middle" font-size="17" fill="#0f172a">패치가 적용되면 길이가 맞지 않는 응답은 버퍼를 건드리기 전에 거부된다</text>
+  <text x="600" y="616" text-anchor="middle" font-size="17" fill="#0f172a">인증과 모듈 차단은 패치 전까지 장치가 취약 함수에 닿지 못하게 막는다</text>
+</svg>

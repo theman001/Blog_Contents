@@ -66,5 +66,5 @@
   <text x="630" y="575" font-size="19" font-weight="700" fill="#be185d">개인 비서 계층</text>
   <text x="790" y="575" font-size="17" fill="#0f172a">채팅 연결·개인 메모리·예약 실행</text>
 
-  <text x="600" y="636" text-anchor="middle" font-size="14" fill="#64748b">원문 스냅샷 기준: Pi v1.2.0 · OpenCode v2.0.29 · Hermes 0e427d7 · OpenClaw v2026.10.3 / 줄 수는 테스트·문서·예제·생성 코드 제외</text>
+  <text x="600" y="636" text-anchor="middle" font-size="14" fill="#64748b">분석 스냅샷 기준: Pi v1.2.0 · OpenCode v2.0.29 · Hermes 0e427d7 · OpenClaw v2026.10.3 / 줄 수는 테스트·문서·예제·생성 코드 제외</text>
 </svg>

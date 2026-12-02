@@ -35,7 +35,7 @@ url: https://psyche.co/guides/how-to-take-notes-that-actually-help-you-learn
 
 ## 손필기가 학습에 유리한 이유
 
-손으로 쓰는 필기가 노트북 타이핑보다 학습에 유리하다는 말에는 근거가 있지만, 그 원인은 손글씨 동작 자체보다 속도에 있다. 손필기는 타이핑보다 훨씬 느려서 들리는 단어와 세부 내용을 전부 적기 어렵다. 그래서 종이에 옮기기 전에 무엇이 가장 중요한지 먼저 판단해야 하고, 이 선별이 학습으로 이어지는 처리 과정이 된다. 원문은 이 부분의 근거로 Flanigan 외(2024)의 메타분석 "Typed Versus Handwritten Lecture Notes and College Student Achievement"(Educational Psychology Review)를 링크한다.
+손으로 쓰는 필기가 노트북 타이핑보다 학습에 유리하다는 말에는 근거가 있지만, 그 원인은 손글씨 동작 자체보다 속도에 있다. 손필기는 타이핑보다 훨씬 느려서 들리는 단어와 세부 내용을 전부 적기 어렵다. 그래서 종이에 옮기기 전에 무엇이 가장 중요한지 먼저 판단해야 하고, 이 선별이 학습으로 이어지는 처리 과정이 된다. Nebel은 이 부분의 근거로 Flanigan 외(2024)의 메타분석 "Typed Versus Handwritten Lecture Notes and College Student Achievement"(Educational Psychology Review)를 링크한다.
 
 종이에서는 개념 사이를 자유롭게 오가거나 다이어그램처럼 내용을 시각적으로 배치하기도 쉽다. 같은 일을 전자기기로도 할 수 있지만 대부분의 사람에게는 더 번거롭다.
 
@@ -81,12 +81,12 @@ url: https://psyche.co/guides/how-to-take-notes-that-actually-help-you-learn
 2. **단서**: 필기가 끝난 뒤 채운다. 다룬 내용을 다시 생각하게 만드는 질문이나 가장 중요한 내용을 가리키는 짧은 문구를 적는다. 이해하지 못한 부분을 적어 두면 더 복습하거나 확인할 대상이 분명해진다. 상황에 따라 노트를 쓰는 도중에 채우기도 한다.
 3. **요약**: 마지막으로, 듣거나 읽은 내용에서 나온 큰 그림을 자기 말로 쓴다. 이 단계에서 내용 전체가 무엇을 뜻하는지, 다른 학습 내용과 어떻게 맞물리는지 한 걸음 물러나 생각하게 된다.
 
-그림 2는 원문 저자가 알렉산더 해밀턴의 성장 과정을 코넬 방식으로 정리한 노트다. 왼쪽 단서 칸에는 "What was unusual about Hamilton's upbringing?", "How did he rise so quickly?"처럼 복습 때 답할 질문이 있다. 오른쪽 노트 칸에는 카리브해 네비스섬 출생, 서기로 일하며 쓴 허리케인 글, King's College 진학, 워싱턴의 부관 시절 같은 요점이 줄표 목록으로 적혀 있다. 아래 요약 칸은 이 내용을 불리한 배경에서 출발해 저명한 정치인이 되기까지의 과정이라는 한 문단으로 묶는다. 출생 연도 옆에 "not sure"라고 적은 것처럼, 확실하지 않은 정보를 노트에 표시해 두는 것도 이 방식에 포함된다.
+그림 2는 Nebel이 알렉산더 해밀턴의 성장 과정을 코넬 방식으로 정리한 노트다. 왼쪽 단서 칸에는 "What was unusual about Hamilton's upbringing?", "How did he rise so quickly?"처럼 복습 때 답할 질문이 있다. 오른쪽 노트 칸에는 카리브해 네비스섬 출생, 서기로 일하며 쓴 허리케인 글, King's College 진학, 워싱턴의 부관 시절 같은 요점이 줄표 목록으로 적혀 있다. 아래 요약 칸은 이 내용을 불리한 배경에서 출발해 저명한 정치인이 되기까지의 과정이라는 한 문단으로 묶는다. 출생 연도 옆에 "not sure"라고 적은 것처럼, 확실하지 않은 정보를 노트에 표시해 두는 것도 이 방식에 포함된다.
 
 ![줄 노트에 손글씨로 쓴 코넬 노트 예시. 맨 위 제목은 Hamilton's early life다. 왼쪽 좁은 단서 칸에는 해밀턴의 성장 과정에서 특이했던 점, 워싱턴과의 관계, 미국에 건너온 방법, 빠르게 성장한 이유를 묻는 질문 네 개가 있다. 오른쪽 넓은 노트 칸에는 네비스섬 출생, 부모 사정, 서기 시절의 허리케인 글, King's College 진학, 뉴욕 민병대 입대, 워싱턴의 부관, 요크타운 지휘, 재산과 연줄 없는 배경 같은 요점이 줄표 목록으로 있다. 페이지 아래 요약 칸에는 해밀턴이 불리한 배경에서 저명한 정치인이 된 과정을 정리한 문단이 있다](./assets/note-taking-for-learning-cornell-example.png)
 *그림 2. 코넬 노트 예시: 해밀턴의 성장 과정*
 
-단서 영역은 복습 단계에서 인출 단서(retrieval cue)로 쓰인다. 노트 칸을 가리고 단서만 보며 내용을 떠올리는 인출 연습이 가능해지는데, 인출 연습은 효과가 매우 큰 학습 전략으로 알려져 있다. 원문은 그 근거로 Carpenter, Pan, Butler(2022)의 "The science of effective learning with spacing and retrieval practice"(Nature Reviews Psychology)를 링크한다.
+단서 영역은 복습 단계에서 인출 단서(retrieval cue)로 쓰인다. 노트 칸을 가리고 단서만 보며 내용을 떠올리는 인출 연습이 가능해지는데, 인출 연습은 효과가 매우 큰 학습 전략으로 알려져 있다. Nebel은 그 근거로 Carpenter, Pan, Butler(2022)의 "The science of effective learning with spacing and retrieval practice"(Nature Reviews Psychology)를 링크한다.
 
 코넬 필기법은 같은 내용을 노트로 기록하고, 단서로 질문화하고, 요약으로 압축하는 세 가지 방식으로 거듭 처리하게 만든다. 이 반복 처리가 코넬 필기법이 동작하는 원리다.
 
