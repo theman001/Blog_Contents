@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="sans-serif">
+  <rect x="0" y="0" width="1200" height="640" fill="#f4f5f7"/>
+
+  <!-- user -->
+  <rect x="40" y="270" width="120" height="70" rx="10" fill="#ffffff" stroke="#8a93a6" stroke-width="2"/>
+  <text x="100" y="312" text-anchor="middle" font-size="20" fill="#1b2330">사용자</text>
+
+  <!-- agent -->
+  <rect x="215" y="250" width="200" height="110" rx="10" fill="#ece7fe" stroke="#7a5af5" stroke-width="2"/>
+  <text x="315" y="295" text-anchor="middle" font-size="20" fill="#1b2330">Claude Code</text>
+  <text x="315" y="322" text-anchor="middle" font-size="17" fill="#3a4151">(코딩 에이전트)</text>
+
+  <!-- arrows user->agent -->
+  <line x1="160" y1="305" x2="212" y2="305" stroke="#1b2330" stroke-width="2.5" marker-end="url(#ah)"/>
+
+  <!-- arrow agent->REA, labeled MCP -->
+  <line x1="415" y1="305" x2="486" y2="305" stroke="#1b2330" stroke-width="2.5" marker-end="url(#ah)"/>
+  <text x="450" y="292" text-anchor="middle" font-size="15" fill="#3a4151">MCP 호출</text>
+
+  <!-- REA container -->
+  <rect x="490" y="120" width="420" height="410" rx="14" fill="#eef1f6" stroke="#2f6fed" stroke-width="2.5"/>
+  <text x="700" y="152" text-anchor="middle" font-size="19" fill="#1b2330">REA · ARM 분석 보드 위 도커 컨테이너</text>
+
+  <!-- static engine -->
+  <rect x="520" y="185" width="360" height="130" rx="10" fill="#e3ecfd" stroke="#2f6fed" stroke-width="2"/>
+  <text x="700" y="225" text-anchor="middle" font-size="19" fill="#1b2330">정적 분석 엔진</text>
+  <text x="700" y="255" text-anchor="middle" font-size="15" fill="#3a4151">디컴파일 · 함수/클래스</text>
+  <text x="700" y="280" text-anchor="middle" font-size="15" fill="#3a4151">상호참조 · 기능 추적</text>
+
+  <!-- dynamic env -->
+  <rect x="520" y="345" width="360" height="130" rx="10" fill="#e2f4ec" stroke="#1f9d6b" stroke-width="2"/>
+  <text x="700" y="385" text-anchor="middle" font-size="19" fill="#1b2330">동적 분석 환경</text>
+  <text x="700" y="415" text-anchor="middle" font-size="15" fill="#3a4151">안드로이드 컨테이너 · ADB</text>
+  <text x="700" y="440" text-anchor="middle" font-size="15" fill="#3a4151">패킷 캡처 · 네이티브 콜</text>
+
+  <!-- target app -->
+  <rect x="975" y="235" width="195" height="150" rx="10" fill="#fbefdc" stroke="#d98324" stroke-width="2"/>
+  <text x="1072" y="298" text-anchor="middle" font-size="18" fill="#1b2330">분석 대상 앱</text>
+  <text x="1072" y="325" text-anchor="middle" font-size="14" fill="#3a4151">(카카오톡</text>
+  <text x="1072" y="345" text-anchor="middle" font-size="14" fill="#3a4151">안드로이드 앱)</text>
+
+  <!-- static->target : read code -->
+  <line x1="880" y1="250" x2="972" y2="285" stroke="#2f6fed" stroke-width="2.5" marker-end="url(#ah)"/>
+  <text x="930" y="250" text-anchor="middle" font-size="14" fill="#2f6fed">코드로 읽기</text>
+
+  <!-- dynamic->target : observe run -->
+  <line x1="880" y1="410" x2="972" y2="360" stroke="#1f9d6b" stroke-width="2.5" marker-end="url(#ah)"/>
+  <text x="930" y="420" text-anchor="middle" font-size="14" fill="#1f9d6b">실행으로 관찰</text>
+
+  <!-- output band -->
+  <rect x="490" y="555" width="680" height="60" rx="10" fill="#ffffff" stroke="#8a93a6" stroke-width="2"/>
+  <text x="830" y="592" text-anchor="middle" font-size="17" fill="#1b2330">분석 결과 → 섹션별 문서 → 웹 클라이언트(중계 서버 · 웹 화면)</text>
+
+  <!-- REA -> output -->
+  <line x1="700" y1="530" x2="700" y2="553" stroke="#1b2330" stroke-width="2.5" marker-end="url(#ah)"/>
+
+  <defs>
+    <marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#1b2330"/>
+    </marker>
+  </defs>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" font-family="sans-serif">
+  <rect x="0" y="0" width="1200" height="460" fill="#f4f5f7"/>
+
+  <!-- 5 pipeline boxes -->
+  <g>
+    <rect x="20" y="120" width="200" height="110" rx="10" fill="#e3ecfd" stroke="#2f6fed" stroke-width="2"/>
+    <text x="120" y="170" text-anchor="middle" font-size="18" fill="#1b2330">바이너리 열기</text>
+    <text x="120" y="196" text-anchor="middle" font-size="13" fill="#3a4151">분석 대상 로드</text>
+  </g>
+  <g>
+    <rect x="262" y="120" width="200" height="110" rx="10" fill="#e3ecfd" stroke="#2f6fed" stroke-width="2"/>
+    <text x="362" y="170" text-anchor="middle" font-size="18" fill="#1b2330">함수 · 클래스</text>
+    <text x="362" y="196" text-anchor="middle" font-size="13" fill="#3a4151">목록 받기</text>
+  </g>
+  <g>
+    <rect x="504" y="120" width="200" height="110" rx="10" fill="#e3ecfd" stroke="#2f6fed" stroke-width="2"/>
+    <text x="604" y="170" text-anchor="middle" font-size="18" fill="#1b2330">의사코드</text>
+    <text x="604" y="196" text-anchor="middle" font-size="13" fill="#3a4151">디컴파일 결과</text>
+  </g>
+  <g>
+    <rect x="746" y="120" width="200" height="110" rx="10" fill="#e3ecfd" stroke="#2f6fed" stroke-width="2"/>
+    <text x="846" y="170" text-anchor="middle" font-size="18" fill="#1b2330">상호참조 추적</text>
+    <text x="846" y="196" text-anchor="middle" font-size="13" fill="#3a4151">호출관계 넓히기</text>
+  </g>
+  <g>
+    <rect x="988" y="120" width="200" height="110" rx="10" fill="#e3ecfd" stroke="#2f6fed" stroke-width="2"/>
+    <text x="1088" y="170" text-anchor="middle" font-size="18" fill="#1b2330">기능 단위 추적</text>
+    <text x="1088" y="196" text-anchor="middle" font-size="13" fill="#3a4151">한 동작의 경로</text>
+  </g>
+
+  <!-- arrows -->
+  <line x1="220" y1="175" x2="260" y2="175" stroke="#1b2330" stroke-width="2.5" marker-end="url(#ah)"/>
+  <line x1="462" y1="175" x2="502" y2="175" stroke="#1b2330" stroke-width="2.5" marker-end="url(#ah)"/>
+  <line x1="704" y1="175" x2="744" y2="175" stroke="#1b2330" stroke-width="2.5" marker-end="url(#ah)"/>
+  <line x1="946" y1="175" x2="986" y2="175" stroke="#1b2330" stroke-width="2.5" marker-end="url(#ah)"/>
+
+  <!-- memo boxes -->
+  <rect x="40" y="310" width="520" height="90" rx="10" fill="#ffffff" stroke="#8a93a6" stroke-width="2"/>
+  <text x="300" y="348" text-anchor="middle" font-size="16" fill="#1b2330">대용량 앱은 관심 패키지로</text>
+  <text x="300" y="374" text-anchor="middle" font-size="16" fill="#1b2330">로드 범위를 좁힌다</text>
+
+  <rect x="640" y="310" width="520" height="90" rx="10" fill="#ffffff" stroke="#8a93a6" stroke-width="2"/>
+  <text x="900" y="348" text-anchor="middle" font-size="16" fill="#1b2330">독립 영역은 서브에이전트로</text>
+  <text x="900" y="374" text-anchor="middle" font-size="16" fill="#1b2330">병렬 분석한다</text>
+
+  <text x="600" y="70" text-anchor="middle" font-size="20" fill="#1b2330">정적 분석 단계 (왼쪽에서 오른쪽)</text>
+
+  <defs>
+    <marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#1b2330"/>
+    </marker>
+  </defs>
+</svg>

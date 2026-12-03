@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" font-family="sans-serif">
+  <rect x="0" y="0" width="1000" height="600" fill="#f4f5f7"/>
+
+  <!-- center -->
+  <rect x="390" y="270" width="220" height="64" rx="12" fill="#ece7fe" stroke="#7a5af5" stroke-width="2.5"/>
+  <text x="500" y="308" text-anchor="middle" font-size="19" fill="#1b2330">상관 분석 (correlate)</text>
+
+  <!-- top node: static -->
+  <rect x="360" y="60" width="280" height="96" rx="10" fill="#e3ecfd" stroke="#2f6fed" stroke-width="2"/>
+  <text x="500" y="100" text-anchor="middle" font-size="19" fill="#1b2330">정적 분석</text>
+  <text x="500" y="128" text-anchor="middle" font-size="15" fill="#3a4151">코드로 가설을 세운다</text>
+
+  <!-- bottom-right node: dynamic -->
+  <rect x="640" y="440" width="300" height="100" rx="10" fill="#e2f4ec" stroke="#1f9d6b" stroke-width="2"/>
+  <text x="790" y="482" text-anchor="middle" font-size="19" fill="#1b2330">동적 분석</text>
+  <text x="790" y="510" text-anchor="middle" font-size="15" fill="#3a4151">앱 실행 · 트래픽/콜 관찰</text>
+
+  <!-- bottom-left node: confirm -->
+  <rect x="60" y="440" width="300" height="100" rx="10" fill="#fbefdc" stroke="#d98324" stroke-width="2"/>
+  <text x="210" y="482" text-anchor="middle" font-size="19" fill="#1b2330">가설 확정 · 수정</text>
+  <text x="210" y="510" text-anchor="middle" font-size="15" fill="#3a4151">관찰값으로 고친다</text>
+
+  <!-- cycle arrows -->
+  <!-- static -> dynamic -->
+  <line x1="620" y1="150" x2="790" y2="436" stroke="#1b2330" stroke-width="2.5" marker-end="url(#ah)"/>
+  <text x="742" y="300" text-anchor="middle" font-size="15" fill="#1b2330" transform="rotate(59 742 300)">실행해 확인</text>
+
+  <!-- dynamic -> confirm -->
+  <line x1="636" y1="500" x2="364" y2="500" stroke="#1b2330" stroke-width="2.5" marker-end="url(#ah)"/>
+  <text x="500" y="488" text-anchor="middle" font-size="15" fill="#1b2330">관찰값 넘기기</text>
+
+  <!-- confirm -> static -->
+  <line x1="210" y1="436" x2="378" y2="150" stroke="#1b2330" stroke-width="2.5" marker-end="url(#ah)"/>
+  <text x="250" y="300" text-anchor="middle" font-size="15" fill="#1b2330" transform="rotate(-59 250 300)">고쳐서 다시</text>
+
+  <!-- side notes -->
+  <rect x="30" y="190" width="250" height="88" rx="10" fill="#ffffff" stroke="#8a93a6" stroke-width="2"/>
+  <text x="155" y="226" text-anchor="middle" font-size="15" fill="#1b2330">정적이 못 보는 것:</text>
+  <text x="155" y="250" text-anchor="middle" font-size="15" fill="#3a4151">런타임에 정해지는 값</text>
+
+  <rect x="720" y="190" width="250" height="88" rx="10" fill="#ffffff" stroke="#8a93a6" stroke-width="2"/>
+  <text x="845" y="226" text-anchor="middle" font-size="15" fill="#1b2330">동적이 못 보는 것:</text>
+  <text x="845" y="250" text-anchor="middle" font-size="15" fill="#3a4151">코드 경로 · 분기 이유</text>
+
+  <defs>
+    <marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#1b2330"/>
+    </marker>
+  </defs>
+</svg>
