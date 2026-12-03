@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" font-family="sans-serif">
+<rect width="1200" height="760" fill="#f8fafc"/>
+<text x="600" y="46" text-anchor="middle" font-size="26" font-weight="700" fill="#0f172a">PROMPT.md의 구성: 보낸 메시지 세 개</text>
+<text x="600" y="74" text-anchor="middle" font-size="15" fill="#475569">메시지 1의 블록은 실제 등장 순서, 색은 블록이 정하는 내용의 종류</text>
+<rect x="30" y="96" width="830" height="590" rx="14" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="52" y="128" font-size="19" font-weight="700" fill="#0f172a">메시지 1 · 브리프</text>
+<rect x="52" y="146" width="786" height="46" rx="8" fill="#f8fafc" stroke="#15803d" stroke-width="2"/>
+<rect x="52" y="146" width="10" height="46" rx="3" fill="#15803d"/>
+<text x="76" y="175" font-size="16" font-weight="700" fill="#15803d">1. 작업 정의</text>
+<text x="282" y="175" font-size="15" fill="#0f172a">장면을 쓰고 → 렌더하고 → 1:1 픽셀로 검수하고 → 고치는 5단계 워크플로</text>
+<rect x="52" y="199" width="786" height="46" rx="8" fill="#f8fafc" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="52" y="199" width="10" height="46" rx="3" fill="#1d4ed8"/>
+<text x="76" y="228" font-size="16" font-weight="700" fill="#1d4ed8">2. 납품 형식과 화풍</text>
+<text x="282" y="228" font-size="15" fill="#0f172a">소리 있는 단일 HTML, 검은 레터박스와 재생 버튼 하나, 손그림 2D 극장판 화풍</text>
+<rect x="52" y="252" width="786" height="46" rx="8" fill="#f8fafc" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="52" y="252" width="10" height="46" rx="3" fill="#1d4ed8"/>
+<text x="76" y="281" font-size="16" font-weight="700" fill="#1d4ed8">3. 작품 정의</text>
+<text x="282" y="281" font-size="15" fill="#0f172a">아이디어 한 문장과 샷 9개의 시간 범위·행동·감정</text>
+<rect x="52" y="305" width="786" height="46" rx="8" fill="#f8fafc" stroke="#c2410c" stroke-width="2"/>
+<rect x="52" y="305" width="10" height="46" rx="3" fill="#c2410c"/>
+<text x="76" y="334" font-size="16" font-weight="700" fill="#c2410c">4. 품질 기준</text>
+<text x="282" y="334" font-size="15" fill="#0f172a">여우·종이새·선·채색·배경·조명·움직임·연출·글자별 기준</text>
+<rect x="52" y="358" width="786" height="46" rx="8" fill="#f8fafc" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="52" y="358" width="10" height="46" rx="3" fill="#1d4ed8"/>
+<text x="76" y="387" font-size="16" font-weight="700" fill="#1d4ed8">5. 사운드 큐</text>
+<text x="282" y="387" font-size="15" fill="#0f172a">장면별 음악 변화(바람 → 피아노 → 현 → 오케스트라)와 효과음 목록</text>
+<rect x="52" y="411" width="786" height="46" rx="8" fill="#f8fafc" stroke="#c2410c" stroke-width="2"/>
+<rect x="52" y="411" width="10" height="46" rx="3" fill="#c2410c"/>
+<text x="76" y="440" font-size="16" font-weight="700" fill="#c2410c">6. 금지 목록</text>
+<text x="282" y="440" font-size="15" fill="#0f172a">3D, 벡터 그림, 웹 애니메이션, AI 그림, 기술 광고, 아마추어 작업의 증상</text>
+<rect x="52" y="464" width="786" height="46" rx="8" fill="#f8fafc" stroke="#7c3aed" stroke-width="2"/>
+<rect x="52" y="464" width="10" height="46" rx="3" fill="#7c3aed"/>
+<text x="76" y="493" font-size="16" font-weight="700" fill="#7c3aed">7. 재량과 종료 조건</text>
+<text x="282" y="493" font-size="15" fill="#0f172a">프롬프트 수정 허용, 모든 샷의 무작위 프레임이 통과할 때까지 반복</text>
+<rect x="52" y="517" width="786" height="46" rx="8" fill="#f8fafc" stroke="#15803d" stroke-width="2"/>
+<rect x="52" y="517" width="10" height="46" rx="3" fill="#15803d"/>
+<text x="76" y="546" font-size="16" font-weight="700" fill="#15803d">8. 자산 제약과 도구</text>
+<text x="282" y="546" font-size="15" fill="#0f172a">이미지 모델·외부 이미지 금지, numpy·opencv·pycairo·scipy·Pillow, 시드 고정</text>
+<rect x="52" y="570" width="786" height="46" rx="8" fill="#f8fafc" stroke="#15803d" stroke-width="2"/>
+<rect x="52" y="570" width="10" height="46" rx="3" fill="#15803d"/>
+<text x="76" y="599" font-size="16" font-weight="700" fill="#15803d">9. 기술 사양 Stage 1~5</text>
+<text x="282" y="599" font-size="15" fill="#0f172a">3D 카메라·광원·붓질·광학 마감·검수 루프의 수식과 수치</text>
+<rect x="52" y="623" width="786" height="46" rx="8" fill="#f8fafc" stroke="#15803d" stroke-width="2"/>
+<rect x="52" y="623" width="10" height="46" rx="3" fill="#15803d"/>
+<text x="76" y="652" font-size="16" font-weight="700" fill="#15803d">10. 실행 호출</text>
+<text x="282" y="652" font-size="15" fill="#0f172a">브리프 끝에서 swarm 슬래시 커맨드를 호출</text>
+<rect x="890" y="96" width="280" height="160" rx="14" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="912" y="128" font-size="19" font-weight="700" fill="#0f172a">메시지 2 · 작업 도중</text>
+<text x="912" y="166" font-size="16" fill="#0f172a">제목의 모델 이름을</text>
+<text x="912" y="192" font-size="16" fill="#0f172a">"opus 5.6"으로 바꾸고,</text>
+<text x="912" y="218" font-size="16" fill="#0f172a">이전 작업은 쓰지 않는다</text>
+<rect x="890" y="276" width="280" height="134" rx="14" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="912" y="308" font-size="19" font-weight="700" fill="#0f172a">메시지 3 · 완성 후</text>
+<text x="912" y="346" font-size="16" fill="#0f172a">16:9 전체 화질 영상으로</text>
+<text x="912" y="372" font-size="16" fill="#0f172a">기록한다</text>
+<text x="890" y="460" font-size="16" font-weight="700" fill="#334155">블록 색</text>
+<rect x="890" y="480" width="22" height="22" rx="4" fill="#1d4ed8"/>
+<text x="924" y="497" font-size="16" fill="#0f172a">무엇을 만드는가</text>
+<rect x="890" y="520" width="22" height="22" rx="4" fill="#c2410c"/>
+<text x="924" y="537" font-size="16" fill="#0f172a">어느 수준이어야 하는가</text>
+<rect x="890" y="560" width="22" height="22" rx="4" fill="#15803d"/>
+<text x="924" y="577" font-size="16" fill="#0f172a">어떻게 만드는가</text>
+<rect x="890" y="600" width="22" height="22" rx="4" fill="#7c3aed"/>
+<text x="924" y="617" font-size="16" fill="#0f172a">언제 멈추는가</text>
+<text x="600" y="728" text-anchor="middle" font-size="14" fill="#475569">브리프는 장면 페인팅 파이프라인 템플릿(1, 8~10) 안에 작품 지시(2~7)를 끼워 넣은 형태다</text>
+</svg>

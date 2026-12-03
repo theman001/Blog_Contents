@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="sans-serif">
+<rect width="1200" height="675" fill="#f8fafc"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
+<text x="600" y="46" text-anchor="middle" font-size="26" font-weight="700" fill="#0f172a">The Last Page가 영상 파일이 되기까지</text>
+<text x="600" y="74" text-anchor="middle" font-size="15" fill="#475569">저장소 README·코드 기준 · 그림과 소리를 따로 만든 뒤 ffmpeg에서 합친다</text>
+<text x="40" y="112" font-size="16" font-weight="700" fill="#1d4ed8">그림 · 샷 모듈마다</text>
+<rect x="40" y="124" width="240" height="140" rx="12" fill="#ffffff" stroke="#1d4ed8" stroke-width="2.5"/>
+<text x="160.0" y="156" text-anchor="middle" font-size="18" font-weight="700" fill="#1d4ed8">setup()</text>
+<text x="160.0" y="184" text-anchor="middle" font-size="15" fill="#0f172a">배경 플레이트를 칠해</text>
+<text x="160.0" y="206" text-anchor="middle" font-size="15" fill="#0f172a">cache/에 한 번 저장</text>
+<text x="160.0" y="250" text-anchor="middle" font-size="12.5" font-family="monospace" fill="#475569">lp/cam.py · lp/paint.py</text>
+<rect x="310" y="124" width="240" height="140" rx="12" fill="#ffffff" stroke="#1d4ed8" stroke-width="2.5"/>
+<text x="430.0" y="156" text-anchor="middle" font-size="18" font-weight="700" fill="#1d4ed8">frame(f)</text>
+<text x="430.0" y="184" text-anchor="middle" font-size="15" fill="#0f172a">플레이트 위에 여우·종이새</text>
+<text x="430.0" y="206" text-anchor="middle" font-size="15" fill="#0f172a">셀과 잉크 선, 빛을 합성</text>
+<text x="430.0" y="250" text-anchor="middle" font-size="12.5" font-family="monospace" fill="#475569">lp/ink.py · fox*.py · comp.py</text>
+<rect x="580" y="124" width="240" height="140" rx="12" fill="#ffffff" stroke="#1d4ed8" stroke-width="2.5"/>
+<text x="700.0" y="156" text-anchor="middle" font-size="18" font-weight="700" fill="#1d4ed8">comp.finish()</text>
+<text x="700.0" y="184" text-anchor="middle" font-size="15" fill="#0f172a">35mm 마감: 할레이션,</text>
+<text x="700.0" y="206" text-anchor="middle" font-size="15" fill="#0f172a">비네트, 필름 그레인</text>
+<text x="700.0" y="250" text-anchor="middle" font-size="12.5" font-family="monospace" fill="#475569">lp/comp.py</text>
+<line x1="280" y1="194" x2="308" y2="194" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="550" y1="194" x2="578" y2="194" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="40" y="330" font-size="16" font-weight="700" fill="#b45309">소리 · audio/</text>
+<rect x="40" y="342" width="240" height="140" rx="12" fill="#ffffff" stroke="#b45309" stroke-width="2.5"/>
+<text x="160.0" y="374" text-anchor="middle" font-size="18" font-weight="700" fill="#b45309">악기·효과음</text>
+<text x="160.0" y="402" text-anchor="middle" font-size="15" fill="#0f172a">현·막·활·목소리를</text>
+<text x="160.0" y="424" text-anchor="middle" font-size="15" fill="#0f172a">물리 모델로 합성</text>
+<text x="160.0" y="468" text-anchor="middle" font-size="12.5" font-family="monospace" fill="#475569">inst.py · sfx.py</text>
+<rect x="310" y="342" width="240" height="140" rx="12" fill="#ffffff" stroke="#b45309" stroke-width="2.5"/>
+<text x="430.0" y="374" text-anchor="middle" font-size="18" font-weight="700" fill="#b45309">악보</text>
+<text x="430.0" y="402" text-anchor="middle" font-size="15" fill="#0f172a">8음 모티프, 라단조</text>
+<text x="430.0" y="424" text-anchor="middle" font-size="15" fill="#0f172a">→ 라장조 → 바장조</text>
+<text x="430.0" y="468" text-anchor="middle" font-size="12.5" font-family="monospace" fill="#475569">score.py</text>
+<rect x="580" y="342" width="240" height="140" rx="12" fill="#ffffff" stroke="#b45309" stroke-width="2.5"/>
+<text x="700.0" y="374" text-anchor="middle" font-size="18" font-weight="700" fill="#b45309">audio/build.py</text>
+<text x="700.0" y="402" text-anchor="middle" font-size="15" fill="#0f172a">음악과 효과음을 섞어</text>
+<text x="700.0" y="424" text-anchor="middle" font-size="15" fill="#0f172a">48kHz WAV로 출력</text>
+<text x="700.0" y="468" text-anchor="middle" font-size="12.5" font-family="monospace" fill="#475569">out/soundtrack.wav</text>
+<line x1="280" y1="412" x2="308" y2="412" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="550" y1="412" x2="578" y2="412" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="890" y="218" width="270" height="170" rx="12" fill="#ffffff" stroke="#15803d" stroke-width="2.5"/>
+<text x="1025.0" y="250" text-anchor="middle" font-size="18" font-weight="700" fill="#15803d">tools/master.py</text>
+<text x="1025.0" y="278" text-anchor="middle" font-size="15" fill="#0f172a">1,560프레임을 병렬 렌더해</text>
+<text x="1025.0" y="300" text-anchor="middle" font-size="15" fill="#0f172a">ffmpeg로 H.264 인코딩하고</text>
+<text x="1025.0" y="322" text-anchor="middle" font-size="15" fill="#0f172a">사운드트랙을 합친다</text>
+<line x1="820" y1="194" x2="888" y2="262" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="820" y1="412" x2="888" y2="346" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="1025" y1="388" x2="1025" y2="520" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="890" y="522" width="270" height="96" rx="12" fill="#ecfdf5" stroke="#15803d" stroke-width="2.5"/>
+<text x="1025" y="556" text-anchor="middle" font-size="16" font-weight="700" fill="#15803d">16:9 마스터 영상</text>
+<text x="1025" y="588" text-anchor="middle" font-size="13" font-family="monospace" fill="#0f172a">dist/the-last-page-16x9.mp4</text>
+<rect x="40" y="522" width="780" height="96" rx="12" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="60" y="556" font-size="16" font-weight="700" fill="#334155">웹 페이지판</text>
+<text x="60" y="584" font-size="15" fill="#0f172a">tools/render.py로 샷 9개를 따로 렌더 → tools/assemble.py --html이 이어 붙이고 소리를 넣어</text>
+<text x="60" y="606" font-size="15" fill="#0f172a">영상을 base64로 넣은 한 파일짜리 dist/the-last-page.html을 만든다</text>
+</svg>
