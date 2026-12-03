@@ -49,7 +49,7 @@
 
   <!-- output band -->
   <rect x="490" y="555" width="680" height="60" rx="10" fill="#ffffff" stroke="#8a93a6" stroke-width="2"/>
-  <text x="830" y="592" text-anchor="middle" font-size="17" fill="#1b2330">분석 결과 → 섹션별 문서 → 웹 클라이언트(중계 서버 · 웹 화면)</text>
+  <text x="830" y="592" text-anchor="middle" font-size="17" fill="#1b2330">분석 결과 → 섹션별 문서</text>
 
   <!-- REA -> output -->
   <line x1="700" y1="530" x2="700" y2="553" stroke="#1b2330" stroke-width="2.5" marker-end="url(#ah)"/>
