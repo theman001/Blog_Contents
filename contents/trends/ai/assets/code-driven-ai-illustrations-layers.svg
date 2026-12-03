@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="sans-serif">
+  <defs>
+    <pattern id="px" width="14" height="14" patternUnits="userSpaceOnUse">
+      <rect width="14" height="14" fill="none" stroke="#0f172a" stroke-opacity="0.12" stroke-width="1"/>
+    </pattern>
+    <clipPath id="poster"><rect x="150" y="120" width="300" height="300" rx="4"/></clipPath>
+  </defs>
+  <rect width="1200" height="675" fill="#f8fafc"/>
+  <text x="600" y="50" text-anchor="middle" font-size="28" font-weight="700" fill="#0f172a">비트맵 이미지와 코드로 정의한 그림의 구조</text>
+
+  <rect x="40" y="76" width="540" height="575" rx="16" fill="#ffffff" stroke="#dc2626" stroke-width="3"/>
+  <text x="310" y="106" text-anchor="middle" font-size="23" font-weight="700" fill="#b91c1c">비트맵 이미지 모델의 출력</text>
+
+  <g clip-path="url(#poster)">
+    <rect x="150" y="120" width="300" height="300" fill="#fef3c7"/>
+    <circle cx="300" cy="270" r="110" fill="#fdba74"/>
+    <circle cx="300" cy="270" r="78" fill="#fde047"/>
+    <ellipse cx="300" cy="292" rx="52" ry="62" fill="#4d7c0f"/>
+    <circle cx="300" cy="248" r="30" fill="#65a30d"/>
+    <rect x="180" y="140" width="240" height="30" fill="#134e4a"/>
+    <rect x="175" y="372" width="70" height="34" fill="#0f766e"/>
+    <rect x="265" y="372" width="70" height="34" fill="#0f766e"/>
+    <rect x="355" y="372" width="70" height="34" fill="#0f766e"/>
+    <rect x="150" y="120" width="300" height="300" fill="url(#px)"/>
+  </g>
+  <rect x="150" y="120" width="300" height="300" rx="4" fill="none" stroke="#475569" stroke-width="2"/>
+  <text x="300" y="452" text-anchor="middle" font-size="19" font-weight="700" fill="#0f172a">픽셀 한 장 = 레이어 하나</text>
+
+  <g font-size="18" fill="#0f172a">
+    <text x="70" y="500">• 수정은 글로 설명하거나 이미지 위에 표시</text>
+    <text x="70" y="535">• 요소 하나만 골라 직접 조작할 수 없다</text>
+    <text x="70" y="570">• 글자도 모델이 그려 낸 모양</text>
+    <text x="70" y="605">• 확대하면 세부 결함이 보일 수 있다</text>
+  </g>
+
+  <rect x="620" y="76" width="540" height="575" rx="16" fill="#ffffff" stroke="#16a34a" stroke-width="3"/>
+  <text x="890" y="106" text-anchor="middle" font-size="23" font-weight="700" fill="#15803d">코드로 정의한 그림 (SVG)</text>
+
+  <g stroke="#334155" stroke-width="2">
+    <polygon points="680,380 900,380 940,420 720,420" fill="#fef3c7"/>
+    <polygon points="680,320 900,320 940,360 720,360" fill="#fdba74"/>
+    <polygon points="680,260 900,260 940,300 720,300" fill="#86efac"/>
+    <polygon points="680,200 900,200 940,240 720,240" fill="#5eead4"/>
+    <polygon points="680,140 900,140 940,180 720,180" fill="#cbd5e1"/>
+  </g>
+  <g fill="#334155">
+    <circle cx="810" cy="340" r="12" fill="#f97316"/>
+    <ellipse cx="810" cy="280" rx="22" ry="10" fill="#4d7c0f"/>
+    <rect x="745" y="212" width="40" height="16" fill="#0f766e"/>
+    <rect x="795" y="212" width="40" height="16" fill="#0f766e"/>
+    <rect x="845" y="212" width="40" height="16" fill="#0f766e"/>
+    <rect x="740" y="153" width="150" height="14" fill="#134e4a"/>
+  </g>
+
+  <g font-size="18" fill="#0f172a">
+    <text x="955" y="166">제목 텍스트 &lt;text&gt;</text>
+    <text x="955" y="226">수치 상자 &lt;g&gt;</text>
+    <text x="955" y="286">새 일러스트 &lt;path&gt;</text>
+    <text x="955" y="346">원형 띠 &lt;circle&gt;</text>
+    <text x="955" y="406">배경 &lt;rect&gt;</text>
+  </g>
+  <text x="890" y="452" text-anchor="middle" font-size="19" font-weight="700" fill="#0f172a">요소마다 따로 존재하는 층</text>
+
+  <g font-size="18" fill="#0f172a">
+    <text x="650" y="500">• 요소 하나만 골라 코드나 편집기에서 수정</text>
+    <text x="650" y="535">• 나머지 요소는 그대로 유지된다</text>
+    <text x="650" y="570">• 글자는 폰트로 조판한다</text>
+    <text x="650" y="605">• 수정·재사용도 모델이 코드를 더 쓰면 된다</text>
+  </g>
+</svg>
