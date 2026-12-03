@@ -4,6 +4,7 @@ description: "리버싱 분석 플랫폼 REA를 MCP로 코딩 에이전트에 �
 date: "2026-12-03"
 tags: ["security", "reverse-engineering", "rea", "mcp", "ai-agent", "static-analysis", "dynamic-analysis", "kakaotalk"]
 author_type: "admin"
+related: "trends/software/rea-reverse-engineer-anything"
 ---
 
 ## 개요

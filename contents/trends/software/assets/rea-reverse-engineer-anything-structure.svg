@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="sans-serif">
+  <defs>
+    <marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#1b2330"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="600" fill="#f4f5f7"/>
+
+  <!-- entry points -->
+  <rect x="60" y="90" width="220" height="110" rx="10" fill="#ece7fe" stroke="#7a5af5" stroke-width="2"/>
+  <text x="170" y="138" text-anchor="middle" font-size="20" fill="#1b2330">코딩 에이전트</text>
+  <text x="170" y="166" text-anchor="middle" font-size="15" fill="#3a4151">MCP로 도구 호출</text>
+
+  <rect x="60" y="250" width="220" height="110" rx="10" fill="#ffffff" stroke="#8a93a6" stroke-width="2"/>
+  <text x="170" y="298" text-anchor="middle" font-size="20" fill="#1b2330">터미널</text>
+  <text x="170" y="326" text-anchor="middle" font-size="15" fill="#3a4151">rea 명령(CLI)</text>
+
+  <line x1="280" y1="145" x2="346" y2="190" stroke="#1b2330" stroke-width="2.5" marker-end="url(#ah)"/>
+  <line x1="280" y1="305" x2="346" y2="270" stroke="#1b2330" stroke-width="2.5" marker-end="url(#ah)"/>
+
+  <!-- REA -->
+  <rect x="350" y="60" width="360" height="330" rx="14" fill="#eef1f6" stroke="#2f6fed" stroke-width="2.5"/>
+  <text x="530" y="98" text-anchor="middle" font-size="22" fill="#1b2330">REA</text>
+  <text x="530" y="124" text-anchor="middle" font-size="15" fill="#3a4151">rea-agents · 같은 워크플로를 MCP와 CLI로</text>
+
+  <rect x="375" y="148" width="310" height="102" rx="10" fill="#e3ecfd" stroke="#2f6fed" stroke-width="2"/>
+  <text x="530" y="182" text-anchor="middle" font-size="18" fill="#1b2330">정적 분석</text>
+  <text x="530" y="210" text-anchor="middle" font-size="15" fill="#3a4151">의사코드 · 어셈블리 · 상호참조</text>
+  <text x="530" y="234" text-anchor="middle" font-size="15" fill="#3a4151">모듈 · 클래스 · 매니페스트</text>
+
+  <rect x="375" y="268" width="310" height="102" rx="10" fill="#e2f4ec" stroke="#1f9d6b" stroke-width="2"/>
+  <text x="530" y="302" text-anchor="middle" font-size="18" fill="#1b2330">런타임 관찰</text>
+  <text x="530" y="330" text-anchor="middle" font-size="15" fill="#3a4151">기기 · 브라우저 · 프로세스</text>
+  <text x="530" y="354" text-anchor="middle" font-size="15" fill="#3a4151">트래픽 캡처 · 정적·런타임 상관 분석</text>
+
+  <!-- tools -->
+  <line x1="710" y1="225" x2="776" y2="225" stroke="#1b2330" stroke-width="2.5" marker-end="url(#ah)"/>
+  <text x="743" y="212" text-anchor="middle" font-size="14" fill="#3a4151">호출</text>
+
+  <rect x="780" y="60" width="380" height="330" rx="14" fill="#ffffff" stroke="#8a93a6" stroke-width="2"/>
+  <text x="970" y="98" text-anchor="middle" font-size="19" fill="#1b2330">로컬 분석 도구</text>
+  <text x="805" y="140" font-size="16" fill="#1b2330">네이티브 디컴파일러</text>
+  <text x="805" y="164" font-size="15" fill="#3a4151">Hopper · Ghidra · IDA · Kuna</text>
+  <text x="805" y="206" font-size="16" fill="#1b2330">안드로이드</text>
+  <text x="805" y="230" font-size="15" fill="#3a4151">JADX · Apktool · adb · JEB · Frida</text>
+  <text x="805" y="272" font-size="16" fill="#1b2330">웹 · 네트워크</text>
+  <text x="805" y="296" font-size="15" fill="#3a4151">Chrome 계열 브라우저 · mitmproxy · TShark</text>
+  <text x="805" y="338" font-size="16" fill="#1b2330">내장 정적 파서</text>
+  <text x="805" y="362" font-size="15" fill="#3a4151">ELF · PE · Mach-O · .NET · 펌웨어 · 아카이브</text>
+
+  <!-- evidence -->
+  <line x1="530" y1="390" x2="530" y2="426" stroke="#1b2330" stroke-width="2.5" marker-end="url(#ah)"/>
+  <line x1="970" y1="390" x2="970" y2="426" stroke="#1b2330" stroke-width="2.5" marker-end="url(#ah)"/>
+
+  <rect x="350" y="430" width="810" height="140" rx="12" fill="#fbefdc" stroke="#d98324" stroke-width="2"/>
+  <text x="755" y="462" text-anchor="middle" font-size="19" fill="#1b2330">Evidence · 결과마다 붙는 근거 기록</text>
+
+  <rect x="375" y="482" width="240" height="70" rx="8" fill="#ffffff" stroke="#d98324" stroke-width="1.5"/>
+  <text x="495" y="511" text-anchor="middle" font-size="16" fill="#1b2330">코드 · 참조 · 관찰값</text>
+  <text x="495" y="536" text-anchor="middle" font-size="14" fill="#3a4151">결론의 근거</text>
+
+  <rect x="635" y="482" width="240" height="70" rx="8" fill="#ffffff" stroke="#d98324" stroke-width="1.5"/>
+  <text x="755" y="511" text-anchor="middle" font-size="16" fill="#1b2330">커버리지 · 한계</text>
+  <text x="755" y="536" text-anchor="middle" font-size="14" fill="#3a4151">어디까지 확인했는가</text>
+
+  <rect x="895" y="482" width="240" height="70" rx="8" fill="#ffffff" stroke="#d98324" stroke-width="1.5"/>
+  <text x="1015" y="511" text-anchor="middle" font-size="16" fill="#1b2330">미해결 질문(unknown)</text>
+  <text x="1015" y="536" text-anchor="middle" font-size="14" fill="#3a4151">아직 확인하지 못한 것</text>
+
+  <!-- back to agent -->
+  <line x1="350" y1="500" x2="284" y2="500" stroke="#1b2330" stroke-width="2.5" marker-end="url(#ah)"/>
+  <rect x="60" y="430" width="220" height="140" rx="10" fill="#ece7fe" stroke="#7a5af5" stroke-width="2"/>
+  <text x="170" y="472" text-anchor="middle" font-size="18" fill="#1b2330">에이전트가 읽고</text>
+  <text x="170" y="502" text-anchor="middle" font-size="15" fill="#3a4151">설명 · 구현 · 테스트</text>
+  <text x="170" y="528" text-anchor="middle" font-size="15" fill="#3a4151">다음 질문으로 이어 감</text>
+
+  <path d="M60,500 L32,500 L32,145 L56,145" fill="none" stroke="#7a5af5" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#ah)"/>
+</svg>
