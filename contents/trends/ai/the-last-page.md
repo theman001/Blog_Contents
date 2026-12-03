@@ -59,7 +59,7 @@ The Last Page는 영상 생성 서비스 없이, 코드를 실행해 나온 프�
 
 렌더 코드의 구조, 프롬프트와 작업 규칙의 구성, 빌드 방법은 [코딩 에이전트로 애니메이션을 만드는 방법을 분석한 글](/posts/tech/ai/coding-agent-animation)에서 다룬다.
 
-ChetasLua의 GitHub에는 three.js나 Canvas 2D로 그림과 소리를 모두 코드로 만든 한 파일짜리 HTML 단편도 여럿 있다.
+ChetasLua의 GitHub에는 three.js나 Canvas 2D로 그림과 소리를 모두 코드로 만든 한 파일짜리 HTML 단편도 여럿 있다. 코딩 에이전트가 WebGPU로 실시간 3D 장면을 그리는 한 파일짜리 HTML 사례는 [Abyssal Garden 소개 글](/posts/trends/ai/abyssal-garden)에서 다룬다.
 
 ## 같은 방식으로 만든 "달을 낚는 고양이"
 

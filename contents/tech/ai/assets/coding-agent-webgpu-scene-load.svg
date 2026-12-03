@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="sans-serif">
+<rect width="1200" height="600" fill="#f8fafc"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
+<text x="600.0" y="46" text-anchor="middle" font-size="26" font-weight="700" fill="#0f172a">Abyssal Garden의 로딩 단계</text>
+<text x="600.0" y="74" text-anchor="middle" font-size="15" fill="#475569">페이지를 열 때마다 세계를 새로 만든다 · 단계 이름 옆 퍼센트는 로딩 막대 위치</text>
+<rect x="40" y="110" width="350" height="170" rx="12" fill="#ffffff" stroke="#15803d" stroke-width="2.5"/>
+<text x="215.0" y="140" text-anchor="middle" font-size="17" font-weight="700" fill="#15803d">1. 셰이더 컴파일 (5%)</text>
+<text x="215.0" y="166" text-anchor="middle" font-size="14.5" fill="#0f172a">WGSL 모듈과 렌더 파이프라인 생성</text>
+<text x="215.0" y="188" text-anchor="middle" font-size="14.5" fill="#0f172a">품질 단계에 따라 그림자 맵 크기,</text>
+<text x="215.0" y="210" text-anchor="middle" font-size="14.5" fill="#0f172a">안티에일리어싱, 빛줄기 단계 수가</text>
+<text x="215.0" y="232" text-anchor="middle" font-size="14.5" fill="#0f172a">WGSL 상수로 들어간다</text>
+<rect x="425" y="110" width="350" height="170" rx="12" fill="#ffffff" stroke="#1d4ed8" stroke-width="2.5"/>
+<text x="600.0" y="140" text-anchor="middle" font-size="17" font-weight="700" fill="#1d4ed8">2. 해저 조각 (25%)</text>
+<text x="600.0" y="166" text-anchor="middle" font-size="14.5" fill="#0f172a">compute 셰이더가 512×80×512 격자</text>
+<text x="600.0" y="188" text-anchor="middle" font-size="14.5" fill="#0f172a">(0.75m 간격)의 밀도값을 계산</text>
+<text x="600.0" y="210" text-anchor="middle" font-size="14.5" fill="#0f172a">CPU로 읽어 떠 있는 바위 조각 제거</text>
+<text x="600.0" y="232" text-anchor="middle" font-size="14.5" fill="#0f172a">충돌용 거리 브릭 생성(약 2MB)</text>
+<rect x="810" y="110" width="350" height="170" rx="12" fill="#ffffff" stroke="#1d4ed8" stroke-width="2.5"/>
+<text x="985.0" y="140" text-anchor="middle" font-size="17" font-weight="700" fill="#1d4ed8">3. 협곡 다듬기 (32%)</text>
+<text x="985.0" y="166" text-anchor="middle" font-size="14.5" fill="#0f172a">surface nets로 지형 메시 생성</text>
+<text x="985.0" y="188" text-anchor="middle" font-size="14.5" fill="#0f172a">사각형을 16×16 컬링 셀(24m)</text>
+<text x="985.0" y="210" text-anchor="middle" font-size="14.5" fill="#0f172a">순서로 정렬하고 셀마다</text>
+<text x="985.0" y="232" text-anchor="middle" font-size="14.5" fill="#0f172a">높이 범위를 기록</text>
+<rect x="40" y="350" width="350" height="170" rx="12" fill="#ffffff" stroke="#1d4ed8" stroke-width="2.5"/>
+<text x="215.0" y="380" text-anchor="middle" font-size="17" font-weight="700" fill="#1d4ed8">4. 식생 기르기 (73%)</text>
+<text x="215.0" y="406" text-anchor="middle" font-size="14.5" fill="#0f172a">다시마 기둥과 잎, 바닥 식생, 해면·산호,</text>
+<text x="215.0" y="428" text-anchor="middle" font-size="14.5" fill="#0f172a">바위, 물고기 떼, 만타, 거품, 부유 입자</text>
+<text x="215.0" y="450" text-anchor="middle" font-size="14.5" fill="#0f172a">시점 6곳 주변은 좌표를 정해 배치하고</text>
+<text x="215.0" y="472" text-anchor="middle" font-size="14.5" fill="#0f172a">60초 비행 경로 주변은 비워 둔다</text>
+<rect x="425" y="350" width="350" height="170" rx="12" fill="#ffffff" stroke="#1d4ed8" stroke-width="2.5"/>
+<text x="600.0" y="380" text-anchor="middle" font-size="17" font-weight="700" fill="#1d4ed8">5. 세트 피스 (94%)</text>
+<text x="600.0" y="406" text-anchor="middle" font-size="14.5" fill="#0f172a">회전체·관·SDF로 메시 생성</text>
+<text x="600.0" y="428" text-anchor="middle" font-size="14.5" fill="#0f172a">(바위, 해면, 산호, 고래 꼬리, 난파선)</text>
+<text x="600.0" y="450" text-anchor="middle" font-size="14.5" fill="#0f172a">디테일 텍스처와 그림자 맵을 한 번 굽고</text>
+<text x="600.0" y="472" text-anchor="middle" font-size="14.5" fill="#0f172a">생성기 메모리(약 300MB)를 해제</text>
+<rect x="810" y="350" width="350" height="170" rx="12" fill="#ffffff" stroke="#7c3aed" stroke-width="2.5"/>
+<text x="985.0" y="380" text-anchor="middle" font-size="17" font-weight="700" fill="#7c3aed">6. 첫 프레임 (100%)</text>
+<text x="985.0" y="406" text-anchor="middle" font-size="14.5" fill="#0f172a">첫 프레임을 그리고 GPU 완료를 기다린다</text>
+<text x="985.0" y="428" text-anchor="middle" font-size="14.5" fill="#0f172a">(파이프라인은 첫 사용 때 컴파일)</text>
+<text x="985.0" y="450" text-anchor="middle" font-size="14.5" fill="#0f172a">흐리게 처리한 장면 위에</text>
+<text x="985.0" y="472" text-anchor="middle" font-size="14.5" fill="#0f172a">시작 메뉴를 띄운다</text>
+<line x1="390" y1="195" x2="423" y2="195" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="775" y1="195" x2="808" y2="195" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M985,280 L985,315 L215,315 L215,348" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="390" y1="435" x2="423" y2="435" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="775" y1="435" x2="808" y2="435" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="600" y="568" text-anchor="middle" font-size="15" fill="#334155">로딩 중에는 localStorage에 표시(abyssalLoad)를 남긴다. 다음 방문 때 표시가 남아 있으면 탭이 죽은 것으로 보고 한 단계 낮은 품질로 시작한다</text>
+</svg>

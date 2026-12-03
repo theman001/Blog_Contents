@@ -64,6 +64,8 @@ url: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/
 
 같은 방식은 정지 그림을 넘어 영상에도 쓰인다. The Last Page는 이미지 모델과 이미지 파일 없이, 프레임 번호를 받아 그림 한 장을 계산하는 파이썬 코드로 65초 애니메이션 전체를 렌더한 저장소다. 렌더한 프레임을 정지 화면과 접촉 시트로 뽑아 검수하는 도구도 함께 들어 있다. 렌더 구조와 제작에 쓴 프롬프트는 [코딩 에이전트로 애니메이션을 만드는 방법을 분석한 글](/posts/tech/ai/coding-agent-animation)에서 다룬다. [The Last Page 소개 글](/posts/trends/ai/the-last-page)에는 시각적 추론 과제에서 답 영상을 코드로 렌더한 코딩 에이전트가 영상 생성 모델보다 높은 점수를 받은 2026년 11월의 arXiv 논문도 정리되어 있다.
 
+WebGPU 셰이더로는 실시간 3D 장면을 만든다. Abyssal Garden은 이미지, 3D 모델, 사운드 파일 없이 WGSL 셰이더와 JavaScript로 수중 세계를 그리는 약 97KB HTML 파일 하나이고, Claude Code로 만든 첫 버전의 프롬프트가 저장소에 공개되어 있다. 볼거리와 만든 과정은 [Abyssal Garden 소개 글](/posts/trends/ai/abyssal-garden)에, 렌더 구조와 프롬프트 구성은 [코딩 에이전트로 WebGPU 장면을 만드는 방법을 분석한 글](/posts/tech/ai/coding-agent-webgpu-scene)에 정리되어 있다.
+
 ## 비트맵 이미지 모델과의 차이
 
 윌리슨은 코드 기반 그림의 장점을 비트맵(bitmap, 픽셀 배열) 이미지를 직접 출력하는 이미지 모델과 비교해 설명한다. 이 분야의 초기 선두 주자는 Stable Diffusion, DALL-E, Midjourney였고, 지난 15개월가량 사이에는 Google의 Nano Banana, OpenAI의 ChatGPT Images 같은 LLM 기반 이미지 모델이 나왔다. 이 모델들은 기존 이미지를 편집하면서 세부를 보존하는 데 능숙해져, 여러 차례 대화로 디자인을 고쳐도 결과가 엉망으로 무너지지 않는다.
