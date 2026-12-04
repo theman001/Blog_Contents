@@ -60,10 +60,16 @@ description: "목록/SEO용 요약" # 필수 — 비어 있으면 CI(lint-conten
 tags: ["reversing"]          # 배열, 소문자 권장
 author_type: "admin"
 date: 2026-11-20             # YYYY-MM-DD, 필수
+updated: 2026-12-10          # 선택, 내용을 의미 있게 고친 날(YYYY-MM-DD), date보다 앞설 수 없음
 related: "tech/security/reversing/sample-android-auth"  # 선택, 다른 섹션의 짝 글을 가리킬 때만 사용
 ---
 ```
 
+- `updated` 는 이미 올린 글의 내용을 의미 있게 고쳤을 때만 그날 날짜로 적습니다(사실
+  정정, 절 추가, 최신 정보 반영). 오탈자·서식 수정이나 이미지 주소 일괄 변경에는 적지도,
+  바꾸지도 않습니다. 동기화 시 `reports.updated_at` 에 저장되고, 웹 앱이 글 화면의
+  수정일, JSON-LD `dateModified`, sitemap `lastmod` 로 씁니다. 줄을 지우면 수정 없음
+  (NULL)으로 돌아갑니다. 형식이 틀리거나 `date` 보다 앞서면 CI와 동기화가 실패합니다.
 - `related` 은 다른 글을 가리킬 때만 씁니다. 글 경로(`tech/.../slug`) 또는
   `https://<도메인>/posts/<경로>` 형태의 URL을 모두 쓸 수 있고, 동기화 시 경로만
   남겨 `reports.related_slug` 에 저장합니다.

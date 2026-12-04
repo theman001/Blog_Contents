@@ -41,7 +41,9 @@
 - 파일 형식: front matter + 빈 줄 1줄 + 본문. `title`, `description`은 필수이고
   비어 있으면 CI가 실패한다(`scripts/lib/frontmatter.js`). `date`는 `YYYY-MM-DD`
   (주지 않으면 `TZ=Asia/Seoul date +%F`로 채우고 채운 날짜를 알린다). `tags`는
-  배열. `author_type: "admin"`.
+  배열. `author_type: "admin"`. 새 글에는 `updated`를 넣지 않는다. 이미 올린 글의
+  내용을 의미 있게 고칠 때만 `updated: <오늘>`을 넣거나 갱신한다(오탈자·서식은
+  제외, README "글 Front Matter").
 - 파일명·폴더명은 `^[a-z0-9]+(-[a-z0-9]+)*$`만 허용(소문자·숫자·하이픈, 번호
   접두사 금지, `scripts/lib/slug.js`). 최상위 폴더는 `tech`/`trends`/`essays`
   셋 중 하나다.
