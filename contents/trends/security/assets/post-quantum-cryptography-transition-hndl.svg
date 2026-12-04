@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" font-family="sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="660" fill="#f8fafc"/>
+  <text x="600" y="54" text-anchor="middle" font-size="30" font-weight="700" fill="#0f172a">지금 수집, 나중에 해독 (Harvest Now, Decrypt Later)</text>
+  <text x="600" y="90" text-anchor="middle" font-size="19" fill="#475569">오늘 가로챈 암호문이 몇 년 뒤 해독될 수 있어 키 교환을 먼저 바꾼다</text>
+
+  <!-- column headers -->
+  <g font-size="17" font-weight="700" fill="#475569" text-anchor="middle">
+    <text x="355" y="132">오늘</text>
+    <text x="595" y="132">오늘 ~ 몇 년 뒤</text>
+    <text x="835" y="132">몇 년 뒤</text>
+    <text x="1075" y="132">결과</text>
+  </g>
+
+  <!-- row 1: classical -->
+  <rect x="20" y="150" width="210" height="150" rx="14" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+  <text x="125" y="212" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">기존 키 교환</text>
+  <text x="125" y="244" text-anchor="middle" font-size="17" fill="#334155">(ECDH · RSA)</text>
+
+  <g font-size="17" fill="#0f172a" text-anchor="middle">
+    <rect x="250" y="150" width="210" height="150" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="3"/>
+    <text x="355" y="192" font-size="19" font-weight="700" fill="#2563eb">통신</text>
+    <text x="355" y="228">기존 방식으로</text>
+    <text x="355" y="254">세션 키 합의</text>
+
+    <rect x="490" y="150" width="210" height="150" rx="14" fill="#ffffff" stroke="#7c3aed" stroke-width="3"/>
+    <text x="595" y="192" font-size="19" font-weight="700" fill="#7c3aed">공격자가 저장</text>
+    <text x="595" y="228">가로챈 암호문을</text>
+    <text x="595" y="254">그대로 보관</text>
+
+    <rect x="730" y="150" width="210" height="150" rx="14" fill="#ffffff" stroke="#d97706" stroke-width="3"/>
+    <text x="835" y="192" font-size="19" font-weight="700" fill="#b45309">새 공격 등장</text>
+    <text x="835" y="228">대규모 양자 컴퓨터나</text>
+    <text x="835" y="254">새 수학적 공격</text>
+
+    <rect x="970" y="150" width="210" height="150" rx="14" fill="#fef2f2" stroke="#dc2626" stroke-width="3"/>
+    <text x="1075" y="192" font-size="19" font-weight="700" fill="#b91c1c">해독됨</text>
+    <text x="1075" y="228">저장해 둔 과거</text>
+    <text x="1075" y="254">통신 내용 노출</text>
+  </g>
+  <g stroke="#334155" stroke-width="3" marker-end="url(#arrow)">
+    <line x1="462" y1="225" x2="486" y2="225"/>
+    <line x1="702" y1="225" x2="726" y2="225"/>
+    <line x1="942" y1="225" x2="966" y2="225"/>
+  </g>
+
+  <!-- row 2: hybrid -->
+  <rect x="20" y="330" width="210" height="150" rx="14" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+  <text x="125" y="392" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">하이브리드 키 교환</text>
+  <text x="125" y="424" text-anchor="middle" font-size="17" fill="#334155">(X25519 + ML-KEM)</text>
+
+  <g font-size="17" fill="#0f172a" text-anchor="middle">
+    <rect x="250" y="330" width="210" height="150" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="3"/>
+    <text x="355" y="372" font-size="19" font-weight="700" fill="#2563eb">통신</text>
+    <text x="355" y="408">기존 방식과 ML-KEM의</text>
+    <text x="355" y="434">비밀값을 합쳐 키 합의</text>
+
+    <rect x="490" y="330" width="210" height="150" rx="14" fill="#ffffff" stroke="#7c3aed" stroke-width="3"/>
+    <text x="595" y="372" font-size="19" font-weight="700" fill="#7c3aed">공격자가 저장</text>
+    <text x="595" y="408">가로챈 암호문을</text>
+    <text x="595" y="434">그대로 보관</text>
+
+    <rect x="730" y="330" width="210" height="150" rx="14" fill="#ffffff" stroke="#d97706" stroke-width="3"/>
+    <text x="835" y="372" font-size="19" font-weight="700" fill="#b45309">새 공격 등장</text>
+    <text x="835" y="408">한 방식이</text>
+    <text x="835" y="434">깨지더라도</text>
+
+    <rect x="970" y="330" width="210" height="150" rx="14" fill="#f0fdf4" stroke="#16a34a" stroke-width="3"/>
+    <text x="1075" y="372" font-size="19" font-weight="700" fill="#15803d">키 복구 어려움</text>
+    <text x="1075" y="408">두 방식을 모두</text>
+    <text x="1075" y="434">깨야 해독 가능</text>
+  </g>
+  <g stroke="#334155" stroke-width="3" marker-end="url(#arrow)">
+    <line x1="462" y1="405" x2="486" y2="405"/>
+    <line x1="702" y1="405" x2="726" y2="405"/>
+    <line x1="942" y1="405" x2="966" y2="405"/>
+  </g>
+
+  <!-- note -->
+  <rect x="20" y="510" width="1160" height="120" rx="14" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+  <text x="50" y="552" font-size="19" font-weight="700" fill="#0f172a">전자서명(인증)은 시점 문제가 다르다</text>
+  <text x="50" y="586" font-size="17" fill="#334155">서명은 공격이 가능해진 뒤에야 위조가 문제가 되므로 키 교환보다 뒤로 미뤄져 왔다.</text>
+  <text x="50" y="614" font-size="17" fill="#334155">다만 펌웨어 서명과 하드웨어 신뢰 기반은 장비를 들인 뒤 알고리즘을 바꾸기 어려워 조달 단계부터 대비해야 한다.</text>
+</svg>
