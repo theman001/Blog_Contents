@@ -1,7 +1,7 @@
 ---
-title: "usb2shell(CVE-2026-98232): USB를 꽂기만 해도 리눅스 커널이 root 명령을 실행하는 취약점"
-description: "악성 USB 장치가 리눅스 SCSI 코어 scsi_cdl_enable()의 길이 검증 누락을 이용해 커널 스택을 읽고 쓰는 usb2shell 취약점의 도달 경로, 원인, 패치, 영향 범위와 점검·완화 방법을 설명한다."
-date: "2026-12-02"
+title: "usb2shell(CVE-2026-98232) 리눅스 USB 취약점"
+description: "악성 USB 장치로 리눅스 커널에서 root 명령을 실행하는 usb2shell(CVE-2026-98232)의 원인인 scsi_cdl_enable() 길이 검증 누락, 영향 버전, 패치와 점검·완화 방법을 정리한다."
+date: "2026-12-01"
 tags: ["security", "linux", "linux-kernel", "usb", "vulnerability", "cve-2026-98232"]
 author_type: "admin"
 ---
@@ -14,7 +14,7 @@ usb2shell은 2026년 11월 30일 이탈리아 보안 기업 Drivesec의 연구�
 
 취약한 코드는 SCSI 코어의 `scsi_cdl_enable()` 함수에 있는 스택 버퍼 경계 밖 접근(stack out-of-bounds)이다. 이 함수는 새로 연결된 USB 저장장치를 커널이 자동으로 스캔하는 과정에서 호출된다. 그림 1처럼 장치 연결부터 취약 함수까지의 모든 단계를 커널이 자동으로 수행하고, 사용자 공간이 디스크를 인식하기 전에 끝난다.
 
-![왼쪽의 악성 USB 장치에서 USB 저장장치 드라이버(usb-storage, uas), SCSI 장치 자동 스캔, CDL 지원 확인(scsi_cdl_check), 그리고 MODE SENSE 응답의 길이 필드를 검증 없이 쓰는 scsi_cdl_enable()까지 화살표로 이어지는 흐름도. 아래에는 공격자에게 필요한 것이 USB 포트에 대한 짧은 물리적 접근뿐이라는 설명과, 결과로 커널 스택 최대 64바이트 노출과 스택 1바이트의 하위 2비트 삭제가 일어난다는 설명이 있다](./assets/usb2shell-overview.svg)
+![악성 USB 장치에서 usb-storage·uas 드라이버와 SCSI 자동 스캔을 거쳐 길이 검증이 빠진 scsi_cdl_enable()에 이르는 도달 경로 흐름도](./assets/usb2shell-overview.svg)
 *그림 1. USB 연결부터 취약 함수까지의 도달 경로*
 
 이 글은 공개 페이지, 업스트림 수정 커밋, CVE 레코드를 바탕으로 취약점이 어디서 어떻게 생기는지, 패치가 무엇을 바꿨는지, 어떤 시스템이 영향을 받고 어떻게 점검·완화하는지 설명한다. 공격 체인의 구체적인 구현은 공개되지 않았고 이 글에서도 다루지 않는다.
@@ -183,7 +183,7 @@ git log --oneline --grep='Validate MODE SENSE lengths in scsi_cdl_enable'
 
 근본적인 해결은 수정된 커널로 업데이트하거나, 제조사 커널이라면 업스트림 커밋 `3d676e458fe0`을 백포트하는 것이다. 바로 업데이트할 수 없다면 공격 장치가 취약 함수에 닿기 전에 흐름을 끊어 노출을 줄인다. 그림 3은 각 대응책이 흐름의 어느 단계를 막는지 보여 준다.
 
-![USB 장치 연결, USB 장치 인증, 저장장치 드라이버(usb-storage / uas), SCSI 스캔(scsi_cdl_enable())의 네 단계가 가로로 이어지고, 그 아래 초록색 상자 세 개가 각 단계를 막는 대응책을 가리키는 도식. USB 장치 인증 단계에는 authorized_default=0과 USBGuard 허용 목록, 저장장치 드라이버 단계에는 모듈 차단, SCSI 스캔 단계에는 근본 해결인 커널 패치 3d676e458fe0이 연결되어 있다](./assets/usb2shell-defense.svg)
+![USB 연결부터 scsi_cdl_enable()까지 네 단계와, 대응책(authorized_default=0·USBGuard, 모듈 차단, 커널 패치)이 각각 흐름을 끊는 위치](./assets/usb2shell-defense.svg)
 *그림 3. 대응책이 흐름을 끊는 위치*
 
 **1. 저장장치 드라이버를 쓰지 않게 한다.** 대용량 저장장치가 필요 없는 시스템이라면 `usb-storage`와 `uas`를 아예 빌드하지 않는 것(`CONFIG_USB_STORAGE`, `CONFIG_USB_UAS` 비활성화)이 가장 확실하다. 배포판 커널이라면 modprobe 설정으로 로드를 막는다.

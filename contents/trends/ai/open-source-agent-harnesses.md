@@ -1,5 +1,5 @@
 ---
-title: "오픈소스 에이전트 하네스 4종: Pi, OpenCode, Hermes Agent, OpenClaw"
+title: "오픈소스 AI 에이전트 하네스 4종 비교"
 description: "같은 LLM을 서로 다른 에이전트로 만드는 오픈소스 하네스 Pi, OpenCode, Hermes Agent, OpenClaw가 각각 무엇이고 무엇을 할 수 있는지, 규모와 주요 기능, 설치 방법을 비교해 정리한다."
 date: "2026-12-01"
 tags: ["ai", "ai-agent", "agent-harness", "pi", "opencode", "hermes-agent", "openclaw"]
@@ -13,7 +13,7 @@ related: "tech/ai/agent-harness-anatomy"
 
 Pi, OpenCode, Hermes Agent, OpenClaw는 모두 MIT 라이선스의 오픈소스 하네스다. 네 프로젝트는 코드를 읽고 고치고 실행하는 코딩 코어를 공유한다. 그중 Hermes Agent와 OpenClaw는 채팅 앱 연결, 개인 메모리, 예약 실행으로 이루어진 개인 비서 계층을 더 갖췄다. 그림 1은 네 하네스의 성격과 규모를 한 장에 모은 것이다.
 
-![Pi, OpenCode, Hermes Agent, OpenClaw 네 개의 카드가 나란히 있고, 각 카드에 언어와 개발 주체, 한 줄 성격, 주요 기능 네 가지, 코어와 전체 코드 줄 수, 첫 턴 토큰 수가 적혀 있다. 아래 띠는 네 하네스가 공유하는 코딩 코어와 Hermes Agent·OpenClaw에만 있는 개인 비서 계층을 구분한다](./assets/open-source-agent-harnesses-map.svg)
+![Pi, OpenCode, Hermes Agent, OpenClaw 네 카드에 개발 주체, 성격, 주요 기능, 코드 규모, 첫 턴 토큰 수를 적고, 공통 코딩 코어와 개인 비서 계층을 구분한 그림](./assets/open-source-agent-harnesses-map.svg)
 *그림 1. 오픈소스 에이전트 하네스 4종의 성격과 규모 (Grootendorst가 분석한 스냅샷 기준)*
 
 네 하네스의 소스 코드는 Maarten Grootendorst의 "A Visual Guide to Agent Harnesses"(2026년 11월 30일)가 특정 스냅샷(Pi v1.2.0, OpenCode v2.0.29, Hermes 0e427d7, OpenClaw v2026.10.3)을 고정해 30여 장의 그림으로 비교했다. 국내에는 12월 1일 GeekNews에 소개되었다. 이 글의 규모·토큰·압축 수치는 그 스냅샷 기준이고, 설치 방법과 현재 기능은 2026년 12월 1일 각 공식 저장소의 README 기준이다. 압축, 세션 저장, 메모리 검색이 내부에서 어떻게 동작하는지는 [에이전트 하네스의 구조를 설명한 글](/posts/tech/ai/agent-harness-anatomy)에서 다룬다.
@@ -47,10 +47,12 @@ Pi는 최소 기능으로 시작해 사용자가 필요한 기능을 붙여 쓰�
 
 Pi에는 파일 시스템, 프로세스, 네트워크 접근을 제한하는 내장 권한 시스템이 없어 실행한 사용자의 권한으로 동작한다. 공식 문서는 격리가 필요할 때를 위해 Gondolin 마이크로 VM, Docker, OpenShell 샌드박스 세 가지 구성을 제공한다.
 
-설치는 공식 설치 스크립트로 한다(v1.7.0 README 기준, Node.js 22.19 이상 필요).
+설치는 공식 설치 스크립트로 한다(v1.7.0 README 기준, Node.js 22.19 이상 필요). 설치 스크립트는 내려받은 내용을 그대로 셸에서 실행하므로, 이 글의 설치 명령은 모두 `curl … | sh`처럼 셸에 바로 넘기지 않고 내려받기 → 내용 확인 → 실행의 세 단계로 적었다.
 
 ```bash
-curl -fsSL https://pi.dev/install.sh | sh
+curl -fsSLO https://pi.dev/install.sh
+less install.sh   # 무엇을 내려받아 어디에 설치하는지 확인
+sh install.sh
 cd /path/to/project
 pi
 ```
@@ -72,7 +74,9 @@ OpenCode는 에이전트 앞에 HTTP 서버를 둔 클라이언트·서버 구�
 설치는 설치 스크립트나 패키지 관리자로 한다(README 기준). 설치 스크립트는 `$HOME/.opencode/bin`에 설치한다.
 
 ```bash
-curl -fsSL https://opencode.ai/v2/install | bash
+curl -fsSL -o opencode-install.sh https://opencode.ai/v2/install
+less opencode-install.sh
+bash opencode-install.sh
 
 # 패키지 관리자를 쓰는 경우
 npm i -g @opencode/cli@latest
@@ -100,12 +104,14 @@ Hermes Agent는 Nous Research가 만든 개인 비서형 하네스로, 쓰는 �
 Linux, macOS, WSL2에서는 설치 스크립트로 설치한다(v0.23.5 README 기준).
 
 ```bash
-curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash
+curl -fsSL -o hermes-install.sh https://hermes-agent.nousresearch.com/install.sh
+less hermes-install.sh
+bash hermes-install.sh
 source ~/.bashrc
 hermes
 ```
 
-Windows에서는 PowerShell에서 `iex (irm https://hermes-agent.nousresearch.com/install.ps1)`로 설치하고, Android는 Termux용 APT 저장소를 쓴다. 설치한 뒤 `hermes setup`으로 전체 설정 마법사를, `hermes gateway`로 메시징 게이트웨이를 실행한다.
+Windows에서는 PowerShell에서 `irm https://hermes-agent.nousresearch.com/install.ps1 -OutFile hermes-install.ps1`로 내려받아 내용을 확인한 뒤 `powershell -ExecutionPolicy Bypass -File .\hermes-install.ps1`로 실행하고(실행 정책 예외는 이 프로세스에만 적용된다), Android는 Termux용 APT 저장소를 쓴다. 설치한 뒤 `hermes setup`으로 전체 설정 마법사를, `hermes gateway`로 메시징 게이트웨이를 실행한다.
 
 ## OpenClaw
 
@@ -124,12 +130,14 @@ OpenClaw는 사용자의 컴퓨터에서 상시 실행되며 이미 쓰는 채�
 설치는 공식 설치 스크립트로 한다(v2026.11.13 README 기준). 설치 스크립트가 필요하면 Node.js도 함께 설치하고 온보딩 마법사를 연다.
 
 ```bash
-curl -fsSL https://openclaw.ai/install.sh | bash
+curl -fsSL -o openclaw-install.sh https://openclaw.ai/install.sh
+less openclaw-install.sh
+bash openclaw-install.sh
 openclaw gateway status
 openclaw dashboard
 ```
 
-Windows는 PowerShell에서 `iwr -useb https://openclaw.ai/install.ps1 | iex`로 설치한다. Node.js를 직접 관리한다면 `npm install -g openclaw@latest --allow-scripts=openclaw`(Node.js 24.16.0 이상 또는 26.1.0 이상)로 설치한 뒤 `openclaw onboard --install-daemon`으로 온보딩을 시작한다.
+Windows는 PowerShell에서 `iwr -UseBasicParsing https://openclaw.ai/install.ps1 -OutFile openclaw-install.ps1`로 내려받아 내용을 확인한 뒤 `powershell -ExecutionPolicy Bypass -File .\openclaw-install.ps1`로 실행한다. Node.js를 직접 관리한다면 `npm install -g openclaw@latest --allow-scripts=openclaw`(Node.js 24.16.0 이상 또는 26.1.0 이상)로 설치한 뒤 `openclaw onboard --install-daemon`으로 온보딩을 시작한다.
 
 ## 한눈에 비교
 

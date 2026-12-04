@@ -1,6 +1,6 @@
 ---
-title: "AI 슬롭을 막는 방법: 세 단계 방어와 Claude Code 스킬 적용 예시"
-description: "오하드 라비드가 정리한 슬롭 패턴 10가지의 처방에서 네 가지 원칙을 뽑고, 작성 지침·편집 직후 검사·커밋 전 리뷰의 세 단계로 AI 슬롭을 막는 방법을 Claude Code 스킬과 훅으로 구현한 예시와 함께 설명한다."
+title: "AI 슬롭 코드 막는 법: Claude Code 스킬·훅"
+description: "AI가 만드는 슬롭 코드를 작성 지침, 편집 직후 검사 훅, 커밋 전 리뷰의 세 단계로 막는 방법을 Claude Code 스킬(SKILL.md)과 PostToolUse 훅 예시 코드로 설명한다."
 date: "2026-12-02"
 tags: ["ai", "llm", "slop", "claude-code", "agent-skills", "hooks", "code-review", "code-quality"]
 author_type: "admin"
@@ -39,7 +39,7 @@ related: "trends/ai/big-list-of-slop"
 
 그래서 방어를 작업 순서에 맞춰 세 단계로 나눈다. 그림 1은 각 단계가 언제 동작하고 무엇을 막는지 정리한 것이다.
 
-![세 개의 카드가 화살표로 이어져 있다. 첫 번째 파란 카드는 작성 지침 단계로, slop-guard 스킬 본문이 코드 작성·수정 요청이 description과 맞으면 자동 로드되어 대화에 남는 상시 지침으로 동작하며 MacGyver Class, Validate Don't Parse, Paranoia·Insanity Tests, Thesaurus-Oriented Naming, Parsing XML with Regexes를 주로 막고, 한계는 규칙을 건너뛸 수 있다는 점이다. 두 번째 노란 카드는 편집 직후 검사 단계로, PostToolUse 훅의 check_slop.py가 Edit·Write 도구가 끝날 때마다 결정적 검사를 하고 지적 사항을 exit 2로 Claude에게 전달하며 Sneaky Dict Side Dish와 Pinching Keystrokes를 막고, 기계로 판별되는 신호만 잡는다. 세 번째 초록 카드는 커밋 전 리뷰 단계로, slop-review 스킬이 사용자가 /slop-review를 입력할 때만 Explore 서브에이전트에서 대화 기록 없이 diff를 보고 호출부까지 검색해 Load-bearing Façade와 Disposable Reusable을 포함한 패턴을 확인하며, 보고만 하고 고치지 않는다](./assets/ai-slop-prevention-skills-layers.svg)
+![작성 지침(slop-guard 스킬), 편집 직후 검사(PostToolUse 훅), 커밋 전 리뷰(slop-review 스킬) 세 단계가 각각 막는 슬롭 패턴을 정리한 카드 세 장](./assets/ai-slop-prevention-skills-layers.svg)
 *그림 1. 작성 지침, 편집 직후 검사, 커밋 전 리뷰의 세 단계*
 
 1. **작성 지침**: 코드를 쓰기 전과 쓰는 동안 따를 규칙을 컨텍스트에 넣어 생성 단계에서 경향을 바로잡는다. 다만 지침이므로 모델이 따르지 않을 수 있다.
@@ -293,7 +293,7 @@ src/retry.py:20 | Disposable Reusable | 한 곳에서만 호출되는 클로저 
 
 한 세션 안에서 `slop-guard` 스킬, `check_slop.py` 훅, `slop-review` 스킬은 작성 지침 호출, 편집 직후 검사, 커밋 전 리뷰 순서로 동작한다. 그림 2는 그 순서를 나타낸 것이다.
 
-![사용자, Claude 메인 대화, 훅 check_slop.py, Explore 서브에이전트의 네 개 세로줄로 된 시퀀스 다이어그램이다. 세션 시작 시 스킬 목록에 name과 description만 들어간다. 사용자가 재시도 기능 추가를 요청하면 Claude가 slop-guard를 호출해 본문이 대화에 들어가고 PostToolUse 훅이 등록된다. Claude가 retry.py를 Write하면 훅이 exit 2와 import 별칭 j에 대한 stderr를 돌려주고, Claude는 지적 사항을 고쳐 다시 Write한다. 사용자가 /slop-review를 입력하면 Claude가 git diff 결과가 채워진 스킬 본문을 대화 기록 없이 Explore 서브에이전트에 넘기고, 서브에이전트는 patterns.md를 읽고 호출부를 검색해 확인한 뒤 파일:줄, 패턴, 근거, 처방 형식의 결과를 돌려준다. Claude는 리뷰 결과를 사용자에게 전달한다](./assets/ai-slop-prevention-skills-flow.svg)
+![사용자, Claude, 훅, Explore 서브에이전트 사이의 시퀀스 다이어그램. 훅이 Write 직후 지적을 돌려주고, /slop-review가 서브에이전트에서 diff를 검토한다](./assets/ai-slop-prevention-skills-flow.svg)
 *그림 2. 한 세션에서 slop-guard, check_slop.py, slop-review가 동작하는 순서*
 
 1. **세션 시작**: 두 스킬 중 `slop-guard`의 이름과 `description`만 스킬 목록에 들어간다. `slop-review`는 `disable-model-invocation: true`이므로 설명도 들어가지 않는다.

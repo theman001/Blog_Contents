@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="580" viewBox="0 0 1200 580" font-family="sans-serif">
+  <defs>
+    <marker id="ah" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#1b2330"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="580" fill="#f4f5f7"/>
+
+  <!-- lane labels -->
+  <text x="180" y="52" font-size="18" fill="#2f6fed">정적 분석</text>
+  <text x="1160" y="408" text-anchor="end" font-size="18" fill="#1f9d6b">동적 분석</text>
+  <text x="180" y="408" font-size="18" fill="#c43c3c">결론</text>
+
+  <!-- 1 -->
+  <rect x="180" y="70" width="300" height="110" rx="10" fill="#e3ecfd" stroke="#2f6fed" stroke-width="2"/>
+  <text x="330" y="105" text-anchor="middle" font-size="17" fill="#1b2330">① 출발점 잡기</text>
+  <text x="330" y="134" text-anchor="middle" font-size="14.5" fill="#3a4151">매니페스트의 실명 클래스에서</text>
+  <text x="330" y="158" text-anchor="middle" font-size="14.5" fill="#3a4151">첨부 모델 클래스로 이동</text>
+
+  <!-- 2 -->
+  <rect x="520" y="70" width="300" height="110" rx="10" fill="#e3ecfd" stroke="#2f6fed" stroke-width="2"/>
+  <text x="670" y="105" text-anchor="middle" font-size="17" fill="#1b2330">② 의사코드 읽기</text>
+  <text x="670" y="134" text-anchor="middle" font-size="14.5" fill="#3a4151">키 세 개만 든 데이터 클래스</text>
+  <text x="670" y="158" text-anchor="middle" font-size="14.5" fill="#3a4151">URL을 만드는 코드는 없음</text>
+
+  <!-- 3 -->
+  <rect x="860" y="70" width="300" height="110" rx="10" fill="#e3ecfd" stroke="#2f6fed" stroke-width="2"/>
+  <text x="1010" y="105" text-anchor="middle" font-size="17" fill="#1b2330">③ 상호참조 61건 추적</text>
+  <text x="1010" y="134" text-anchor="middle" font-size="14.5" fill="#3a4151">다운로드 작업 큐까지 도달</text>
+  <text x="1010" y="158" text-anchor="middle" font-size="14.5" fill="#3a4151">요청을 만드는 지점은 못 찾음</text>
+
+  <line x1="482" y1="125" x2="516" y2="125" stroke="#1b2330" stroke-width="2.5" marker-end="url(#ah)"/>
+  <line x1="822" y1="125" x2="856" y2="125" stroke="#1b2330" stroke-width="2.5" marker-end="url(#ah)"/>
+
+  <!-- hypothesis -->
+  <line x1="670" y1="180" x2="670" y2="208" stroke="#d98324" stroke-width="2"/>
+  <rect x="520" y="208" width="300" height="60" rx="10" fill="#fbefdc" stroke="#d98324" stroke-width="2"/>
+  <text x="670" y="233" text-anchor="middle" font-size="14.5" fill="#1b2330">가설: 이 키로 인증된 다운로드</text>
+  <text x="670" y="256" text-anchor="middle" font-size="14.5" fill="#1b2330">요청을 한 번 더 보낸다</text>
+
+  <!-- 4 -->
+  <line x1="1010" y1="182" x2="1010" y2="286" stroke="#1b2330" stroke-width="2.5" marker-end="url(#ah)"/>
+  <rect x="860" y="290" width="300" height="70" rx="10" fill="#ffffff" stroke="#8a93a6" stroke-width="2"/>
+  <text x="1010" y="319" text-anchor="middle" font-size="16" fill="#1b2330">④ 정적 분석에서 막힘</text>
+  <text x="1010" y="344" text-anchor="middle" font-size="14.5" fill="#3a4151">동적 분석으로 넘긴다</text>
+
+  <!-- 5 -->
+  <line x1="1010" y1="362" x2="1010" y2="416" stroke="#1b2330" stroke-width="2.5" marker-end="url(#ah)"/>
+  <rect x="860" y="420" width="300" height="110" rx="10" fill="#e2f4ec" stroke="#1f9d6b" stroke-width="2"/>
+  <text x="1010" y="455" text-anchor="middle" font-size="17" fill="#1b2330">⑤ 실제 앱 실행·캡처</text>
+  <text x="1010" y="484" text-anchor="middle" font-size="14.5" fill="#3a4151">컨테이너에서 사진 있는 방 열기</text>
+  <text x="1010" y="508" text-anchor="middle" font-size="14.5" fill="#3a4151">프록시로 동기화 응답 확보</text>
+
+  <!-- 6 -->
+  <rect x="520" y="420" width="300" height="110" rx="10" fill="#e2f4ec" stroke="#1f9d6b" stroke-width="2"/>
+  <text x="670" y="455" text-anchor="middle" font-size="17" fill="#1b2330">⑥ 관찰</text>
+  <text x="670" y="484" text-anchor="middle" font-size="14.5" fill="#3a4151">응답에 서명·만료가 붙은</text>
+  <text x="670" y="508" text-anchor="middle" font-size="14.5" fill="#3a4151">임시 URL이 이미 들어 있음</text>
+  <line x1="858" y1="475" x2="824" y2="475" stroke="#1b2330" stroke-width="2.5" marker-end="url(#ah)"/>
+
+  <!-- mismatch -->
+  <line x1="670" y1="270" x2="670" y2="418" stroke="#c43c3c" stroke-width="2.5" stroke-dasharray="7 6"/>
+  <text x="684" y="340" font-size="16" fill="#c43c3c">어긋난 지점</text>
+  <text x="684" y="362" font-size="14" fill="#c43c3c">가설 ≠ 관찰</text>
+
+  <!-- 7 -->
+  <rect x="180" y="420" width="300" height="110" rx="10" fill="#fde8e8" stroke="#c43c3c" stroke-width="2"/>
+  <text x="330" y="455" text-anchor="middle" font-size="17" fill="#1b2330">⑦ 가설 수정</text>
+  <text x="330" y="484" text-anchor="middle" font-size="14.5" fill="#3a4151">일반 사진은 응답의 URL을 사용</text>
+  <text x="330" y="508" text-anchor="middle" font-size="14.5" fill="#3a4151">키 경로의 쓰임새는 미확인</text>
+  <line x1="518" y1="475" x2="484" y2="475" stroke="#1b2330" stroke-width="2.5" marker-end="url(#ah)"/>
+</svg>

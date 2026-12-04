@@ -1,5 +1,5 @@
 ---
-title: "Windows Server의 개요와 생태계: AD, GPO, DNS·DHCP, WSUS, Hyper-V, IIS"
+title: "Windows Server 구조 정리: AD·GPO·DNS·WSUS"
 description: "Windows Server의 버전·에디션·설치 옵션과 역할(Role) 구조를 살펴보고, Active Directory를 중심으로 GPO, DNS·DHCP, WSUS, Hyper-V, IIS, 파일 서비스가 어떻게 맞물려 동작하는지 정리한다."
 date: 2026-11-29
 tags: ["windows-server", "active-directory", "group-policy", "wsus", "hyper-v", "iis", "dns", "dhcp", "powershell"]
@@ -20,10 +20,10 @@ Windows Server를 이해할 때는 운영체제 하나만 보기보다 그 위�
 
 그림 1처럼 이 구성 요소들은 서로 독립된 제품이 아니라, Active Directory를 중심으로 DNS가 위치를 알려주고 GPO가 설정을 내려보내며 WSUS가 업데이트를 공급하는 식으로 맞물려 동작한다.
 
-![Windows Server 생태계 구성도: 가운데 Windows Server(NT 커널, 역할·기능)를 두고 ID·인증(AD DS, AD CS, AD FS), 네트워크 기반(DNS, DHCP), 구성·업데이트 관리(GPO, WSUS), 워크로드(Hyper-V, IIS, 파일 서비스), 관리 도구(서버 관리자, PowerShell, Windows Admin Center), 클라우드 연계(Microsoft Entra ID, Azure Arc) 여섯 묶음이 둘러싸고 있다](./assets/windows-server-overview-ecosystem-map.svg)
+![Windows Server를 가운데 두고 ID·인증, 네트워크 기반, 구성·업데이트 관리, 워크로드, 관리 도구, 클라우드 연계 여섯 묶음이 둘러싼 구성도](./assets/windows-server-overview-ecosystem-map.svg)
 *그림 1. Windows Server 생태계의 주요 구성 요소*
 
-이 글에서는 Windows Server의 버전과 에디션, 설치 옵션, 역할과 기능의 구조를 먼저 정리한 뒤, Active Directory를 중심으로 GPO, DNS·DHCP, WSUS, Hyper-V, IIS, 파일 서비스가 각각 무엇을 하고 어떻게 연결되는지를 차례로 살펴본다.
+이 글에서는 Windows Server의 버전과 에디션, 설치 옵션, 역할과 기능의 구조를 먼저 정리한 뒤, Active Directory를 중심으로 GPO, DNS·DHCP, WSUS, Hyper-V, IIS, 파일 서비스가 각각 무엇을 하고 어떻게 연결되는지를 차례로 살펴본다. 설명과 예시는 Windows Server 2022를 기준으로 하고, Windows Server 2025에서 달라진 부분은 따로 표시한다.
 
 ## 버전, 에디션, 설치 옵션
 
@@ -93,7 +93,7 @@ Install-WindowsFeature -Name Web-Server -ComputerName web01 -IncludeManagementTo
 
 AD DS의 논리 구조는 그림 2처럼 큰 단위에서 작은 단위로 포함 관계를 이룬다.
 
-![Active Directory 논리 구조도: 가장 바깥의 포리스트 안에 corp.example.com 트리와 lab.example.net 트리가 있고, corp.example.com 아래에 자식 도메인 kr.corp.example.com이 연결되어 있다. 도메인 안에는 OU 계층(본사, 영업팀, 개발팀)이 있고 각 OU에 사용자·컴퓨터 개체가 들어 있으며, 도메인 사이에는 양방향 트러스트 화살표가 있다](./assets/windows-server-overview-ecosystem-ad-structure.svg)
+![Active Directory 논리 구조도. 포리스트 안의 두 트리와 자식 도메인, 도메인 안의 OU 계층과 사용자·컴퓨터 개체, 도메인 사이의 트러스트](./assets/windows-server-overview-ecosystem-ad-structure.svg)
 *그림 2. Active Directory의 논리 구조*
 
 | 단위 | 설명 |
@@ -139,7 +139,7 @@ AD DS의 논리 구조는 그림 2처럼 큰 단위에서 작은 단위로 포�
 
 AD DS는 DNS 없이 동작하지 않는다. 클라이언트는 DC의 IP 주소를 직접 알지 못하고, DNS의 SRV 레코드를 조회해 자신의 사이트에 있는 DC를 찾는다. 그림 3은 도메인에 가입한 PC가 부팅해서 사용자가 로그인하기까지의 흐름이다.
 
-![도메인 로그온 시퀀스 다이어그램: 클라이언트 PC, DNS 서버, 도메인 컨트롤러(KDC), SYSVOL 네 개의 세로선이 있다. 1) 클라이언트가 DNS에 _ldap._tcp.dc._msdcs SRV 레코드를 질의하고 2) DC 목록을 받는다. 3) DC에 LDAP으로 사이트와 도메인 정보를 확인하고 4) Kerberos로 TGT를 요청해 5) TGT를 받는다. 6) 서비스 티켓으로 SYSVOL에 접근해 7) GPO 파일을 내려받아 적용한다](./assets/windows-server-overview-ecosystem-logon-flow.svg)
+![도메인 로그온 시퀀스. 클라이언트가 DNS SRV 질의로 DC를 찾고, LDAP 확인과 Kerberos TGT 발급을 거쳐 SYSVOL에서 GPO를 받아 적용한다](./assets/windows-server-overview-ecosystem-logon-flow.svg)
 *그림 3. 도메인에 가입한 PC의 DC 탐색, 인증, GPO 적용 흐름*
 
 1. 클라이언트가 DNS 서버에 `_ldap._tcp.<사이트>._sites.dc._msdcs.<도메인>` 같은 SRV 레코드를 질의해 DC 목록을 얻는다.
@@ -284,7 +284,7 @@ DHCP 서버는 클라이언트를 대신해 DNS 레코드를 등록하도록 설
 
 WSUS의 구성과 업데이트 흐름은 그림 4와 같다.
 
-![WSUS 업데이트 흐름도: 인터넷의 Microsoft Update에서 업스트림 WSUS 서버가 업데이트 메타데이터와 파일을 동기화하고, 관리자가 컴퓨터 그룹별로 승인한다. 업스트림 서버 아래에 지사용 다운스트림 WSUS 서버(복제본 모드)가 승인 정보와 파일을 받아간다. 본사 클라이언트 그룹(파일럿, 일반 PC, 서버)과 지사 클라이언트는 GPO로 지정된 WSUS 주소(포트 8530/8531)에서 승인된 업데이트를 받아 설치하고 결과를 보고한다](./assets/windows-server-overview-ecosystem-wsus-flow.svg)
+![WSUS 업데이트 흐름도. 업스트림 WSUS가 Microsoft Update와 동기화해 그룹별로 승인하고, 지사 다운스트림 서버와 클라이언트가 승인된 업데이트를 받는다](./assets/windows-server-overview-ecosystem-wsus-flow.svg)
 *그림 4. WSUS 서버 계층과 업데이트 배포 흐름*
 
 1. **동기화**: WSUS 서버가 Microsoft Update와 동기화해 업데이트 목록(메타데이터)과 설치 파일을 받는다. 어떤 제품(Windows 11, Windows Server 2025, Microsoft 365 앱 등)과 분류(보안 업데이트, 누적 업데이트, 정의 업데이트 등)를 받을지 지정할 수 있다.
@@ -423,7 +423,7 @@ Windows Server는 서버 관리자, MMC 스냅인, RSAT, Windows Admin Center, P
 
 Windows Server는 계정과 인증을 맡는 AD DS를 중심으로 GPO, DNS·DHCP, WSUS, Hyper-V, IIS가 각각 구성 관리, 네트워크 기반, 업데이트, 가상화, 웹 서비스를 맡는 구조다. 그림 5는 각 구성 요소가 어떤 질문에 답하는지 한눈에 비교한 것이다.
 
-![Windows Server 구성 요소 비교 요약표: AD DS는 누구인가(계정·인증), GPO는 어떻게 설정할까(구성 관리), DNS·DHCP는 어디에 있나와 어떤 주소를 쓸까(네트워크 기반), WSUS는 무엇을 언제 설치할까(업데이트), Hyper-V는 어디서 실행할까(가상화), IIS는 웹으로 어떻게 제공할까(웹 서비스)라는 질문과 핵심 개념, 주요 포트·경로를 행으로 정리했다](./assets/windows-server-overview-ecosystem-summary.svg)
+![AD DS, GPO, DNS·DHCP, WSUS, Hyper-V, IIS가 각각 답하는 질문과 핵심 개념, 주요 포트·경로를 행으로 정리한 비교표](./assets/windows-server-overview-ecosystem-summary.svg)
 *그림 5. 구성 요소별 역할 비교 요약*
 
 - Windows Server는 Windows NT 커널 기반의 서버 OS로, 현재 최신 LTSC 버전은 **Windows Server 2025**다. 에디션은 Standard, Datacenter, Datacenter: Azure Edition, Essentials로 나뉘고, 설치 옵션은 권장 기본값인 **Server Core**와 GUI가 있는 데스크톱 환경 중에서 고른다.

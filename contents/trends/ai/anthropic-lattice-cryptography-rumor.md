@@ -1,6 +1,6 @@
 ---
-title: "'크립토포칼립스' 소동: AI 암호 해독 소문과 Anthropic의 격자 암호 논문"
-description: "AI 기업이 암호를 깼다는 소문이 블로그 글, RSA-2048 루머, 언론 보도로 번지다가 Anthropic의 격자 암호 논문 4편 공개로 일단락되기까지의 경과, 논문이 실제로 보인 것과 실용적 영향, Ben Recht의 비판과 공개 방식을 둘러싼 쟁점을 정리한다."
+title: "AI 암호 해독 소문과 Anthropic 격자 암호 논문"
+description: "AI 기업이 암호를 깼다는 소문이 RSA-2048 루머와 언론 보도로 번진 경과, Anthropic 격자 암호 논문 4편이 실제로 보인 것과 ML-KEM·ML-DSA에 대한 영향, 공개 방식 논란을 정리한다."
 date: "2026-12-02"
 tags: ["ai", "anthropic", "cryptography", "post-quantum", "lattice", "quantum-computing"]
 author_type: "admin"
@@ -34,7 +34,7 @@ url: https://www.argmin.net/p/cryptopocalypse
 
 AI 기업이 암호를 깼다는 소문은 11월 25일 애런슨의 블로그 글에서 시작해 RSA-2048 소문과 Guardian 보도로 번졌고, 11월 30일 Anthropic의 논문 공개로 일단락됐다. 그림 1은 1차 출처로 확인한 일정과 레크트의 글에만 나오는 일정을 함께 정리한 것이다.
 
-![2026년 11월 16일 Anthropic의 비공개 공유, 11월 25일 애런슨 블로그 글, 11월 27일 RSA-2048 소문, 11월 28일 Guardian 단독 기사, 11월 29일 머스크 동조, 11월 30일 Anthropic 논문 공개와 CIRG 평가, 12월 1일 Trail of Bits 해설과 레크트의 글을 잇는 가로 타임라인. RSA-2048 소문과 머스크 동조는 점선 상자로 표시되어 있다](./assets/anthropic-lattice-cryptography-rumor-timeline.svg)
+![11월 16일 Anthropic의 비공개 공유부터 12월 1일 Trail of Bits 해설까지, 소문과 보도, 논문 공개를 날짜순으로 이은 가로 타임라인](./assets/anthropic-lattice-cryptography-rumor-timeline.svg)
 *그림 1. 소문에서 공개까지의 흐름 (점선은 레크트의 글에만 나오는 일정)*
 
 - **11월 16일(월)**: Anthropic이 격자 암호에 관한 수학 결과를 몇몇 암호학자에게 공유했다. 이 날짜는 결과를 평가한 CIRG(Cryptography Incident Review Group)의 성명에 나온다. 레크트의 글은 이 자리를 MIT에서 열린 학회로, 참석자를 암호학자와 암호화폐 업계 인사로 적었다.
@@ -74,7 +74,7 @@ Anthropic의 격자 공격은 NIST 표준 ML-KEM·ML-DSA의 현재 파라미터�
 - 이 결과의 의미는 점근적이다. 표준을 특정 방식으로 키울 때 양자 안전성이 기존 예상보다 훨씬 느리게 늘어난다는 뜻이다.
 - 구조화 격자든 비구조 격자든 고전(비양자) 공격은 개선되지 않았고, 비구조 격자에 대한 양자 공격도 개선되지 않았다. 2~4번 논문은 비구조 격자 암호의 이론적 근거를 오히려 강화한다.
 
-![세 칸으로 나눈 영향 범위 도식. 왼쪽 '양자 공격이 점근적으로 빨라짐' 칸에는 2의 거듭제곱 원분환 위 저랭크 모듈 격자, Ring-LWE·Module-LWE 일부, ML-KEM·ML-DSA의 기반 구조가 있고 표준 파라미터에서는 2의 1000제곱 번 양자 연산으로도 부족하다는 설명이 붙어 있다. 가운데 '개선 없음·근거 강화' 칸에는 비구조 격자와 논문 2~4, 오른쪽 '영향 없음' 칸에는 RSA, 타원곡선 암호, 대칭키 암호, 해시, 부호 기반·다변수·아이소제니 기반 PQC가 있다](./assets/anthropic-lattice-cryptography-rumor-scope.svg)
+![영향 범위를 세 칸으로 나눈 도식. 일부 구조 격자는 양자 공격이 점근적으로 빨라지고, 비구조 격자는 그대로이며, RSA·타원곡선·대칭키 등은 영향이 없다](./assets/anthropic-lattice-cryptography-rumor-scope.svg)
 *그림 2. 이번 결과가 닿는 범위*
 
 공격이 빨라지는 방향과 표준이 보안 수준을 올리는 방향이 다르다는 점이 현재 실용성이 없는 이유 중 하나다.

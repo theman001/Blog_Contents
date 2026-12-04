@@ -1,5 +1,5 @@
 ---
-title: "REA: 코딩 에이전트에 리버싱 도구를 연결하는 MCP 서버"
+title: "REA: 코딩 에이전트용 리버싱 MCP 서버"
 description: "REA는 코딩 에이전트가 MCP로 디컴파일러와 안드로이드·브라우저 분석 도구를 부르게 하는 MIT 라이선스 리버스 엔지니어링 도구다. 분석 대상, 결과마다 붙는 Evidence 기록, 설치와 첫 분석 방법을 v7.0.0 기준으로 정리한다."
 date: "2026-12-03"
 tags: ["reverse-engineering", "rea", "mcp", "ai-agent", "claude-code", "static-analysis", "android", "security"]
@@ -48,7 +48,7 @@ Go·Rust 바이너리의 빌드 정보, Unity IL2CPP 메타데이터, Godot PCK 
 
 REA는 에이전트(또는 터미널)와 실제 분석 도구 사이에 놓여, 요청을 대상에 맞는 도구 호출로 바꾸고 결과를 Evidence 기록으로 정리해 돌려준다. 그림 1은 이 흐름을 나타낸다.
 
-![왼쪽의 코딩 에이전트(MCP로 도구 호출)와 터미널(rea 명령)이 가운데 REA로 이어지고, REA 안에는 정적 분석(의사코드·어셈블리·상호참조, 모듈·클래스·매니페스트)과 런타임 관찰(기기·브라우저·프로세스, 트래픽 캡처·정적·런타임 상관 분석) 두 영역이 있다. REA는 오른쪽 로컬 분석 도구(Hopper·Ghidra·IDA·Kuna, JADX·Apktool·adb·JEB·Frida, Chrome 계열 브라우저·mitmproxy·TShark, 내장 정적 파서)를 호출하고, 결과는 아래 Evidence 기록(코드·참조·관찰값, 커버리지·한계, 미해결 질문)으로 모인다. Evidence는 왼쪽 아래 에이전트로 돌아가 설명·구현·테스트에 쓰이고, 점선 화살표가 다음 질문으로 다시 코딩 에이전트에 이어진다](./assets/rea-reverse-engineer-anything-structure.svg)
+![코딩 에이전트와 터미널의 요청이 REA의 정적 분석·런타임 관찰을 거쳐 로컬 분석 도구를 호출하고, 결과가 Evidence 기록으로 모여 에이전트에게 돌아가는 구조도](./assets/rea-reverse-engineer-anything-structure.svg)
 *그림 1. REA의 구조: 에이전트·CLI의 요청이 로컬 분석 도구를 거쳐 Evidence 기록으로 돌아온다*
 
 - **MCP와 CLI는 같은 워크플로를 쓴다**: 에이전트는 MCP 연결 하나에서 여러 도구를 이어 부르며 세션 안에 결과를 쌓는다. CLI는 명령 하나가 별도 프로세스로 돌기 때문에, 결과를 파일로 저장해 다음 명령에 넘긴다.
@@ -96,7 +96,7 @@ REA 웹사이트의 사례(showcase) 페이지에는 REA로 기능 하나를 추
 - **Notion**: Electron 앱의 렌더러가 부르는 클립보드 API를 preload 스크립트와 IPC를 거쳐 메인 프로세스까지 따라가, 서식 있는 클립보드 데이터를 처리하는 방식을 추적했다.
 - **TH04**: PC-98용 게임의 16비트 명령어에서 탄환 고리의 고정 각도·조준 각도 계산을 복원하고, C++로 다시 쓴 코드를 당시 컴파일러의 출력과 비교했다.
 
-REA를 Claude Code에 연결해 안드로이드 앱의 코드를 읽고 실행 중 동작을 관찰하며 둘을 교차검증한 과정은 [REA로 카카오톡 안드로이드 앱을 정적·동적으로 분석한 워크플로를 설명한 글](/posts/tech/security/reversing/rea-reversing-workflow)에서 다룬다.
+REA를 Claude Code에 연결해 안드로이드 앱의 코드를 읽고 실행 중 동작을 관찰하며 둘을 교차검증한 과정은 [REA로 안드로이드 앱을 정적·동적으로 분석한 워크플로를 설명한 글](/posts/tech/security/reversing/rea-reversing-workflow)에서 다룬다.
 
 ## 사용 범위와 상용 도구 라이선스
 

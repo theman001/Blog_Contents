@@ -1,5 +1,5 @@
 ---
-title: "리눅스 운영: 리소스 모니터링, 서비스·로그 관리, 그리고 기본 보안"
+title: "리눅스 서버 운영: 모니터링 명령어와 기본 보안"
 description: "리눅스 서버를 운영할 때 쓰는 리소스 모니터링 명령어(top, free, vmstat, iostat, df, ss), systemd 기반 서비스·로그 관리, 계정·SSH·방화벽·패치·감사로 이어지는 기본 보안 설정을 정리한다."
 date: 2026-11-28
 tags: ["linux", "operations", "monitoring", "systemd", "security", "ssh", "firewall"]
@@ -19,7 +19,7 @@ author_type: "admin"
 ![리눅스 운영의 세 영역인 관찰, 대응, 보호와 각 영역에서 쓰는 대표 명령어를 묶어 보여주는 구조도](./assets/linux-operations-monitoring-security-overview.svg)
 *그림 1. 리눅스 운영의 세 영역과 대표 도구*
 
-이 글의 예시는 systemd를 쓰는 최신 배포판(Ubuntu 24.04, RHEL 9 계열)을 기준으로 한다. 계열에 따라 패키지 이름이나 로그 파일 경로가 다른 부분은 따로 표시한다.
+이 글의 예시는 systemd를 쓰는 Ubuntu 22.04 LTS와 RHEL 9 계열을 기준으로 한다. 계열에 따라 패키지 이름이나 로그 파일 경로가 다른 부분은 따로 표시한다.
 
 ## 리소스 모니터링
 
@@ -443,7 +443,7 @@ sudo find / -xdev -type f -perm -4000 2>/dev/null
 
 ### SSH 하드닝
 
-SSH는 인터넷에 노출된 서버에서 가장 많은 공격을 받는 서비스다. 핵심은 **비밀번호 로그인을 끄고 공개키 인증만 허용**하는 것이다.
+SSH는 인터넷에 노출된 서버에서 가장 많은 공격을 받는 서비스다. 기본 대책은 **비밀번호 로그인을 끄고 공개키 인증만 허용**하는 것이다.
 
 먼저 클라이언트에서 키를 만들고 서버에 등록한다.
 

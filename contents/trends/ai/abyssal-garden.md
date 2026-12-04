@@ -1,7 +1,7 @@
 ---
-title: "Abyssal Garden: 이미지·모델 파일 없이 코드로 만든 WebGPU 수중 세계"
+title: "Abyssal Garden: 코드로만 만든 WebGPU 수중 세계"
 description: "Abyssal Garden은 이미지·3D 모델·사운드 파일 없이 약 97KB HTML 파일 하나에 담은 WebGPU 수중 장면이다. 볼거리와 실행 방법, Claude Code로 만든 과정과 공개된 프롬프트, 성능 수치의 기준을 정리한다."
-date: "2026-12-03"
+date: "2026-11-30"
 tags: ["ai", "claude-code", "webgpu", "coding-agent", "procedural-generation", "generative-art", "javascript"]
 author_type: "admin"
 related: "tech/ai/coding-agent-webgpu-scene"
@@ -28,8 +28,8 @@ url: https://github.com/Noniv/abyssal-garden
 
 Abyssal Garden의 세계는 카메라가 움직일 수 있는 반지름 약 150m 안에 다시마 숲, 바위 협곡과 아치, 난파선, 보랏빛 동굴 같은 장소를 나눠 둔 수중 정원이다. 그림 1~3은 저장소 README에 실린 스크린샷이다.
 
-![청록색 물속에서 키 큰 다시마 기둥들 사이로 돌로 된 거대한 고래 꼬리 조각이 바닥에서 솟아 있고, 그 뒤 바위 앞으로 작은 물고기 떼가 지나간다. 화면 오른쪽 위에는 만타가오리 한 마리가 떠 있고, 바닥에는 분홍색 산호와 보라색 식물이 깔려 있으며 다시마 잎 사이로 금색 반짝임이 보인다](./assets/abyssal-garden-whale-fluke.jpg)
-*그림 1. 다시마 숲 사이의 돌 고래 꼬리 조각과 만타가오리*
+![청록색 물속 다시마 숲 사이로 돌로 된 거대한 고래 꼬리 조각이 솟아 있고, 물고기 떼와 만타가오리가 지나가는 장면](./assets/abyssal-garden-whale-fluke.jpg)
+*그림 1. 다시마 숲 사이의 돌 고래 꼬리 조각과 만타가오리 (출처: [Noniv/abyssal-garden README](https://github.com/Noniv/abyssal-garden))*
 
 - **다시마 숲**: 물살에 흔들리는 다시마 기둥이 수면 가까이까지 솟고, 잎 사이에 금색·초록색 반짝임이 떠 있다.
 - **빛과 물**: 물결치는 수면을 아래에서 올려다볼 수 있고, 수면에서 빛줄기가 내려오며 바닥에는 코스틱(caustics, 물결이 빛을 모아 바닥에 만드는 일렁이는 무늬)이 생긴다. 멀어질수록 물빛은 청록에서 짙은 파랑으로 바뀐다.
@@ -38,11 +38,11 @@ Abyssal Garden의 세계는 카메라가 움직일 수 있는 반지름 약 150m
 - **보랏빛 동굴**: 자홍색으로 빛나는 바닥 식생, 산호, 통 모양 해면(barrel sponge)이 모인 구역이다.
 - **소리**: 낮은 웅웅거림, 먼 고래 울음, 부드러운 차임, 거품 소리가 재생 중에 합성된다. 헤엄치는 속도가 빠를수록 물살 소리가, 수면에 가까울수록 수면 소리가 커진다.
 
-![바위 협곡 위쪽에 나무 범선의 잔해가 비스듬히 걸려 있고, 부러진 돛대와 늑재가 드러나 있다. 수면에서 내려온 빛줄기가 오른쪽 바위벽을 비스듬히 가로지르고, 왼쪽 바위 위로 물고기 떼와 만타가오리가 지나가며, 배 아래 협곡 바닥에는 다시마 숲이 보인다](./assets/abyssal-garden-shipwreck.jpg)
-*그림 2. 협곡 바위 사이에 걸린 난파선과 빛줄기*
+![바위 협곡 위에 나무 범선 잔해가 걸려 있고, 수면에서 내려온 빛줄기가 바위벽을 가로지르는 장면](./assets/abyssal-garden-shipwreck.jpg)
+*그림 2. 협곡 바위 사이에 걸린 난파선과 빛줄기 (출처: [Noniv/abyssal-garden README](https://github.com/Noniv/abyssal-garden))*
 
-![양쪽 어두운 바위벽 사이로 빛이 들어오는 보랏빛 동굴이다. 바닥에는 자홍색 식생과 분홍 산호, 노란 해면이 깔려 있고, 가운데에 다시마 한 줄기가 거품을 달고 위로 뻗어 있으며, 오른쪽 앞에는 보라·노랑 잎의 식물이 있고 안쪽으로 물고기 떼가 보인다](./assets/abyssal-garden-purple-grotto.jpg)
-*그림 3. 자홍색 바닥 식생과 산호가 깔린 보랏빛 동굴*
+![어두운 바위벽 사이로 빛이 드는 보랏빛 동굴. 바닥에 자홍색 식생과 산호, 해면이 깔려 있고 가운데로 다시마 한 줄기가 뻗어 있다](./assets/abyssal-garden-purple-grotto.jpg)
+*그림 3. 자홍색 바닥 식생과 산호가 깔린 보랏빛 동굴 (출처: [Noniv/abyssal-garden README](https://github.com/Noniv/abyssal-garden))*
 
 ## 실행 방법과 조작
 

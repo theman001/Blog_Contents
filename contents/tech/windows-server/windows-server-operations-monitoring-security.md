@@ -1,6 +1,6 @@
 ---
-title: "Windows Server 운영: 성능 모니터링, 이벤트 로그, 패치 전략, 그리고 AD 보안 강화"
-description: "Windows Server 운영에 쓰는 성능 카운터와 PowerShell 점검 명령, 서비스·이벤트 로그 관리, Patch Tuesday 기반 패치 전략, 계층형 관리 모델·LAPS·Kerberos/NTLM 설정 중심의 AD 보안 강화와 백업을 정리한다."
+title: "Windows Server 운영: 모니터링·이벤트 로그·패치"
+description: "Windows Server 운영에 쓰는 성능 카운터와 Get-Counter, 주요 이벤트 ID와 Get-WinEvent 검색, WSUS 링 기반 패치 전략, 계층형 관리 모델·LAPS·Kerberos 중심의 AD 보안 강화를 정리한다."
 date: 2026-11-29
 tags: ["windows-server", "operations", "monitoring", "event-log", "patch-management", "active-directory", "security", "powershell"]
 author_type: "admin"
@@ -16,10 +16,10 @@ author_type: "admin"
 
 그림 1처럼 세 영역은 따로 떨어져 있지 않다. 감사 정책(보호)을 켜 두어야 보안 로그(관찰)에 근거가 남고, 그 로그를 보고 계정을 잠그거나 패치를 앞당기는(대응) 식으로 순환한다.
 
-![Windows Server 운영의 세 영역인 관찰, 대응, 보호와 각 영역의 대표 도구를 묶은 구조도. 관찰에는 성능 모니터와 Get-Counter, 이벤트 뷰어와 Get-WinEvent, 리소스 모니터, 대응에는 서비스 관리와 복구 옵션, WSUS와 업데이트 링, AD 휴지통과 시스템 상태 백업, 보호에는 계층형 관리 모델, Windows LAPS, Kerberos·NTLM·SMB 설정, 방화벽과 감사 정책이 들어 있고, 세 영역이 화살표로 순환한다](./assets/windows-server-operations-monitoring-security-overview.svg)
+![Windows Server 운영의 세 영역인 관찰(성능·이벤트), 대응(서비스·패치·백업), 보호(계층 모델·LAPS·인증 설정)와 대표 도구가 순환하는 구조도](./assets/windows-server-operations-monitoring-security-overview.svg)
 *그림 1. Windows Server 운영의 세 영역과 대표 도구*
 
-이 글의 명령은 대부분 PowerShell 5.1(Windows Server 기본 탑재) 기준이며, 관리자 권한으로 실행한다고 가정한다. 한국어판 Windows에서는 성능 카운터 이름, 방화벽 규칙 그룹 이름, 감사 정책 하위 범주 이름이 현지화되어 영문 예시와 다를 수 있다.
+이 글의 명령은 Windows Server 2022와 PowerShell 5.1(Windows Server 기본 탑재) 기준이며, Windows Server 2025에서 달라진 부분은 따로 표시한다. 명령은 관리자 권한으로 실행한다고 가정한다. 한국어판 Windows에서는 성능 카운터 이름, 방화벽 규칙 그룹 이름, 감사 정책 하위 범주 이름이 현지화되어 영문 예시와 다를 수 있다.
 
 ## 리소스 모니터링
 
@@ -113,7 +113,7 @@ Test-NetConnection -ComputerName dc01.corp.example.com -Port 389
 
 "서버가 느리다"거나 "로그인이 안 된다"는 보고를 받았을 때는 범위가 넓은 지표에서 좁은 원인으로 내려가는 순서로 확인하면 놓치는 부분이 줄어든다. 그림 2는 그 순서를 정리한 것이다.
 
-![Windows Server 장애 점검 6단계 흐름도: 1단계 증상과 범위 확인(한 대인지 여러 대인지, 작업 관리자), 2단계 CPU·메모리(Get-Counter, Get-Process), 3단계 디스크(지연 시간, 여유 공간), 4단계 네트워크·이름 해석(Test-NetConnection, Resolve-DnsName), 5단계 이벤트 로그(System, Application, Get-WinEvent), 6단계 최근 변경 이력(업데이트, 서비스 설치 7045, GPO 변경) 순서로 화살표가 이어진다](./assets/windows-server-operations-monitoring-security-triage.svg)
+![Windows Server 장애 점검 6단계 흐름도. 증상·범위, CPU·메모리, 디스크, 네트워크·이름 해석, 이벤트 로그, 최근 변경 이력 순서로 확인한다](./assets/windows-server-operations-monitoring-security-triage.svg)
 *그림 2. Windows Server 장애 점검 순서*
 
 1. **증상과 범위**: 한 서버만의 문제인지, 같은 사이트나 같은 역할의 서버 전체 문제인지 먼저 구분한다. 여러 대가 동시에 이상하다면 DNS, DC, 네트워크, 스토리지처럼 공유 자원을 의심한다.
@@ -235,7 +235,7 @@ Microsoft는 매월 **둘째 주 화요일(미국 태평양 시간 기준)**에 
 
 모든 서버에 같은 날 업데이트를 설치하면, 업데이트에 문제가 있을 때 전체가 함께 멈춘다. 그래서 대상을 몇 개의 **링(ring)**으로 나누고 앞 링에서 문제가 없을 때 다음 링으로 넓힌다. 그림 3은 WSUS 컴퓨터 그룹을 이용한 링 배포 일정의 예다.
 
-![업데이트 링 배포 일정 예시 타임라인: Patch Tuesday(D+0)에 WSUS 동기화와 릴리스 노트·알려진 문제 확인, D+1~2 테스트·파일럿 링 승인, D+3~7 일반 PC 링 승인, D+7~14 서버 유지 관리 창에서 설치·재부팅(클러스터는 CAU), 월말까지 준수율 보고와 미설치 서버 조치 순서로 이어지고, 각 단계 사이에 문제 발견 시 승인을 보류하는 판단 지점이 있다](./assets/windows-server-operations-monitoring-security-patch-rings.svg)
+![Patch Tuesday부터 월말까지의 업데이트 링 배포 일정. 테스트 링, 일반 PC 링, 서버 유지 관리 창 순으로 승인하고 문제가 보이면 보류한다](./assets/windows-server-operations-monitoring-security-patch-rings.svg)
 *그림 3. 업데이트 링 배포 일정 예시*
 
 - **D+0**: WSUS가 새 업데이트를 동기화한다. 공개된 릴리스 노트의 "알려진 문제(Known issues)"와 Windows 릴리스 상태 페이지를 확인한다.
@@ -270,7 +270,7 @@ AD DS는 조직의 모든 계정을 쥐고 있으므로, 공격자에게는 DC�
 
 **계층형 관리 모델(Tiered Administration Model)**은 자산과 관리 계정을 중요도에 따라 계층으로 나누고, **높은 계층의 계정이 낮은 계층의 시스템에 로그인하지 않도록** 하는 원칙이다. 높은 권한의 계정으로 일반 PC에 로그인하면 그 PC의 메모리에 자격 증명이 남고, PC가 장악되면 그 계정도 함께 넘어가기 때문이다. 그림 4는 세 계층과 허용·차단되는 로그온 방향을 보여준다.
 
-![계층형 관리 모델 도식: 위에서부터 Tier 0(도메인 컨트롤러, AD CS, AD FS, Entra Connect, Tier 0 관리 계정), Tier 1(멤버 서버, 애플리케이션, 데이터베이스, 서버 관리 계정), Tier 2(사용자 PC, 프린터, 헬프데스크 계정) 세 층이 있다. 각 계층의 관리 계정은 같은 계층에만 로그인하고, 상위 계정이 하위 계층으로 내려가 로그인하는 경로는 빨간 X로 차단되어 있다. 오른쪽에는 관리 전용 PC(PAW)에서 각 계층에 접속하는 경로가 표시되어 있다](./assets/windows-server-operations-monitoring-security-tier-model.svg)
+![계층형 관리 모델 도식. Tier 0(도메인 컨트롤러 등), Tier 1(서버), Tier 2(사용자 PC)의 관리 계정이 같은 계층에만 로그인하고 하위 계층 로그인은 막힌다](./assets/windows-server-operations-monitoring-security-tier-model.svg)
 *그림 4. 계층형 관리 모델과 로그온 제한 방향*
 
 | 계층 | 포함 자산 | 관리 계정 예시 |

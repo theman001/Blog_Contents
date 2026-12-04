@@ -1,6 +1,6 @@
 ---
-title: "1980년대부터 지금까지, UI 스타일 가이드 86종을 한곳에 모은 아카이브"
-description: "Marcin Wichary가 공개한 UI 스타일 가이드 아카이브의 구성과 수록 범위, Apple·Microsoft 가이드의 계보, 보존 방식, 커뮤니티 반응을 정리한다."
+title: "UI 스타일 가이드 아카이브: 1980년대~현재 86종"
+description: "Marcin Wichary가 공개한 UI 스타일 가이드 아카이브에 실린 1980년대 이후 86종 가이드의 구성과 수록 범위, Apple·Microsoft 가이드의 계보, 보존 방식과 커뮤니티 반응을 정리한다."
 date: 2026-11-28
 tags: ["ui", "ux", "design", "style-guide", "hig", "history", "archive"]
 author_type: "admin"
@@ -30,7 +30,7 @@ UI 스타일 가이드 아카이브는 상당수가 이미 인터넷에 돌아�
 
 페이지는 플랫폼별 섹션으로 나뉜다. 각 섹션은 그 플랫폼이 무엇이었는지 설명하는 짧은 소개 문단으로 시작하고, 그 아래에 가이드 문서가 연도·판본별로 나열된다. 하나의 가이드는 다시 여러 형식의 링크로 제공된다. 그림 1처럼 "섹션 → 소개 문단 → 가이드 문서 → 판본·형식 링크"의 구조이고, 전체를 한 번에 받을 수 있는 ZIP 아카이브가 따로 있다.
 
-![UI 스타일 가이드 아카이브의 구조도: 플랫폼 섹션, 섹션 소개 문단, 가이드 문서가 위에서 아래로 이어지고, 가이드 문서에서 PDF, Internet Archive viewer, website mirror, Wayback archive, extracted ebook mirror, current site 여섯 가지 형식으로 갈라지며, 맨 아래에 전체 ZIP 아카이브가 있다](./assets/ui-style-guides-archive-structure.svg)
+![아카이브 항목 구성도. 플랫폼 섹션, 소개 문단, 가이드 문서로 이어지고, 문서마다 PDF, 웹 미러, Wayback 등 여섯 형식과 전체 ZIP을 제공한다](./assets/ui-style-guides-archive-structure.svg)
 *그림 1. 아카이브 한 항목의 구성과 제공 형식*
 
 제공 형식은 다음과 같다.
@@ -50,7 +50,7 @@ UI 스타일 가이드 아카이브는 상당수가 이미 인터넷에 돌아�
 
 UI 스타일 가이드 아카이브의 수록 범위는 Apple, Microsoft, Google 같은 현재의 주요 플랫폼에 그치지 않는다. 이미 사라졌거나 실패한 플랫폼의 가이드도 함께 다룬다. 그림 2는 아카이브 목록의 연도를 기준으로 시대별 대표 항목을 골라 배치한 것이다.
 
-![1980년대부터 2020년대까지 10년 단위 다섯 칸으로 나눈 UI 스타일 가이드 연표. 1980년대에는 Apple Lisa, Apple IIe, Windows SDK, Apple Desktop HIG, DECwindows XUI, OPEN LOOK, 1990년대에는 NeXTstep, Amiga, CUA, Motif, PenPoint, Macintosh HIG, SGI, Taligent, Newton, CDE, Java, BeOS, 2000년대에는 Aqua, Windows XP, GNOME, BlackBerry, Palm OS, Nokia, Office, Windows Mobile, iPhone, Surface, 2010년대에는 iPad, Windows Phone 7, webOS, Android, iOS 7, Glass, Kinect, Material Design, Windows 10, Cardboard, One UI, 2020년대에는 KDE, Samsung Smart TV, RISC OS, 현재 공식 사이트가 적혀 있다](./assets/ui-style-guides-archive-timeline.svg)
+![1980년대부터 2020년대까지 10년 단위 다섯 칸에 Apple Lisa, Motif, Aqua, Material Design 등 시대별 대표 UI 스타일 가이드를 나열한 연표](./assets/ui-style-guides-archive-timeline.svg)
 *그림 2. 시대별 대표 가이드 (아카이브 목록에서 일부를 골라 재구성)*
 
 아카이브의 섹션을 성격별로 묶으면 다음과 같다.
@@ -69,7 +69,7 @@ UI 스타일 가이드 아카이브의 수록 범위는 Apple, Microsoft, Google
 
 아카이브에서 판본이 가장 촘촘하게 남아 있는 것은 Apple과 Microsoft의 가이드다. 그림 3은 두 회사의 가이드를 아카이브 목록의 연도대로 이은 것이다.
 
-![1980년부터 2026년까지의 가로 연표 위에 세 줄의 계보가 있다. Mac 줄은 1980 Lisa, 1986 Apple Desktop HIG, 1992 Macintosh HIG, 1996 Mac OS 8 HIG, 2000 Aqua, 2004 Apple HIG, 2012 OS X 가이드라인, 2026 Apple HIG로 이어진다. iOS 줄은 2008 iPhone HIG, 2010 iPad HIG, 2013 iOS 7 이후 HIG, 2026 Apple HIG로 이어진다. Windows 줄은 1986 SDK 스타일 가이드, 1992 The Windows Interface, 1995 Interface Guidelines, 1999 UX 공식 가이드, 2001 XP Visual, 2010 Windows 7·Vista, 2012 Windows 8, 2015 Windows 10 UWP, 2026 Design basics로 이어지며 1990년 전후에 공백이 표시되어 있다](./assets/ui-style-guides-archive-lineage.svg)
+![1980년부터 2026년까지 Mac, iOS, Windows 세 줄로 Apple HIG와 Microsoft 가이드가 이어진 계보를 그린 가로 연표](./assets/ui-style-guides-archive-lineage.svg)
 *그림 3. Apple과 Microsoft 가이드의 계보 (아카이브 목록의 연도 기준)*
 
 **Apple(Mac)** 은 1980년 Lisa의 "Lisa UI Standards"에서 시작한다. Wichary는 이를 Lisa부터 고전 Mac OS까지 이어지는 역사적 Apple GUI 가이드로 묶고, 중간에 Apple II 가이드(1982 Apple IIe Design Guidelines, 1985 Apple II HIG 사전 공개본)를 함께 싣는다. 이후 1986~1987년 Apple Desktop Interface HIG, 1992·1995년 Macintosh HIG, 1996·1997년 Mac OS 8 HIG로 이어진다. Mac OS X 시기에는 2000년 "Adopting the Aqua Interface"와 2001~2002년 Aqua HIG가 나오고, 2004년부터 2009년까지는 "변화하는 Aqua"를 다루는 Apple HIG가 거의 해마다 개정되었다. 2012~2014년의 OS X Interface Guidelines는 Wichary의 표현으로 "순수한 Aqua와 Liquid Glass 사이의 시대"를 다룬다.

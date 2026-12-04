@@ -1,6 +1,6 @@
 ---
-title: "리눅스 운영체제의 개요와 구조, 그리고 배포판의 종류"
-description: "리눅스가 무엇이고 어떻게 탄생했는지, 커널·시스템 콜·셸·init·파일시스템으로 이루어진 구조와 부팅 순서, 주요 배포판 계열의 차이를 정리한다."
+title: "리눅스란? 구조, 부팅 과정, 배포판 비교"
+description: "리눅스 커널과 시스템 콜, 셸, init(systemd), 파일시스템으로 이루어진 구조와 부팅 순서를 설명하고, Debian·RHEL·SUSE·Arch 등 주요 배포판 계열과 릴리스 모델 차이를 비교한다."
 date: 2026-11-28
 tags: ["linux", "operating-system", "kernel", "distribution", "shell", "boot"]
 author_type: "admin"
@@ -23,7 +23,7 @@ author_type: "admin"
 
 리눅스 시스템은 크게 **하드웨어 → 커널 → 시스템 콜 인터페이스 → 사용자 공간** 순서의 계층으로 나눌 수 있다. 그림 1처럼 가장 아래의 하드웨어는 커널만 직접 다루고, 사용자 공간의 프로그램은 시스템 라이브러리와 시스템 콜 인터페이스를 거쳐서만 커널의 기능을 쓸 수 있다.
 
-![리눅스 계층 구조도: 위에서부터 사용자 애플리케이션과 셸·유틸리티, 시스템 라이브러리로 이루어진 사용자 공간, 점선으로 표시된 시스템 콜 인터페이스, 프로세스 관리·메모리 관리·VFS·네트워크 스택·디바이스 드라이버로 이루어진 커널 공간, 맨 아래 하드웨어](./assets/linux-overview-architecture-distributions-layers.svg)
+![리눅스 계층 구조도. 위에서부터 사용자 공간(애플리케이션, 셸, 라이브러리), 시스템 콜 인터페이스, 커널 공간, 하드웨어 순이다](./assets/linux-overview-architecture-distributions-layers.svg)
 *그림 1. 리눅스 시스템의 계층 구조*
 
 각 계층의 구성 요소와 역할을 표로 정리하면 다음과 같다.
@@ -81,7 +81,7 @@ CPU는 권한 수준이 다른 실행 모드를 제공하며, 리눅스는 이�
 | 5 | init(systemd) | PID 1로 실행되어 네트워크, 로그, 웹 서버 같은 서비스를 순서대로 기동 |
 | 6 | 로그인 | 텍스트 콘솔의 getty나 그래픽 디스플레이 매니저가 로그인을 받고 사용자 셸을 실행 |
 
-![리눅스 부팅 순서도: 펌웨어(BIOS/UEFI), 부트로더(GRUB), 커널, initramfs, init(systemd, PID 1), 로그인 순서로 화살표가 이어지고, 앞 단계는 커널 공간 준비, 뒤 단계는 사용자 공간 시작으로 묶여 있다](./assets/linux-overview-architecture-distributions-boot-flow.svg)
+![리눅스 부팅 순서도. 펌웨어(BIOS/UEFI), GRUB, 커널, initramfs, systemd(PID 1), 로그인 순으로 이어진다](./assets/linux-overview-architecture-distributions-boot-flow.svg)
 *그림 2. 리눅스 부팅 순서*
 
 initramfs가 따로 있는 이유는 루트 파일시스템이 RAID, LVM, 암호화 디스크처럼 별도 드라이버가 있어야 열리는 장치 위에 있을 수 있기 때문이다. 커널은 우선 메모리 안의 작은 파일시스템으로 시작해 필요한 모듈을 준비한 뒤, 실제 루트로 전환한다.
@@ -125,14 +125,14 @@ echo $SHELL
 ps -p 1 -o pid,comm
 ```
 
-Ubuntu 시스템에서의 출력 예시는 다음과 같다.
+Ubuntu 22.04 LTS 서버(기본 GA 커널)에서의 출력 예시는 다음과 같다. 커널 패치 번호는 업데이트 시점에 따라 다르다.
 
 ```text
-6.8.0-45-generic
+5.15.0-203-generic
 
-PRETTY_NAME="Ubuntu 24.04.1 LTS"
+PRETTY_NAME="Ubuntu 22.04.5 LTS"
 NAME="Ubuntu"
-VERSION_ID="24.04"
+VERSION_ID="22.04"
 ID=ubuntu
 ID_LIKE=debian
 
@@ -173,7 +173,7 @@ int main(void) {
 
 이 호출은 그림 3처럼 처리된다. glibc의 `write` 래퍼 함수가 시스템 콜 번호와 인자를 준비하고, `syscall` 명령으로 CPU가 커널 모드로 전환된다. 커널의 시스템 콜 핸들러는 번호로 `sys_write`를 찾아 실행하고, VFS가 파일 디스크립터 1이 가리키는 대상(여기서는 터미널)을 확인해 터미널(TTY) 드라이버로 넘긴다. 처리가 끝나면 쓴 바이트 수가 반환값으로 사용자 공간에 돌아온다.
 
-![write 시스템 콜 처리 흐름도: 사용자 공간의 프로그램, glibc 래퍼 함수, syscall 명령을 지나 권한 경계를 넘어 커널 공간의 시스템 콜 핸들러, VFS, 터미널 드라이버로 이어지고, 반환값이 다시 프로그램으로 돌아오는 흐름](./assets/linux-overview-architecture-distributions-syscall-flow.svg)
+![write 시스템 콜 흐름도. 프로그램이 glibc 래퍼와 syscall 명령으로 커널에 들어가 VFS와 터미널 드라이버를 거쳐 반환값을 돌려받는다](./assets/linux-overview-architecture-distributions-syscall-flow.svg)
 *그림 3. write() 시스템 콜의 처리 흐름*
 
 `strace` 명령으로 프로그램을 실행하면 이 과정에서 발생하는 시스템 콜을 추적할 수 있다.
@@ -182,7 +182,7 @@ int main(void) {
 
 **배포판(distribution, distro)**은 리눅스 커널에 GNU 도구, 패키지 관리자, init 시스템, 데스크톱 환경, 설치 프로그램 등을 묶어 하나의 완성된 운영체제로 제공하는 것이다. 커널은 같아도 배포판마다 패키지 형식, 릴리스 주기, 기본 설정, 지원 정책이 다르다. 대부분의 배포판은 그림 4처럼 몇 개의 큰 계열로 묶을 수 있으며, 같은 계열은 패키지 형식과 패키지 관리자를 공유한다.
 
-![주요 리눅스 배포판 계열도: 리눅스 커널과 GNU 도구에서 Debian 계열(Debian, Ubuntu, Linux Mint, Kali Linux), Red Hat 계열(Fedora, CentOS Stream, RHEL, Rocky·AlmaLinux), SUSE 계열(openSUSE Tumbleweed, openSUSE Leap, SLES), Arch 계열(Arch Linux, Manjaro, EndeavourOS), 독립 계열(Alpine Linux, Gentoo)로 갈라지는 구조와 각 계열의 패키지 관리자](./assets/linux-overview-architecture-distributions-distro-families.svg)
+![리눅스 배포판 계열도. Debian, Red Hat, SUSE, Arch, 독립 계열로 갈라지는 주요 배포판과 각 계열의 패키지 관리자](./assets/linux-overview-architecture-distributions-distro-families.svg)
 *그림 4. 주요 리눅스 배포판 계열*
 
 Red Hat 계열은 업스트림과 다운스트림 관계가 뚜렷하다. Fedora에서 먼저 도입된 기술이 CentOS Stream을 거쳐 RHEL에 반영되고, Rocky Linux와 AlmaLinux는 RHEL과 호환되도록 다시 빌드한 무료 배포판이다.

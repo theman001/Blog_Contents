@@ -1,6 +1,6 @@
 ---
-title: "다니엘 르미르의 '논문 작성은 더 이상 능력의 신호가 아니다'"
-description: "AI 에이전트로 진지해 보이는 논문도 쉽게 쓸 수 있게 되면서 논문 작성이 더 이상 높은 능력의 신호가 아니라는 다니엘 르미르의 글을, 신호의 의미와 르미르가 든 근거, 블로그 독자와 Hacker News 토론 참여자들의 반응으로 나누어 정리한다."
+title: "AI 시대, 논문 작성은 더 이상 능력의 신호가 아니다"
+description: "AI 에이전트가 그럴듯한 논문을 쉽게 쓰게 되면서 논문 작성이 능력의 신호가 되지 못한다는 다니엘 르미르의 주장을 신호 이론, 근거, 블로그 독자와 Hacker News 반응으로 정리한다."
 date: "2026-12-02"
 tags: ["ai", "ai-agent", "academia", "research", "peer-review", "daniel-lemire"]
 author_type: "admin"
@@ -16,7 +16,7 @@ author_type: "admin"
 url: https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/
 ```
 
-이 글에서는 '신호'라는 말이 무엇을 가리키는지, 르미르의 주장과 근거, 그리고 블로그 독자와 Hacker News 토론 참여자들의 반응을 차례로 정리한다.
+이 글에서는 '신호'라는 말이 무엇을 가리키는지, 르미르의 주장과 근거, 같은 흐름을 보여 주는 arXiv의 정책 변경과 분석 논문, 그리고 블로그 독자와 Hacker News 토론 참여자들의 반응을 차례로 정리한다.
 
 > **핵심 요약**
 > - "Writing a paper is no longer a signal"은 컴퓨터 과학 교수이자 학술지 편집자인 다니엘 르미르가 2026년 11월 30일 블로그에 올린 글이다.
@@ -46,12 +46,18 @@ url: https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/
 
 그림 1은 이 흐름을 AI 에이전트 이전과 이후로 나눠 비교한 것이다.
 
-![왼쪽 파란 상자는 AI 에이전트 이전으로, 논문 한 편에 막대한 노력이 들고 생산적인 교수도 한 해 약 5편을 쓰며 작성 비용이 높아 편수가 능력의 지표가 된다는 내용과 이름만 올리는 명예 저자라는 예외를 담고 있다. 화살표 오른쪽 빨간 상자는 AI 에이전트 이후로, 에이전트가 PDF 논문을 통째로 작성하고 이틀에 한 편 이상이 가능하며 학술지 주간 투고가 최고 112편에 이르고 박사 학위 논문도 마찬가지라는 내용을 담고 있다. 아래 초록 상자에는 신호가 실제 문제 해결로 옮겨 간다는 르미르의 결론과 암 논문과 암 치료를 대비한 문장이 적혀 있다](./assets/paper-writing-no-longer-a-signal-shift.svg)
+![AI 에이전트 이전에는 논문 작성 비용이 높아 편수가 능력의 지표였고, 이후에는 이틀에 한 편도 가능해져 신호가 실제 문제 해결로 옮겨 간다는 비교](./assets/paper-writing-no-longer-a-signal-shift.svg)
 *그림 1. 논문이 능력의 신호였던 구조와 AI 에이전트 이후의 변화*
 
 르미르가 내놓는 대안은 짧다. 학자가 해야 할 일은 실제 문제를 푸는 것이며, 이는 르미르가 수십 년 동안 유지해 온 입장이다. 암에 관한 논문을 쓰는 일에는 이제 신호가 거의 남아 있지 않을 수 있지만, 암을 치료하는 일은 여전히 어려운 과제다. 신호는 문서를 만드는 능력에서 문제를 실제로 푼 결과로 옮겨 간다는 것이 글의 결론이다.
 
 르미르는 글 끝에 같은 해 9월 20일에 쓴 "AI is breaking the academic sorting machine(AI가 학계의 선별 장치를 망가뜨리고 있다)"을 함께 읽을 글로 붙였다.
+
+## arXiv의 리뷰 논문 제한과 LLM 생성 논문 분석
+
+논문 저장소 arXiv는 투고 증가에 대응해 리뷰 논문 접수 방식을 바꿨다. [2025년 10월 31일 공지](https://blog.arxiv.org/2025/10/31/attention-authors-updated-practice-for-review-articles-and-position-papers-in-arxiv-cs-category/)에 따라 컴퓨터 과학(CS) 분야의 리뷰 논문과 입장 논문(position paper)은 학술지나 학회의 동료 심사를 통과한 뒤에만 받는다. 제출할 때는 심사를 거친 학술지 정보와 DOI를 함께 내야 하고, 학회 워크숍 심사는 대체로 이 기준에 미치지 못한다. arXiv는 감당할 수 없을 만큼 늘어난 리뷰·입장 논문을 이유로 들었고, 생성형 AI와 대규모 언어 모델이 이 증가를 키웠으며 매달 리뷰 논문 수백 편이 들어온다고 밝혔다. arXiv는 이 조치가 원래 관리자 재량으로만 받던 형식에 대한 운영 방식 변경이고, 일반 연구 논문에는 적용되지 않는다고 설명했다.
+
+이 조치 뒤에 나온 분석에서는 LLM이 생성한 내용이 리뷰 논문에만 몰려 있지 않았다. Yanai Elazar와 Maria Antoniak의 논문 ["LLM-Generated or Human-Written? Comparing Review and Non-Review Papers on ArXiv"](https://arxiv.org/abs/2601.17036)(2026년 1월 공개, EMNLP 2026 Findings 채택)는 arXiv의 리뷰 논문과 일반 논문 모두에서 LLM 생성 내용이 크게 늘었다고 분석했다. 비율은 리뷰 논문이 더 높았지만, 분야별 편수로 따지면 LLM이 생성한 일반 논문 추정치가 리뷰 논문의 약 6배였다.
 
 ## 블로그 독자들의 반응
 
@@ -97,3 +103,5 @@ url: https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/
 | 제시한 대안 | 실제 문제 해결 ("암 논문은 쉬워졌지만 암 치료는 여전히 어렵다") |
 | 함께 읽을 글 | "AI is breaking the academic sorting machine" (2026년 9월 20일) |
 | 반응 | 희소한 신호의 이동, 학술지 요건 강화, 심사 부담 증가, 대리 지표의 붕괴, 글쓰기를 통한 학습이 사라지는 데 대한 우려 |
+
+AI에 많은 일을 맡기는 시대에 스스로 생각하는 힘을 어떻게 지킬지는 [무엇을 맡기고 있는지 잊지 않는 일을 다룬 에세이](/posts/essays/remembering-what-we-entrust)에 따로 적었다.

@@ -1,5 +1,5 @@
 ---
-title: "양자내성암호(PQC) 전환 가속: NSA의 즉시 전환 권고와 기업·정부의 대응"
+title: "NSA 양자내성암호(PQC) 즉시 전환 권고 정리"
 description: "NSA가 2026년 12월 2일 AI 기업들이 알린 암호 관련 발견을 근거로 양자내성암호(PQC) 즉시 전환을 권고했다. PQC의 개념과 NIST 표준, 권고 내용과 해석, 빅테크·Cloudflare·각국 정부의 대응을 정리한다."
 date: "2026-12-04"
 tags: ["security", "cryptography", "post-quantum", "pqc", "nsa", "ml-kem", "quantum-computing"]
@@ -35,7 +35,7 @@ PQC가 필요해진 출발점은 1994년 피터 쇼어(Peter Shor)가 제시한 
 
 양자 컴퓨터가 아직 없는데도 전환을 서두르는 이유는 "지금 수집, 나중에 해독(harvest now, decrypt later)" 공격이다. 공격자는 지금 가로챈 암호문을 저장해 두었다가, 나중에 키 교환 방식을 깰 수 있게 되면 그때 해독한다. NSA도 12월 2일 보도자료에 공격자들이 해독 능력이 생길 때를 대비해 이미 암호화된 정보를 수집하고 있다고 적었다. 그림 1처럼 기존 키 교환으로 보호한 통신은 공격이 가능해지는 순간 과거 기록까지 노출되므로, 오래 비밀을 지켜야 하는 데이터일수록 키 교환을 먼저 바꿔야 한다.
 
-![두 줄로 비교한 도식. 위 줄은 ECDH·RSA 같은 기존 키 교환으로 통신하고, 공격자가 암호문을 저장했다가, 몇 년 뒤 대규모 양자 컴퓨터나 새 수학적 공격이 등장하면 과거 통신이 해독되는 흐름이다. 아래 줄은 X25519와 ML-KEM을 합친 하이브리드 키 교환으로, 한 방식이 깨지더라도 두 방식을 모두 깨야 키를 복구할 수 있다. 하단에는 전자서명은 공격이 가능해진 뒤에 위조가 문제가 되지만 펌웨어 서명과 하드웨어 신뢰 기반은 조달 단계부터 대비해야 한다는 설명이 있다](./assets/post-quantum-cryptography-transition-hndl.svg)
+![기존 키 교환은 저장해 둔 암호문이 나중에 해독될 수 있고, X25519와 ML-KEM을 합친 하이브리드 키 교환은 두 방식을 모두 깨야 한다는 비교 도식](./assets/post-quantum-cryptography-transition-hndl.svg)
 *그림 1. 지금 수집, 나중에 해독 공격과 하이브리드 키 교환*
 
 전자서명은 사정이 다르다. 서명은 위조가 가능해진 뒤에야 문제가 되므로 그동안 키 교환보다 뒤로 미뤄져 왔다. 다만 펌웨어 서명과 하드웨어 신뢰 기반(hardware root of trust)은 장비를 들인 뒤 알고리즘을 바꾸기 어렵거나 불가능해, NSA는 조달 단계부터 양자 내성 보호를 적용하라고 권고한다. Cloudflare도 12월 3일 AI로 가속된 연구와 인터넷 전체의 교체 규모를 이유로 인증 쪽 전환을 앞당겼다.
@@ -58,7 +58,7 @@ PQC가 필요해진 출발점은 1994년 피터 쇼어(Peter Shor)가 제시한 
 
 NSA 권고의 직접적인 계기는 AI 기업들이 미국 정부에 알린 비공개 발견이지만, 같은 주에 PQC와 관련된 공개 결과와 성명이 잇달아 나왔다. 그림 2는 11월 30일부터 12월 3일까지의 주요 일정이다.
 
-![2026년 11월 30일부터 12월 3일까지 날짜별로 사건을 정리한 타임라인. 11월 30일 Anthropic 격자 암호 논문 4편 공개, 12월 1일 영국 NCSC가 Anthropic 결과는 ML-KEM·ML-DSA에 위협이 아니라는 성명, 12월 2일 NSA 보도자료·권고문과 ONCD·NSA·CISA 공동 성명, 빅테크 8개사 공동 성명, NSA 권고를 언급한 영국 NCSC 성명, 12월 3일 Cloudflare의 전환 목표 2029년에서 2027년으로 단축, Tailscale v1.106의 하이브리드 키 교환 소개, 보안·양자 관련 종목 상승과 비트코인 하락이 표시되어 있다](./assets/post-quantum-cryptography-transition-timeline.svg)
+![2026년 11월 30일 Anthropic 논문 공개부터 12월 3일 Cloudflare 목표 단축까지, NSA 권고 전후 4일의 사건을 날짜별로 정리한 타임라인](./assets/post-quantum-cryptography-transition-timeline.svg)
 *그림 2. 권고 전후의 4일*
 
 - **11월 30일(월)**: Anthropic이 NIST 표준 ML-KEM·ML-DSA가 쓰는 모듈 격자 구조에 대한 준다항 시간 양자 알고리즘을 담은 논문 4편을 공개했다. 표준 파라미터에서는 실용적인 위협이 아닌 점근적 결과이며, 경과와 내용은 [AI 암호 해독 소문과 Anthropic의 격자 암호 논문](/posts/trends/ai/anthropic-lattice-cryptography-rumor)에 정리했다.
@@ -163,7 +163,7 @@ url: https://blog.cloudflare.com/project-quantum-leap/
 
 미국·영국·한국 정부는 2035년을 최종 목표로 두고, 중요 시스템은 2030~2031년까지 전환하도록 일정을 잡고 있다. 그림 3은 확인한 목표 시점을 한 축에 모은 것이다.
 
-![2026년부터 2035년까지 가로축에 기관·기업별 목표를 표시한 도표. Cloudflare는 2027년 말 완료로 기존 2029년에서 앞당겼고, 미국 연방 기관은 행정명령 14412에 따라 2030년 12월 31일 키 설정, 2031년 12월 31일 서명 전환이며 NSM-10의 2035년이 이전 목표로 표시되어 있다. 미국 연방 계약업체는 2030년 12월 31일 FIPS 준수, 한국 중요시스템은 기존 2035년에서 2031년으로, 영국 NCSC는 2028년 계획 수립, 2031년 1월 1일 최우선 전환, 2035년 전체 완료, Microsoft는 2029년 조기 도입과 2033년 전환 완료다](./assets/post-quantum-cryptography-transition-deadlines.svg)
+![2026년부터 2035년까지의 가로축에 Cloudflare, 미국 연방 기관·계약업체, 한국, 영국 NCSC, Microsoft의 양자내성암호 전환 목표 시점을 표시한 도표](./assets/post-quantum-cryptography-transition-deadlines.svg)
 *그림 3. 기관·기업별 양자내성암호 전환 목표 시점*
 
 ### 미국

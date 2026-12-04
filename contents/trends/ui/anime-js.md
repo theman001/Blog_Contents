@@ -1,7 +1,7 @@
 ---
-title: "Anime.js: CSS·SVG·자바스크립트 객체를 한 API로 움직이는 웹 애니메이션 엔진"
+title: "Anime.js: 자바스크립트 웹 애니메이션 라이브러리"
 description: "MIT 라이선스 자바스크립트 애니메이션 라이브러리 Anime.js v4의 주요 기능, 모듈 구성과 번들 크기, JS 엔진과 WAAPI의 쓰임, 설치와 기본 사용법을 정리한다."
-date: 2026-12-01
+date: 2026-11-27
 tags: ["ui", "animation", "javascript", "web-animation", "svg", "frontend", "open-source"]
 author_type: "admin"
 ---
@@ -15,8 +15,8 @@ url: https://animejs.com/
 
 CSS 트랜지션과 `@keyframes`는 정해진 상태 사이의 전환을 선언하는 방식이다. 그래서 여러 요소의 순서를 코드로 맞추거나, 스크롤 위치나 드래그 입력에 따라 재생 위치를 바꾸거나, 애니메이션 도중에 값을 다시 계산하려면 별도의 스크립트가 필요하다. Anime.js는 이런 동작을 재생·일시정지·역재생·특정 시점 이동(seek)이 가능한 애니메이션 객체와 콜백으로 다룬다. 그림 1은 공식 사이트를 맨 위에서부터 스크롤해 내려가는 모습이다. 스크롤을 내리면 첫 화면의 원형 그래픽이 3D 물체로 바뀌며 회전한다.
 
-![Anime.js 공식 사이트 첫 화면에서 스크롤을 내리는 약 3초 길이의 움직이는 이미지. 처음에는 왼쪽에 All-in-one animation engine 제목과 설명, npm i animejs 설치 버튼이 있고 가운데에 색색의 원형 링과 빨간 가로줄 무늬가 움직인다. 스크롤을 내리면 제목이 위로 사라지고 원형 그래픽이 기계 부품처럼 생긴 3D 물체로 바뀌며 회전한다](./assets/anime-js-home-scroll.gif)
-*그림 1. animejs.com 스크롤 동작 화면*
+![Anime.js 공식 사이트 첫 화면을 스크롤하는 약 3초 길이의 움직이는 이미지. 원형 링 그래픽이 스크롤에 따라 회전하는 3D 물체로 바뀐다](./assets/anime-js-home-scroll.gif)
+*그림 1. animejs.com 스크롤 동작 화면 (출처: [animejs.com](https://animejs.com/))*
 
 > **핵심 요약**
 > - Anime.js는 CSS 속성·transform, CSS 변수, SVG 속성, HTML 속성, 자바스크립트 객체의 값을 같은 `animate()` 호출로 움직이는 MIT 라이선스 애니메이션 라이브러리다.
@@ -59,7 +59,7 @@ Anime.js v4는 모든 기능을 `'animejs'` 한 곳에서 가져올 수도 있�
 
 공식 사이트 첫 화면의 번들 크기 표는 모듈별 크기를 보여 준다. 기본 재생 단위인 Timer가 5.60KB이고, 그 위에 Animation이 5.20KB, Timeline이 0.55KB를 더한다. Draggable(+6.41KB)과 스크롤 옵저버(+4.30KB)가 상대적으로 크고, 표에 있는 모듈을 모두 합치면 27.13KB다(2026년 12월 1일 확인). 그림 2는 모듈을 역할별로 묶고 하위 경로와 표의 크기를 함께 적은 것이다.
 
-![Anime.js v4 모듈 구성도. 재생 단위(Timer 5.60KB, Animation +5.20KB, Timeline +0.55KB, Animatable +0.40KB), 상호작용(Draggable +6.41KB, onScroll +4.30KB), 반응형·레이아웃(Scope +0.22KB, Layout), 도우미(SVG 0.35KB, Text, stagger +0.48KB, spring 0.52KB), 엔진·확장(WAAPI 3.50KB, Engine, Adapters) 다섯 묶음과 각 모듈의 animejs 하위 경로, 그리고 애니메이션 대상인 CSS 속성·transform, CSS 변수, SVG 속성, HTML 속성, JS 객체 속성, Three.js 객체가 정리되어 있다](./assets/anime-js-modules.svg)
+![Anime.js v4 모듈을 재생 단위, 상호작용, 반응형·레이아웃, 도우미, 엔진·확장 다섯 묶음으로 나누고 하위 경로와 크기, 애니메이션 대상을 정리한 구성도](./assets/anime-js-modules.svg)
 *그림 2. 역할별 모듈 구성과 하위 경로, 홈페이지 표 기준 크기*
 
 ## JS 엔진과 WAAPI
@@ -127,8 +127,8 @@ title: Anime.js Explained... (SwanEnd)
 
 공식 문서는 왼쪽에 모듈별 목차, 가운데에 실행 중인 데모 목록, 오른쪽에 파라미터 설명과 버전 정보를 두는 3단 구성이다(그림 3). 각 데모는 CodePen에서 열어 코드를 고쳐 볼 수 있고, 상단에서 4.x 외에 3.2.2, 2.1.0 문서로 전환할 수 있다. 사이트에는 이징 곡선과 스프링을 미리 보고 코드로 내보내는 이징 편집기(Easings)도 있다. v3에서 옮겨 오는 경우에는 GitHub 위키의 v3→v4 이전 가이드를 따른다.
 
-![Anime.js 공식 문서의 stagger grid 페이지 캡처. 왼쪽에 GETTING STARTED부터 UTILITIES까지 모듈별 목차와 stagger() 하위 항목, 가운데에 파란 사각형 격자가 움직이는 STAGGER GRID 데모와 다른 stagger 데모들, 오른쪽에 Stagger grid 설명과 허용 값 표, 4.4.0·4.5.0 변경 사항 안내가 보인다](./assets/anime-js-docs.png)
-*그림 3. 공식 문서의 stagger grid 페이지*
+![Anime.js 공식 문서의 stagger grid 페이지. 왼쪽 모듈별 목차, 가운데 움직이는 사각형 격자 데모, 오른쪽 파라미터 설명이 있는 3단 화면](./assets/anime-js-docs.png)
+*그림 3. 공식 문서의 stagger grid 페이지 (출처: [Anime.js 공식 문서](https://animejs.com/documentation/))*
 
 ## 정리
 

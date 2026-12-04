@@ -1,7 +1,7 @@
 ---
-title: "The Last Page: 파이썬 코드만으로 그리고 작곡한 65초 애니메이션"
+title: "The Last Page: 파이썬 코드로 만든 65초 애니메이션"
 description: "The Last Page는 이미지 모델과 이미지 파일 없이 파이썬 코드로 그림·움직임·음악·효과음을 모두 만든 65초 애니메이션 저장소다. 작품 구성과 특징, 같은 방식으로 만든 사례와 관련 연구를 정리한다."
-date: "2026-12-03"
+date: "2026-11-30"
 tags: ["ai", "claude-code", "python", "animation", "generative-art", "procedural-generation", "coding-agent"]
 author_type: "admin"
 related: "tech/ai/coding-agent-animation"
@@ -44,8 +44,8 @@ The Last Page는 아홉 개의 샷으로 이루어지며, 새벽 전의 고요�
 
 그림 1은 S4 빈 책 장면의 끝부분(0:23–0:25)이다. 여우의 앞발 아래에서 잉크로 그려진 새가 종이에서 떨어져 날아오른다.
 
-![어두운 도서관 열람실에서 펼쳐진 큰 책 위에 붉은 여우가 서 있고, 책장 위에 잉크 선으로 그려진 흰 새가 몸을 일으켜 날개를 펴고 종이에서 떨어져 화면 오른쪽 위로 날아오르는 약 2초 길이의 움직이는 이미지다. 여우는 고개를 들어 새를 올려다보고, 새가 떨어져 나간 자리에는 옅은 새 모양 자국이 남는다. 뒤로는 어둠 속 서가와 비스듬한 달빛 한 줄기가 보인다](./assets/the-last-page-ink-bird.gif)
-*그림 1. S4 빈 책 장면의 일부(로컬 프레임 118~167)*
+![어두운 도서관의 펼친 책 위에서 붉은 여우가 올려다보는 가운데, 잉크로 그린 흰 새가 종이에서 떨어져 날아오르는 약 2초 길이의 움직이는 이미지](./assets/the-last-page-ink-bird.gif)
+*그림 1. S4 빈 책 장면의 일부(로컬 프레임 118~167) (출처: [ChetasLua/the-last-page](https://github.com/ChetasLua/the-last-page))*
 
 ## 주요 특징
 

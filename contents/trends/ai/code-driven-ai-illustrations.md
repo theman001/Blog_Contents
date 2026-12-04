@@ -1,7 +1,7 @@
 ---
-title: "사이먼 윌리슨의 '코드 기반 AI 일러스트레이션이 이미지 모델보다 유용하다'"
-description: "LLM이 SVG·HTML·Blender 스크립트 같은 코드로 만든 그림이 비트맵 이미지 모델의 결과보다 고치고 다시 쓰기 쉽다는 사이먼 윌리슨의 글을, 카카포 포스터 사례, 이미지 모델과의 비교, Hacker News 토론 참여자들의 반응으로 나누어 정리한다."
-date: "2026-12-03"
+title: "코드로 그린 AI 그림이 이미지 모델보다 나은 이유"
+description: "LLM이 SVG·HTML·Blender 스크립트로 만든 그림이 비트맵 이미지 모델 결과보다 고치기 쉽다는 사이먼 윌리슨의 주장을 카카포 포스터 사례와 Hacker News 토론 반응으로 정리한다."
+date: "2026-11-29"
 tags: ["ai", "llm", "svg", "image-generation", "coding-agent", "generative-ai", "simon-willison"]
 author_type: "admin"
 ---
@@ -46,12 +46,12 @@ url: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/
 
 윌리슨은 결과물을 "꽤 탄탄하다(pretty solid)"고 평한다. 포스터에 들어간 개체 수 같은 수치는 Google AI Studio가 Google 검색으로 찾은 것이고, 윌리슨은 이 수치가 모두 맞는지 직접 확인했다. 나뭇가지에는 카카포 번식기에 꼭 필요한 리무(rimu) 나무의 붉은 열매도 그려져 있다. 그림 1이 윌리슨이 공개한 최종 포스터다.
 
-![크림색 바탕에 1970년대 그래픽 디자인 풍으로 그린 세로 포스터. 맨 위에 AOTEAROA NEW ZEALAND · TAONGA CONSERVATION 머리말, 주황·노랑 그림자가 겹친 짙은 청록색 큰 글자 KĀKĀPŌ, 알약 모양 칸 안의 RECOVERY PROGRAMME · PROTECT THE NIGHT PARROT 문구가 있다. 가운데 아치형 창 안에는 밤하늘과 주황·노랑 동심원을 배경으로 초록 카카포가 붉은 열매가 달린 리무 가지를 회색 발로 움켜쥐고 앉아 있고, 아치 안쪽을 따라 STRIGOPS HABROPTILUS · WORLD'S ONLY FLIGHTLESS NOCTURNAL PARROT이 곡선으로 적혀 있다. 오른쪽 위에는 2026 RECORD 325 BIRDS ALIVE UP FROM 51이라고 적힌 주황색 톱니 배지가 있다. 아래쪽에는 51 TO 325, 90 CHICKS, 3 ISLANDS 세 수치 칸과 ADOPT A KĀKĀPŌ · KEEP SANCTUARIES WILD 문구가 있다](./assets/code-driven-ai-illustrations-kakapo-poster.webp)
-*그림 1. 윌리슨이 Google AI Studio에서 Gemini 4 Neon으로 만든 카카포 보호 사업 SVG 포스터를 렌더한 이미지*
+![1970년대 그래픽 디자인 풍의 카카포 보호 사업 포스터. 큰 KĀKĀPŌ 글자, 리무 가지 위의 초록 카카포, 개체 수가 51에서 325로 늘었다는 수치 칸이 있다](./assets/code-driven-ai-illustrations-kakapo-poster.webp)
+*그림 1. 윌리슨이 Google AI Studio에서 Gemini 4 Neon으로 만든 카카포 보호 사업 SVG 포스터를 렌더한 이미지 (출처: [사이먼 윌리슨의 블로그](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/))*
 
 윌리슨은 포스터가 마음에 들든 아니든, 요점은 모든 요소를 편집할 수 있다는 데 있다고 말한다. SVG 파일 안의 글자를 직접 고치거나, Inkscape, Adobe Illustrator, Boxy SVG 같은 벡터 편집기로 열어 눈으로 보며 고칠 수 있다. 그림 2의 위쪽 줄이 이 제작 과정이다.
 
-![위쪽 줄은 Google AI Studio에서의 과정으로, 1970년대 그래픽 디자인 SVG 포스터를 요청하는 프롬프트, Google 검색으로 수치를 조사해 SVG 코드를 쓰는 Gemini 4 Neon, 렌더된 포스터를 보고 이미지를 첨부해 수정을 요청하는 사람, Inkscape·Illustrator·Boxy SVG에서 요소별로 고칠 수 있는 최종 SVG가 차례로 이어진다. 모델과 사람 사이에는 SVG가 렌더되지 않아 모델이 결과를 보지 못하므로 수정 요청이 여러 번 오간다는 설명이 있다. 아래쪽 줄은 코딩 에이전트 환경으로, SVG 코드 작성, 이미지로 렌더, 모델이 렌더 결과를 보고 문제 찾기, 코드 수정이 고리처럼 반복된다](./assets/code-driven-ai-illustrations-poster-loop.svg)
+![위 줄은 Google AI Studio에서 모델이 SVG를 쓰고 사람이 렌더 결과를 보며 수정을 요청하는 과정, 아래 줄은 코딩 에이전트가 직접 렌더해 확인하고 고치는 고리](./assets/code-driven-ai-illustrations-poster-loop.svg)
 *그림 2. Google AI Studio에서 카카포 포스터를 만든 과정과 코딩 에이전트 환경의 렌더 확인 고리*
 
 윌리슨은 Hacker News 토론에서, Claude Code나 Codex, Antigravity처럼 제대로 된 코딩 에이전트 하네스(agent harness)에서는 모델이 SVG를 렌더한 이미지를 자신의 시각 입력으로 다시 받아 스스로 고치는 왕복이 가능하다고 덧붙였다(그림 2의 아래쪽 줄).
@@ -66,6 +66,8 @@ url: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/
 
 WebGPU 셰이더로는 실시간 3D 장면을 만든다. Abyssal Garden은 이미지, 3D 모델, 사운드 파일 없이 WGSL 셰이더와 JavaScript로 수중 세계를 그리는 약 97KB HTML 파일 하나이고, Claude Code로 만든 첫 버전의 프롬프트가 저장소에 공개되어 있다. 볼거리와 만든 과정은 [Abyssal Garden 소개 글](/posts/trends/ai/abyssal-garden)에, 렌더 구조와 프롬프트 구성은 [코딩 에이전트로 WebGPU 장면을 만드는 방법을 분석한 글](/posts/tech/ai/coding-agent-webgpu-scene)에 정리되어 있다.
 
+LLM이 코드로 그림을 만드는 능력은 연구용 벤치마크로도 측정되어 왔다. 2024년 7월 공개된 [VGBench](https://arxiv.org/abs/2407.10972)는 벡터 그래픽 이해 문항 4,279개와 생성 문항 5,845개로 LLM을 평가했고, 당시 모델들이 두 영역 모두에서 높은 능력을 보였지만 SVG 같은 저수준 형식에서는 성능이 떨어졌다고 보고했다. 2023년 12월 처음 공개된 [StarVector](https://arxiv.org/abs/2312.11556)는 이미지와 텍스트를 받아 SVG 코드를 생성하는 멀티모달 LLM으로, 200만 개 샘플로 된 학습 데이터셋 SVG-Stack과 데이터셋 10개·과제 3개(이미지→SVG, 텍스트→SVG, 도표 생성)로 된 벤치마크 SVG-Bench를 함께 내놓았다.
+
 ## 비트맵 이미지 모델과의 차이
 
 윌리슨은 코드 기반 그림의 장점을 비트맵(bitmap, 픽셀 배열) 이미지를 직접 출력하는 이미지 모델과 비교해 설명한다. 이 분야의 초기 선두 주자는 Stable Diffusion, DALL-E, Midjourney였고, 지난 15개월가량 사이에는 Google의 Nano Banana, OpenAI의 ChatGPT Images 같은 LLM 기반 이미지 모델이 나왔다. 이 모델들은 기존 이미지를 편집하면서 세부를 보존하는 데 능숙해져, 여러 차례 대화로 디자인을 고쳐도 결과가 엉망으로 무너지지 않는다.
@@ -79,7 +81,7 @@ WebGPU 셰이더로는 실시간 3D 장면을 만든다. Abyssal Garden은 이�
 | 수정 | 바꿀 내용을 글로 설명하거나 이미지 위에 표시할 수는 있지만, 요소나 레이어 하나를 골라 직접 조작할 수는 없다 | 요소 하나하나를 코드나 벡터 편집기에서 직접 고친다 |
 | 윌리슨이 꼽은 용도 | 사실적인(photorealistic) 이미지 | 설명 도표, 편집 가능한 포스터, UI 구성 요소, 시각화, 게임 자산 |
 
-![왼쪽은 비트맵 이미지 모델의 출력으로, 포스터 한 장이 픽셀 격자 하나로 합쳐져 있고 아래에 수정은 글로 설명하거나 이미지 위에 표시해야 하고, 요소 하나만 골라 직접 조작할 수 없으며, 글자도 모델이 그려 낸 모양이고, 확대하면 세부 결함이 보일 수 있다는 설명이 있다. 오른쪽은 코드로 정의한 그림으로, 배경, 원형 띠, 새 일러스트, 수치 상자, 제목 텍스트가 각각 rect, circle, path, g, text 요소로 분리된 다섯 장의 층으로 펼쳐져 있고 아래에 요소 하나만 골라 코드나 편집기에서 고쳐도 나머지 요소는 그대로 유지되고, 글자는 폰트로 조판하며, 수정과 재사용도 모델이 코드를 더 쓰면 된다는 설명이 있다](./assets/code-driven-ai-illustrations-layers.svg)
+![비트맵 이미지는 픽셀 한 장이라 요소별로 고칠 수 없고, 코드로 정의한 그림은 배경·띠·새·수치·제목이 SVG 요소로 나뉘어 따로 고칠 수 있다는 비교](./assets/code-driven-ai-illustrations-layers.svg)
 *그림 3. 비트맵 이미지와 코드로 정의한 그림의 구조 비교*
 
 윌리슨은 글을 올린 뒤 요소 단위 제어에 대한 부분에 갱신 문구를 붙였다. 글을 쓸 때는 몰랐던 발전이 있었다며, 구조화된 JSON 프롬프트로 "바운딩 박스 레이아웃 제어(bounding-box layout control)"를 내세우는 Ideogram 4.0을 예로 들었다.

@@ -1,6 +1,6 @@
 ---
-title: "만들고 싶은 화면을 이름으로 찾는 UI 패턴 사전, UI Pattern Atlas"
-description: "반복 재생 미리보기와 복사용 React·TypeScript·Tailwind CSS 코드를 갖춘 오픈소스 UI 패턴 카탈로그 UI Pattern Atlas의 분류 구성, 패턴별 제공 정보, 코드와 사용 방법을 정리한다."
+title: "UI Pattern Atlas: 이름으로 찾는 UI 패턴 사전"
+description: "UI Pattern Atlas는 반복 재생 미리보기와 복사용 React·TypeScript·Tailwind CSS 코드를 갖춘 오픈소스 UI 패턴 카탈로그다. 분류 구성, 패턴별 제공 정보, 코드 사용 방법을 정리한다."
 date: 2026-11-30
 tags: ["ui", "ux", "design", "ui-patterns", "react", "tailwindcss", "open-source"]
 author_type: "admin"
@@ -38,8 +38,8 @@ UI Pattern Atlas 사이트는 이름이나 생김새로 패턴을 찾는 검색 
 
 탭 아래에는 39개 세부 주제로 이루어진 "주제 목차"가 있어 오버레이, 카드와 갤러리, 화면 배치처럼 더 좁은 범위로 바로 이동할 수 있다. 이 중 "헷갈리는 UI"는 토글과 체크박스, 모달과 바텀시트처럼 이름이나 모양이 비슷해 혼동하기 쉬운 UI를 나란히 놓고 차이를 정리한 비교 주제다. 각 패턴 카드는 반복 재생되는 미리보기와 한국어·영어 이름, 한 줄 설명을 함께 보여 준다. 그림 1은 이 화면을 캡처한 것이다.
 
-![UI Pattern Atlas 첫 화면 캡처. 검색창과 분류 탭(전체 462·컴포넌트 202·상황별 화면 113·UX 심리 36·디자인 스타일 38·헷갈리는 UI 51), 39개 주제로 이루어진 주제 목차, 반복 재생 미리보기가 담긴 패턴 카드들이 보인다](./assets/ui-pattern-atlas-home.png)
-*그림 1. 첫 화면* 
+![UI Pattern Atlas 첫 화면. 검색창, 분류 탭(전체 462개 등), 주제 목차, 반복 재생 미리보기가 담긴 패턴 카드들이 보인다](./assets/ui-pattern-atlas-home.png)
+*그림 1. 첫 화면 (출처: [UI Pattern Atlas](https://ui-pattern-atlas.pages.dev/))* 
 
 ## 패턴별 제공 정보
 
@@ -56,8 +56,8 @@ UI Pattern Atlas의 패턴 페이지에서 제공하는 정보는 다음과 같�
 
 모달 다이얼로그를 예로 들면 별칭으로 팝업·확인 창·alert dialog 등이, 대안으로 토스트·팝오버·드로어가, 접근성 메모로 네이티브 `<dialog>` 사용과 Esc 키로 닫기, 닫은 뒤 포커스 복귀가 정리되어 있다(그림 2). 피츠의 법칙이나 케밥 아이콘처럼 구현 대상이 아닌 개념 항목은 코드 없이 데모와 가이드만 제공한다.
 
-![모달 다이얼로그 패턴 페이지 캡처. 인터랙티브 데모, 다른 이름과 이름의 유래, When to use·When not to use·Alternatives·Accessibility 가이드, 비슷한 패턴(드로어, 팝오버, 툴팁) 링크가 한 페이지에 정리되어 있다](./assets/ui-pattern-atlas-entry.png)
-*그림 2. 모달 다이얼로그 패턴 페이지* 
+![모달 다이얼로그 패턴 페이지. 인터랙티브 데모, 다른 이름, 언제 쓰고 언제 피할지, 접근성 가이드, 비슷한 패턴 링크가 한 페이지에 있다](./assets/ui-pattern-atlas-entry.png)
+*그림 2. 모달 다이얼로그 패턴 페이지 (출처: [UI Pattern Atlas](https://ui-pattern-atlas.pages.dev/))* 
 
 ## 코드와 사용 방법
 
