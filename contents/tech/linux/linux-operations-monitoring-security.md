@@ -2,6 +2,7 @@
 title: "리눅스 서버 운영: 모니터링 명령어와 기본 보안"
 description: "리눅스 서버를 운영할 때 쓰는 리소스 모니터링 명령어(top, free, vmstat, iostat, df, ss), systemd 기반 서비스·로그 관리, 계정·SSH·방화벽·패치·감사로 이어지는 기본 보안 설정을 정리한다."
 date: 2026-11-28
+updated: "2026-12-04"
 tags: ["linux", "operations", "monitoring", "systemd", "security", "ssh", "firewall"]
 author_type: "admin"
 ---

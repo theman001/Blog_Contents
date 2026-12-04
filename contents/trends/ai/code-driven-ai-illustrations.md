@@ -2,6 +2,7 @@
 title: "코드로 그린 AI 그림이 이미지 모델보다 나은 이유"
 description: "LLM이 SVG·HTML·Blender 스크립트로 만든 그림이 비트맵 이미지 모델 결과보다 고치기 쉽다는 사이먼 윌리슨의 주장을 카카포 포스터 사례와 Hacker News 토론 반응으로 정리한다."
 date: "2026-11-29"
+updated: "2026-12-04"
 tags: ["ai", "llm", "svg", "image-generation", "coding-agent", "generative-ai", "simon-willison"]
 author_type: "admin"
 ---

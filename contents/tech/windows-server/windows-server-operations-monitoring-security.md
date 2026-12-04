@@ -2,6 +2,7 @@
 title: "Windows Server 운영: 모니터링·이벤트 로그·패치"
 description: "Windows Server 운영에 쓰는 성능 카운터와 Get-Counter, 주요 이벤트 ID와 Get-WinEvent 검색, WSUS 링 기반 패치 전략, 계층형 관리 모델·LAPS·Kerberos 중심의 AD 보안 강화를 정리한다."
 date: 2026-11-29
+updated: "2026-12-04"
 tags: ["windows-server", "operations", "monitoring", "event-log", "patch-management", "active-directory", "security", "powershell"]
 author_type: "admin"
 ---

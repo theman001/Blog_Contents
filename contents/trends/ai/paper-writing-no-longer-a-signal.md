@@ -2,6 +2,7 @@
 title: "AI 시대, 논문 작성은 더 이상 능력의 신호가 아니다"
 description: "AI 에이전트가 그럴듯한 논문을 쉽게 쓰게 되면서 논문 작성이 능력의 신호가 되지 못한다는 다니엘 르미르의 주장을 신호 이론, 근거, 블로그 독자와 Hacker News 반응으로 정리한다."
 date: "2026-12-02"
+updated: "2026-12-04"
 tags: ["ai", "ai-agent", "academia", "research", "peer-review", "daniel-lemire"]
 author_type: "admin"
 ---

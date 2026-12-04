@@ -2,6 +2,7 @@
 title: "테그마크의 Anthropic '통제 없는 정렬' 발언 정리"
 description: "MIT 물리학자 맥스 테그마크가 Anthropic 직원들이 '통제 없는 정렬'을 이야기한다고 주장한 인터뷰의 내용, 용어의 의미, 상장과 시위라는 배경, 국내외 커뮤니티 반응, 확인된 사실과 주장의 경계를 정리한다."
 date: "2026-11-30"
+updated: "2026-12-04"
 tags: ["ai", "anthropic", "alignment", "ai-safety", "regulation", "max-tegmark"]
 author_type: "admin"
 related: "essays/alignment-without-control"

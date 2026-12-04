@@ -2,6 +2,7 @@
 title: "AI 코드 슬롭 패턴 10가지와 처방"
 description: "그럴듯하지만 가치 없는 AI 생성 코드(슬롭)를 MacGyver Class, Paranoia-Driven Tests 등 10가지 패턴으로 분류한 오하드 라비드의 목록을 등급, 처방, 코드 리뷰에서 확인할 신호로 정리한다."
 date: "2026-12-02"
+updated: "2026-12-04"
 tags: ["ai", "llm", "slop", "code-review", "code-quality", "testing", "ohad-ravid"]
 author_type: "admin"
 related: "tech/ai/ai-slop-prevention-skills"

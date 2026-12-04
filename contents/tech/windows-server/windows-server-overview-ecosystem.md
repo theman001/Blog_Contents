@@ -2,6 +2,7 @@
 title: "Windows Server 구조 정리: AD·GPO·DNS·WSUS"
 description: "Windows Server의 버전·에디션·설치 옵션과 역할(Role) 구조를 살펴보고, Active Directory를 중심으로 GPO, DNS·DHCP, WSUS, Hyper-V, IIS, 파일 서비스가 어떻게 맞물려 동작하는지 정리한다."
 date: 2026-11-29
+updated: "2026-12-04"
 tags: ["windows-server", "active-directory", "group-policy", "wsus", "hyper-v", "iis", "dns", "dhcp", "powershell"]
 author_type: "admin"
 ---

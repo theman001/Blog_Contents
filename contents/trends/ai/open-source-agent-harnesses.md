@@ -2,6 +2,7 @@
 title: "오픈소스 AI 에이전트 하네스 4종 비교"
 description: "같은 LLM을 서로 다른 에이전트로 만드는 오픈소스 하네스 Pi, OpenCode, Hermes Agent, OpenClaw가 각각 무엇이고 무엇을 할 수 있는지, 규모와 주요 기능, 설치 방법을 비교해 정리한다."
 date: "2026-12-01"
+updated: "2026-12-04"
 tags: ["ai", "ai-agent", "agent-harness", "pi", "opencode", "hermes-agent", "openclaw"]
 author_type: "admin"
 related: "tech/ai/agent-harness-anatomy"

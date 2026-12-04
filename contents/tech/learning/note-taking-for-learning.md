@@ -2,6 +2,7 @@
 title: "공부가 되는 노트 필기법: 코넬 노트와 인출 연습"
 description: "노트 필기가 기록이 아니라 학습 도구로 동작하는 원리를 인지 처리 관점에서 설명하고, 손필기의 선별 효과, 필기 중 처리 방법, 코넬 필기법의 구성과 작성 순서, 재구성과 인출 연습 중심의 복습, AI 필기를 다루는 방법을 정리한다."
 date: "2026-11-26"
+updated: "2026-12-04"
 tags: ["learning", "note-taking", "cornell-notes", "retrieval-practice", "cognitive-psychology"]
 author_type: "admin"
 ---

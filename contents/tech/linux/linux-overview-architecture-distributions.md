@@ -2,6 +2,7 @@
 title: "리눅스란? 구조, 부팅 과정, 배포판 비교"
 description: "리눅스 커널과 시스템 콜, 셸, init(systemd), 파일시스템으로 이루어진 구조와 부팅 순서를 설명하고, Debian·RHEL·SUSE·Arch 등 주요 배포판 계열과 릴리스 모델 차이를 비교한다."
 date: 2026-11-28
+updated: "2026-12-04"
 tags: ["linux", "operating-system", "kernel", "distribution", "shell", "boot"]
 author_type: "admin"
 ---

@@ -2,6 +2,7 @@
 title: "AI 에이전트로 안드로이드 앱 리버싱하기: REA 활용"
 description: "리버싱 플랫폼 REA를 MCP로 Claude Code에 연결해 안드로이드 앱을 정적 분석으로 읽고 동적 분석으로 관찰하며 교차검증하는 워크플로와 대용량 앱 분석 운용 방법을 설명한다."
 date: "2026-12-03"
+updated: "2026-12-04"
 tags: ["security", "reverse-engineering", "rea", "mcp", "ai-agent", "static-analysis", "dynamic-analysis", "android"]
 author_type: "admin"
 related: "trends/software/rea-reverse-engineer-anything"
