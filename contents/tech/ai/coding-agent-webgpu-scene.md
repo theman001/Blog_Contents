@@ -7,6 +7,8 @@ author_type: "admin"
 related: "trends/ai/abyssal-garden"
 ---
 
+> **확인 기준** 2026-12-03 · **작성 방식** 공개 자료를 읽고 AI로 초안 작성, 직접 실행하지 않음, 사실 확인과 최종 판단은 운영자
+
 ## 개요
 
 Abyssal Garden은 코딩 에이전트가 쓴 JavaScript와 WGSL(WebGPU Shading Language) 코드로 수중 세계를 실시간 렌더하는 프로젝트다. 지형, 식생, 생물, 빛, 소리가 모두 코드로 만들어지고, 빌드 결과는 HTML 파일 하나다. 저장소에는 읽기 쉬운 소스와 첫 버전을 만든 35줄짜리 프롬프트(prompt.txt)가 함께 들어 있어, 프롬프트의 각 요구가 코드에서 어떻게 구현되었는지 대조할 수 있다.
@@ -363,3 +365,10 @@ Abyssal Garden은 프롬프트, 빌드, 세계 생성, 렌더, 프레임 시간 
 | 렌더 | `main.js`, `shaders.js` | 셀 컬링과 거리별 단계, 흡수·산란 안개, 코스틱, 빛줄기, 블룸, 톤 매핑 |
 | 프레임 시간 | `main.js`, `quality.js`, `dev.js` | 상태 배열, GPU 타임스탬프, 동적 해상도, 품질 단계, 실패 복구, 비행 벤치마크 |
 | 소리 | `audio.js` | 노이즈 버퍼와 오실레이터로 만든 일곱 층, 10Hz 타이머 |
+
+## 출처
+
+- [Noniv/abyssal-garden](https://github.com/Noniv/abyssal-garden) (확인 2026-12-04)
+- [Abyssal Garden 데모](https://noniv.github.io/abyssal-garden/) (확인 2026-12-04)
+- [W3C, WebGPU](https://www.w3.org/TR/webgpu/) (확인 2026-12-04)
+- [W3C, WebGPU Shading Language](https://www.w3.org/TR/WGSL/) (확인 2026-12-04)

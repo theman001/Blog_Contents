@@ -7,6 +7,8 @@ author_type: "admin"
 related: "tech/ai/coding-agent-animation"
 ---
 
+> **확인 기준** 2026-12-03 · **작성 방식** 공개 자료를 읽고 AI로 초안 작성, 사실 확인과 최종 판단은 운영자
+
 ## 개요
 
 The Last Page는 GitHub 사용자 ChetasLua가 2026년 11월 24일 공개한 65초 길이의 2D 애니메이션 단편과 그 제작 코드다. 작은 붉은 여우가 아주 오랫동안 잠들어 있던 도서관을 깨우는 이야기이고, 그림·애니메이션·음악·효과음을 모두 파이썬 코드로 만든다. 출력은 2048×1152 해상도, 24fps(초당 프레임 수), 1,560프레임이다.
@@ -114,3 +116,9 @@ The Last Page는 이미지 모델 없이 코드로 그림과 소리를 만든 65
 | 출력 | 2048×1152, 24fps, 1,560프레임(65초) 16:9 영상, 영상을 넣은 단일 HTML 페이지 |
 | 함께 든 문서 | PROMPT.md(프롬프트 전문), docs/CONTRACT.md(작업 규칙) |
 | 확인 날짜 | 2026년 12월 3일 |
+
+## 출처
+
+- [ChetasLua/the-last-page](https://github.com/ChetasLua/the-last-page) (확인 2026-12-04)
+- [소스놀이터, 클로드에게 애니메이션을 만들라고 했더니, 음악부터 그림까지 전부 코딩해 버렸습니다(YouTube)](https://www.youtube.com/watch?v=lDm6ht0njf8) (확인 2026-12-04)
+- [Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models (arXiv)](https://arxiv.org/abs/2611.34813) (확인 2026-12-04)

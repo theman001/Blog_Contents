@@ -7,6 +7,8 @@ tags: ["linux", "operations", "monitoring", "systemd", "security", "ssh", "firew
 author_type: "admin"
 ---
 
+> **확인 기준** 2026-11-28 · **실습 환경** Ubuntu 22.04 LTS, RHEL 9 · **작성 방식** 명령은 직접 실행해 확인, AI로 초안 작성, 사실 확인과 최종 판단은 운영자
+
 ## 개요
 
 [리눅스의 구조와 배포판을 다룬 이전 글](/posts/tech/linux/linux-overview-architecture-distributions)에 이어, 이 글은 실제로 서버를 **운영**할 때 필요한 내용을 다룬다. 운영 작업은 크게 세 영역으로 나눌 수 있다.
@@ -639,3 +641,10 @@ SSH 무차별 대입 시도를 자동으로 막으려면 **fail2ban**을 쓴다.
 - 메모리는 `free`가 아니라 `available`로, 디스크는 `%util`만이 아니라 `await`와 큐 길이로 판단한다.
 - 서비스는 systemd 유닛으로 관리하고, 전용 계정과 격리 옵션으로 실행 권한을 줄인다.
 - 보안은 방화벽, SSH, 계정·권한을 겹겹이 쌓고, 패치와 감사 로그를 모든 계층에 꾸준히 적용하는 **심층 방어**로 접근한다.
+
+## 출처
+
+- [man7.org, ss(8)](https://man7.org/linux/man-pages/man8/ss.8.html) (확인 2026-12-04)
+- [man7.org, journalctl(1)](https://man7.org/linux/man-pages/man1/journalctl.1.html) (확인 2026-12-04)
+- [Ubuntu Server 문서, OpenSSH server](https://documentation.ubuntu.com/server/how-to/security/openssh-server/) (확인 2026-12-04)
+- [Ubuntu Server 문서, Firewall](https://documentation.ubuntu.com/server/how-to/security/firewalls/) (확인 2026-12-04)

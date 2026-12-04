@@ -8,6 +8,8 @@ author_type: "admin"
 related: "trends/software/rea-reverse-engineer-anything"
 ---
 
+> **확인 기준** 2026-12-03 · **실습 환경** REA 6.4.0(Docker), Rock5 보드(Armbian 26.8.3, Debian 13, aarch64), Waydroid 1.6.3(Android 13), Galaxy A31(Android 12) · **작성 방식** 분석 세션은 직접 실행해 확인, AI로 초안 작성, 사실 확인과 최종 판단은 운영자
+
 ## 개요
 
 리버싱(reverse engineering)은 소스 코드가 없는 프로그램을, 배포된 바이너리와 실행 중 동작만으로 되짚어 구조와 규칙을 알아내는 작업이다. 이 글은 리버싱 분석 도구들을 하나로 묶어 제공하는 플랫폼 REA를 코딩 에이전트에 연결해, 메신저 안드로이드 앱을 분석한 워크플로를 설명한다. 메시지 필드나 인증 절차 같은 실제 통신 규격은 다루지 않고, 도구를 어떻게 엮어 분석을 진행하는지에 집중한다.
@@ -98,3 +100,9 @@ REA를 MCP로 코딩 에이전트에 연결하면, 리버싱이 도구 호출의
 | 상관 분석 | 관찰한 값이 어느 코드에서 나왔는가 | 정적 결과와 런타임 관찰을 연결해 가설을 확정 |
 
 이 워크플로에는 경계도 있다. 앱이 클라이언트 무결성 검사 같은 보호를 두어 분석이 막히는 지점이 있고, 그런 보호를 우회하는 일은 이 글의 범위 밖이다. 메시지 필드나 인증 절차 같은 통신 규격도 이 글에서 다루지 않는다.
+
+## 출처
+
+- [morluto/rea](https://github.com/morluto/rea) (확인 2026-12-04)
+- [Android Developers, App manifest overview](https://developer.android.com/guide/topics/manifest/manifest-intro) (확인 2026-12-04)
+- [mitmproxy 문서](https://docs.mitmproxy.org/stable/) (확인 2026-12-04)

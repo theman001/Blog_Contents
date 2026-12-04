@@ -8,6 +8,8 @@ author_type: "admin"
 related: "tech/ai/agent-harness-anatomy"
 ---
 
+> **확인 기준** 2026-12-01 · **작성 방식** 공개 자료를 읽고 AI로 초안 작성, 사실 확인과 최종 판단은 운영자
+
 ## 개요
 
 에이전트 하네스(agent harness)는 LLM에 도구, 메모리, 세션 저장을 붙여 에이전트로 동작하게 하는 소프트웨어다. 모델은 하네스에 꽂아 쓰는 부품이라서, 같은 모델이라도 어떤 하네스에 넣느냐에 따라 쓸 수 있는 도구와 기억하는 범위, 실행되는 환경이 달라진다.
@@ -187,3 +189,12 @@ url: https://github.com/NousResearch/hermes-agent
 ```link
 url: https://github.com/openclaw/openclaw
 ```
+
+## 출처
+
+- [Maarten Grootendorst, A Visual Guide to Agent Harnesses](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses) (확인 2026-12-04)
+- [GeekNews, 에이전트 하네스 비쥬얼 가이드](https://news.hada.io/topic?id=38162) (확인 2026-12-04)
+- [earendil-works/pi](https://github.com/earendil-works/pi) (확인 2026-12-04)
+- [anomalyco/opencode](https://github.com/anomalyco/opencode) (확인 2026-12-04)
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) (확인 2026-12-04)
+- [openclaw/openclaw](https://github.com/openclaw/openclaw) (확인 2026-12-04)

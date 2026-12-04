@@ -6,6 +6,8 @@ tags: ["security", "linux", "linux-kernel", "usb", "vulnerability", "cve-2026-98
 author_type: "admin"
 ---
 
+> **확인 기준** 2026-12-02 · **작성 방식** 공개 자료를 읽고 AI로 초안 작성, 직접 실행하지 않음, 사실 확인과 최종 판단은 운영자
+
 ## 개요
 
 usb2shell은 2026년 11월 30일 이탈리아 보안 기업 Drivesec의 연구원(Z3r0n37, Alberto247)이 공개한 리눅스 커널 취약점 CVE-2026-98232의 이름이다. 악성 USB 장치를 포트에 꽂으면 커널이 장치가 고른 명령을 root 권한으로 실행하게 만들 수 있다. 공격자는 로그인할 필요도, 누군가 디스크를 마운트하거나 무언가를 클릭하게 만들 필요도 없다. USB 포트에 잠깐 물리적으로 접근할 수만 있으면 된다.
@@ -236,3 +238,9 @@ usb2shell의 주요 정보는 다음과 같다.
 | 완화 | 저장장치 드라이버 비활성화, USB 장치 인증(`authorized_default=0`, USBGuard) |
 
 usb2shell의 원인은 장치가 보낸 길이 값을 믿고 포인터 연산과 부호 없는 뺄셈에 바로 쓴 데 있다. 패치는 남은 길이를 기준으로 각 필드를 검사한 뒤에만 소비하는 방식으로 이를 막는다. USB 장치는 연결되는 순간부터 커널 드라이버와 대화하므로, 물리적으로 노출된 포트를 가진 리눅스 기기에서는 커널 업데이트와 함께 어떤 장치에 드라이버를 붙일지 제한하는 설정이 공격 표면을 줄인다.
+
+## 출처
+
+- [usb2shell: Root on Linux from a USB Plug-In (CVE-2026-98232)](https://usb2shell.com/) (확인 2026-12-04)
+- [Linux 커널 커밋, scsi: core: Validate MODE SENSE lengths in scsi_cdl_enable()](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=3d676e458fe0c566f5a62753dc696b6a862fc412) (확인 2026-12-04)
+- [CVE-2026-98232](https://www.cve.org/CVERecord?id=CVE-2026-98232) (확인 2026-12-04)

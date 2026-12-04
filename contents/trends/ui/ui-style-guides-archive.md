@@ -6,6 +6,8 @@ tags: ["ui", "ux", "design", "style-guide", "hig", "history", "archive"]
 author_type: "admin"
 ---
 
+> **확인 기준** 2026-11-28 · **작성 방식** 공개 자료를 읽고 AI로 초안 작성, 사실 확인과 최종 판단은 운영자
+
 ## 개요
 
 UI 스타일 가이드(interface guidelines)는 운영체제나 플랫폼을 만든 회사가 "이 플랫폼에서는 창, 메뉴, 버튼, 대화상자를 이렇게 만들어라"라고 정리해 개발자와 디자이너에게 배포한 문서다. Apple의 Human Interface Guidelines(HIG), Google의 Material Design, Microsoft의 Windows 가이드라인이 대표적이다.
@@ -114,3 +116,8 @@ UI 스타일 가이드 아카이브의 기본 정보는 다음과 같다.
 | 보존 작업 | 직접 스캔, 미니사이트 미러링, 이미지·임베드 정리, 독점 형식 역공학 |
 
 Wichary의 아카이브는 각 시대 플랫폼 회사가 스스로 정한 인터페이스 원칙을 원래 문서 그대로 나란히 놓고 볼 수 있게 해 준다. 같은 회사의 가이드가 판본별로 이어져 있어 한 플랫폼의 인터페이스 원칙이 어떻게 바뀌었는지 추적할 수 있고, 같은 시기 서로 다른 회사의 가이드를 비교할 수도 있다.
+
+## 출처
+
+- [Marcin Wichary, UI style guides (Aresluna)](https://aresluna.org/ui-style-guides/) (확인 2026-12-04)
+- [Hacker News, Collection of preserved UI style guides](https://news.ycombinator.com/item?id=50649834) (확인 2026-12-04)

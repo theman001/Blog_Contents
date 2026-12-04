@@ -7,6 +7,8 @@ tags: ["ai", "ai-agent", "academia", "research", "peer-review", "daniel-lemire"]
 author_type: "admin"
 ---
 
+> **확인 기준** 2026-12-02 · **작성 방식** 공개 자료를 읽고 AI로 초안 작성, 사실 확인과 최종 판단은 운영자
+
 ## 개요
 
 2026년 11월 30일, 캐나다 퀘벡 대학교 TELUQ의 컴퓨터 과학 교수 다니엘 르미르(Daniel Lemire)는 자신의 블로그에 "Writing a paper is no longer a signal(논문 작성은 더 이상 신호가 아니다)"이라는 짧은 글을 올렸다. 글의 주장은 한 문장으로 요약된다. AI 에이전트가 진지해 보이는 논문까지 손쉽게 써 내면서, 논문을 썼다는 사실이 더 이상 높은 능력을 보여 주는 신호가 되지 못한다는 것이다.
@@ -90,7 +92,7 @@ url: https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/
 | 심사 부담 | 학위 논문을 직접 쓴 최근 박사 졸업자는 심사자의 요구가 예년보다 훨씬 커졌고 지적 방식이 LLM 코드 리뷰를 닮았다고 느꼈다. 심사자가 논문 더미에 묻히고 있으며, AI처럼 보이는 논문을 거르면 AI가 더 사람처럼 보이도록 바뀔 뿐이라는 의견도 있었다 |
 | 조판 작업 | LaTeX 형식 맞추기에 쓰던 시간이 줄어든 것은 반길 일이라는 의견과, 형식에 들인 시간이 방법론에 기울인 주의를 간접적으로 보여 줬을 수 있다는 의견이 함께 나왔다 |
 
-## 정리
+## 사실 정리
 
 르미르의 글이 다루는 질문은 AI가 논문을 대신 쓸 수 있느냐가 아니라, 논문을 썼다는 사실이 무엇을 증명하느냐다. 작성 비용이 낮아지면 편수와 문서 분량은 사람을 구별하는 힘을 잃는다. 르미르와 토론 참여자들이 대안으로 꼽은 것은 재현성, 검증을 견디는 결과, 실제로 풀린 문제처럼 여전히 만들기 어려운 것들이다. 토론 참여자들은 진단에는 대체로 동의했지만, 심사 기준을 강화할지, 편수 지표를 버릴지, 출판 형식 자체를 바꿀지를 두고는 의견이 갈렸다.
 
@@ -105,4 +107,25 @@ url: https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/
 | 함께 읽을 글 | "AI is breaking the academic sorting machine" (2026년 9월 20일) |
 | 반응 | 희소한 신호의 이동, 학술지 요건 강화, 심사 부담 증가, 대리 지표의 붕괴, 글쓰기를 통한 학습이 사라지는 데 대한 우려 |
 
+## 해석: 글보다 검증의 흔적
+
+르미르의 진단은 논문에만 해당하지 않는다고 본다. 보고서, 설계 문서, 블로그 글처럼 "글을 써냈다"는 사실이 능력의 증거로 쓰이던 문서는 모두 같은 처지에 있다. 이 블로그도 AI로 초안을 쓰므로, 글이 있다는 사실만으로는 운영자가 그 주제를 이해했다는 증거가 되지 못한다.
+
+그래서 남는 신호는 검증할 수 있는 흔적이라고 생각한다. 출처를 밝히고, 직접 실행한 환경과 결과를 적고, 틀린 것을 고친 기록을 남기는 것이다. arXiv가 CS 분야 리뷰 논문에 동료 심사 통과를 요구한 것도 문서 자체보다 문서를 검증한 절차를 기준으로 삼겠다는 조치로 읽힌다.
+
 AI에 많은 일을 맡기는 시대에 스스로 생각하는 힘을 어떻게 지킬지는 [무엇을 맡기고 있는지 잊지 않는 일을 다룬 에세이](/posts/essays/remembering-what-we-entrust)에 따로 적었다.
+
+## 실무에 주는 영향: 문서로 사람을 평가할 때
+
+채용, 심사, 평가처럼 문서를 보고 사람이나 결과를 판단하는 자리에서 볼 것을 르미르와 토론 참여자들이 내놓은 대안으로 정리하면 다음과 같다.
+
+- **재현할 수 있는 결과**: 편수와 분량보다 데이터·코드 공개, 독립적 재현처럼 검증을 견디는 결과를 본다.
+- **작성자의 이해**: 문서를 쓴 사람에게 주장을 한 줄씩 설명하게 해, 그 내용을 평가할 수 있는지 확인한다(Hacker News의 설계 문서 사례).
+- **심사 전 기본 요건**: 학술지와 학회는 보고 지침 준수, 데이터·코드 공개 같은 요건을 심사 전 단계에서 확인한다(블로그 독자 의견).
+- **형식 검증**: 수학처럼 형식 검증이 가능한 분야에서는 Lean 같은 도구로 정확성을 확인한다.
+
+## 출처
+
+- [Daniel Lemire, Writing a paper is no longer a signal](https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/) (확인 2026-12-04)
+- [arXiv blog, Attention Authors: Updated Practice for Review Articles and Position Papers in arXiv CS Category](https://blog.arxiv.org/2025/10/31/attention-authors-updated-practice-for-review-articles-and-position-papers-in-arxiv-cs-category/) (확인 2026-12-04)
+- [Elazar·Antoniak, LLM-Generated or Human-Written? Comparing Review and Non-Review Papers on ArXiv](https://arxiv.org/abs/2601.17036) (확인 2026-12-04)

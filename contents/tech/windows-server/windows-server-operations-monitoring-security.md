@@ -7,6 +7,8 @@ tags: ["windows-server", "operations", "monitoring", "event-log", "patch-managem
 author_type: "admin"
 ---
 
+> **확인 기준** 2026-11-29 · **실습 환경** Windows Server 2022, PowerShell 5.1 · **작성 방식** 명령은 직접 실행해 확인, AI로 초안 작성, 사실 확인과 최종 판단은 운영자
+
 ## 개요
 
 [Windows Server의 구성 요소와 생태계를 다룬 이전 글](/posts/tech/windows-server/windows-server-overview-ecosystem)에 이어, 이 글은 서버와 도메인을 실제로 **운영**할 때 필요한 내용을 다룬다. 운영 작업은 크게 세 영역으로 나눌 수 있다.
@@ -444,3 +446,11 @@ OU에는 **실수로 삭제되지 않도록 보호** 옵션이 기본으로 켜�
 - 패치는 **Patch Tuesday** 주기에 맞춰 WSUS 컴퓨터 그룹으로 **업데이트 링**을 만들어 단계적으로 배포하고, 클러스터는 CAU, Windows Server 2025는 핫패치를 활용할 수 있다.
 - AD 보안은 **계층형 관리 모델**로 상위 계정의 자격 증명 노출을 막는 데서 시작한다. **Windows LAPS**로 로컬 관리자 암호를 컴퓨터마다 다르게 하고, NTLM 축소·Kerberos AES·gMSA·krbtgt 재설정, SMB 서명과 LDAP 서명으로 인증 경로를 강화한다.
 - **감사 정책**은 고급 감사 정책 구성으로 하위 범주 단위로 켜고, DC는 **시스템 상태 백업**과 **AD 휴지통**으로 복구 수단을 미리 갖춰 둔다.
+
+## 출처
+
+- [Microsoft Learn, Get-Counter](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.diagnostics/get-counter) (확인 2026-12-04)
+- [Microsoft Learn, Windows LAPS overview](https://learn.microsoft.com/en-us/windows-server/identity/laps/laps-overview) (확인 2026-12-04)
+- [Microsoft Learn, Enterprise access model](https://learn.microsoft.com/en-us/security/privileged-access-workstations/privileged-access-access-model) (확인 2026-12-04)
+- [Microsoft Learn, Hotpatch for Windows Server](https://learn.microsoft.com/en-us/windows-server/get-started/hotpatch) (확인 2026-12-04)
+- [Microsoft Learn, Credential Guard](https://learn.microsoft.com/en-us/windows/security/identity-protection/credential-guard/) (확인 2026-12-04)

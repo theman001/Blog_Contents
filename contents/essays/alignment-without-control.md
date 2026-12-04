@@ -7,6 +7,8 @@ author_type: "admin"
 related: "trends/ai/tegmark-anthropic-alignment-without-control"
 ---
 
+> **확인 기준** 2026-11-29 · **작성 방식** 운영자의 생각을 AI와 토론해 정리, 초안은 AI, 최종 판단은 운영자
+
 MIT의 물리학자 맥스 테그마크(Max Tegmark)는 영국 매체 Novara Media와의 인터뷰에서, Anthropic 직원들과 술이 몇 잔 들어가면 대화가 종종 "미국 정부 전복과 세계 장악"으로 흘러간다고 주장했다. 그에 따르면 그들은 '쿠데타' 같은 말 대신 "alignment without control", 즉 통제 없는 정렬이라는 표현을 쓴다.
 
 인간이 AI를 직접 통제하는 대신 AI에 특정한 가치를 심어 스스로 바르게 행동하게 만든다는 구상이고, 테그마크는 그 가치가 결국 Anthropic이 공유하는 가치일 것이라고 본다. 그가 그리는 끝은 "Anthropic의 기계 신이 지구를 운영하고, 나머지는 그것이 착하기를 바라는" 미래다. 누가 세계를 운영하게 되느냐는 질문에 그는 회사도 CEO도 아닌 "Claude"라고 답했다.
@@ -42,3 +44,8 @@ url: https://novaramedia.com/2026/11/24/anthropic-staff-openly-talk-about-taking
 어려운 점은, 이 위험에는 아직 잘못한 사람이 없다는 것이다. 사람들이 하나의 AI로 모인다면 그건 그 AI가 가장 좋은 제품이어서일 것이다. 회사는 좋은 것을 만들었고 사람들은 좋은 것을 골랐을 뿐이다. 그 과정이 위법적이지 않다면-혹은, 비도덕적이지 않다면-, 그 결과는 자유시장 안에서 민주적으로 만들어진 독점이다. 그리고 그 독점은 독재라는 위험을 분명히 품고 있다.
 
 위험의 대상은 독점 기업이지만, 그것을 비판하고 경계하는 몫은 소비자, 국가, 경쟁 기업, 그리고 그 기업 자신까지 모두에게 있다. AI 산업에서는 회사를 소유하고 경영하는 Owner와, 그 위에서 개발하고 연구하고 사용하는 Player가 뚜렷하게 나뉜다고 생각한다. 대부분의 우리는 Player다. Player로서 할 수 있는 일은 이 위험에 이름을 붙이고, 그것이 어디로 가는지 관심을 거두지 않고 지켜보는 것이다. 그게 지금 우리가 가진 가장 작지만 확실한 통제가 아닐까 싶다.
+
+## 출처
+
+- [Novara Media, Anthropic Staff Openly Talk About 'Taking Over the World', Claims Top MIT Physicist](https://novaramedia.com/2026/11/24/anthropic-staff-openly-talk-about-taking-over-the-world-claims-top-mit-physicist/) (확인 2026-12-04)
+- [GeekNews, 맥스 테그마크 "Anthropic 직원들, '세계 장악'을 공개적으로 이야기한다"](https://news.hada.io/topic?id=37792) (확인 2026-12-04)

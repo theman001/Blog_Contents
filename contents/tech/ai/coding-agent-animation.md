@@ -7,6 +7,8 @@ author_type: "admin"
 related: "trends/ai/the-last-page"
 ---
 
+> **확인 기준** 2026-12-03 · **작성 방식** 공개 자료를 읽고 AI로 초안 작성, 직접 실행하지 않음, 사실 확인과 최종 판단은 운영자
+
 ## 개요
 
 코딩 에이전트로 애니메이션을 만드는 방식은 에이전트에게 영상을 그리는 프로그램을 쓰게 하는 것이다. 에이전트는 픽셀을 직접 생성하지 않고, 프레임 번호를 받아 그림 한 장을 계산하는 함수와 소리를 합성하는 코드를 작성한다. 결과물은 영상 파일이 아니라, 다시 실행하면 같은 영상을 만드는 소스 코드다.
@@ -362,3 +364,9 @@ The Last Page는 지시 문서, 계약 문서, 엔진, 샷, 소리, 도구의 �
 | 샷 | `shots/` | 샷별 `setup()`과 `frame(f)`, 캐릭터 연기와 카메라 이동 |
 | 소리 | `audio/` | 물리 모델 악기, 가상 무대와 방의 잔향, 효과음, 그림과의 동기, 라우드니스 검사 |
 | 도구 | `tools/` | 정지 화면과 1:1 크롭, 접촉 시트, 샷 렌더, 16:9 마스터, HTML 조립, 프레임 차이 검사, 재생 테스트 |
+
+## 출처
+
+- [ChetasLua/the-last-page](https://github.com/ChetasLua/the-last-page) (확인 2026-12-04)
+- [소스놀이터, 클로드에게 애니메이션을 만들라고 했더니, 음악부터 그림까지 전부 코딩해 버렸습니다(YouTube)](https://www.youtube.com/watch?v=lDm6ht0njf8) (확인 2026-12-04)
+- [Pycairo documentation](https://pycairo.readthedocs.io/en/latest/) (확인 2026-12-04)

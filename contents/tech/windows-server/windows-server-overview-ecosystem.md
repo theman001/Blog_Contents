@@ -7,6 +7,8 @@ tags: ["windows-server", "active-directory", "group-policy", "wsus", "hyper-v", 
 author_type: "admin"
 ---
 
+> **확인 기준** 2026-11-29 · **실습 환경** Windows Server 2022 · **작성 방식** 명령은 직접 실행해 확인, AI로 초안 작성, 사실 확인과 최종 판단은 운영자
+
 ## 개요
 
 Windows Server는 Microsoft가 서버 용도로 배포하는 운영체제다. 데스크톱용 Windows와 같은 Windows NT 커널을 공유하지만, 여러 사용자와 컴퓨터를 한곳에서 관리하고 네트워크 서비스를 제공하는 데 필요한 기능을 **역할(Role)** 단위로 추가할 수 있다는 점이 다르다. 1993년 Windows NT 3.1 Advanced Server에서 출발해 Windows 2000 Server에서 Active Directory가 도입되었고, 이후 2003, 2008, 2012, 2016, 2019, 2022를 거쳐 현재 최신 장기 지원 버전은 2024년 11월에 정식 출시된 **Windows Server 2025**다.
@@ -436,3 +438,11 @@ Windows Server는 계정과 인증을 맡는 AD DS를 중심으로 GPO, DNS·DHC
 - **Hyper-V**는 Type 1 하이퍼바이저로 부모·자식 파티션 구조를 가지며, **IIS**는 HTTP.sys와 애플리케이션 풀(w3wp.exe)로 웹 애플리케이션을 격리해 실행한다.
 
 이 구성 요소들을 실제로 운영하는 방법, 즉 이벤트 로그와 성능 모니터링, 패치 전략, 그리고 AD 보안 강화(계층형 관리 모델, LAPS, Kerberos·NTLM 관련 설정)는 [Windows Server 운영을 다룬 다음 편](/posts/tech/windows-server/windows-server-operations-monitoring-security)에서 다룬다.
+
+## 출처
+
+- [Microsoft Learn, What's new in Windows Server 2025](https://learn.microsoft.com/en-us/windows-server/get-started/whats-new-windows-server-2025) (확인 2026-12-04)
+- [Microsoft Learn, Windows Server 2022 수명 주기](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2022) (확인 2026-12-04)
+- [Microsoft Learn, What is Server Core?](https://learn.microsoft.com/en-us/windows-server/administration/server-core/what-is-server-core) (확인 2026-12-04)
+- [Microsoft Learn, Active Directory FSMO roles](https://learn.microsoft.com/en-us/troubleshoot/windows-server/active-directory/fsmo-roles) (확인 2026-12-04)
+- [Windows IT Pro Blog, Windows Server Update Services (WSUS) deprecation](https://techcommunity.microsoft.com/blog/windows-itpro-blog/windows-server-update-services-wsus-deprecation/4250436) (확인 2026-12-04)

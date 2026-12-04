@@ -7,6 +7,8 @@ tags: ["linux", "operating-system", "kernel", "distribution", "shell", "boot"]
 author_type: "admin"
 ---
 
+> **확인 기준** 2026-11-28 · **실습 환경** Ubuntu 22.04 LTS · **작성 방식** 명령은 직접 실행해 확인, AI로 초안 작성, 사실 확인과 최종 판단은 운영자
+
 ## 개요
 
 리눅스(Linux)는 1991년 핀란드 헬싱키 대학의 학생이던 리누스 토르발스(Linus Torvalds)가 개인 프로젝트로 공개한 운영체제 **커널**에서 시작되었다. 엄밀히 말해 "리눅스"는 커널 하나만을 가리키는 이름이고, 우리가 흔히 쓰는 리눅스 운영체제는 이 커널 위에 GNU 프로젝트의 도구(셸, 컴파일러, 핵심 유틸리티, C 라이브러리 등)와 각종 소프트웨어를 묶은 결과물이다. 이런 이유로 GNU/Linux라고 부르기도 한다.
@@ -251,3 +253,10 @@ sudo apk add curl
 - **배포판**은 커널에 패키지 관리자, init 시스템, 기본 소프트웨어를 묶은 완성형 운영체제로, Debian·Red Hat·SUSE·Arch 계열과 Alpine·Gentoo 같은 독립 계열로 나뉜다. 패키지 형식, 릴리스 모델, 지원 정책을 기준으로 용도에 맞는 배포판을 선택한다.
 
 이 구조 위에서 시스템을 실제로 운영하는 방법, 즉 운영 명령어와 리소스 모니터링, 보안 설정은 [리눅스 운영을 다룬 다음 편](/posts/tech/linux/linux-operations-monitoring-security)에서 다룬다.
+
+## 출처
+
+- [Linux 커널 문서, EEVDF Scheduler](https://docs.kernel.org/scheduler/sched-eevdf.html) (확인 2026-12-04)
+- [Ubuntu release cycle](https://ubuntu.com/about/release-cycle) (확인 2026-12-04)
+- [man7.org, bootup(7)](https://man7.org/linux/man-pages/man7/bootup.7.html) (확인 2026-12-04)
+- [kernel.org, Releases](https://www.kernel.org/category/releases.html) (확인 2026-12-04)

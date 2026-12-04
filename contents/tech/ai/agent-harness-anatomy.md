@@ -7,6 +7,8 @@ author_type: "admin"
 related: "trends/ai/open-source-agent-harnesses"
 ---
 
+> **확인 기준** 2026-12-01 · **작성 방식** 공개 자료를 읽고 AI로 초안 작성, 직접 실행하지 않음, 사실 확인과 최종 판단은 운영자
+
 ## 개요
 
 LLM은 토큰을 읽고 토큰을 생성하는 함수다. 상태가 없어서 이전 호출을 기억하지 못하고, 스스로 파일을 읽거나 명령을 실행하지도 못한다. 이 모델을 파일을 고치고 테스트를 돌리고 메시지에 답하는 에이전트로 바꾸는 소프트웨어가 에이전트 하네스(agent harness)다.
@@ -244,3 +246,12 @@ TinyAgent, Pi, OpenCode, Hermes Agent, OpenClaw 다섯 하네스는 모두 같�
 | 상시 실행 | 사용자 입력 없이 동작 | 채팅 게이트웨이(Hermes·OpenClaw), 하트비트와 cron(OpenClaw), cron(Hermes) |
 
 첫 턴에 컨텍스트를 얼마나 쓰는지, 언제 압축하고 무엇을 남기는지, 세션을 어디에 저장하는지, 세션을 넘는 기억을 누가 쓰고 어떻게 다시 찾는지에 따라 같은 모델이 서로 다른 에이전트로 동작한다. 이 글의 수치는 2026년 10~11월 스냅샷 기준이므로, 최신 버전에서는 임계값과 기능이 달라졌을 수 있다.
+
+## 출처
+
+- [Maarten Grootendorst, A Visual Guide to Agent Harnesses](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses) (확인 2026-12-04)
+- [GeekNews, 에이전트 하네스 비쥬얼 가이드](https://news.hada.io/topic?id=38162) (확인 2026-12-04)
+- [earendil-works/pi](https://github.com/earendil-works/pi) (확인 2026-12-04)
+- [anomalyco/opencode](https://github.com/anomalyco/opencode) (확인 2026-12-04)
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) (확인 2026-12-04)
+- [openclaw/openclaw](https://github.com/openclaw/openclaw) (확인 2026-12-04)

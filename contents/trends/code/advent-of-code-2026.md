@@ -5,6 +5,9 @@ date: 2026-12-02
 tags: ["advent-of-code", "programming", "puzzle", "algorithm", "coding-challenge", "event"]
 author_type: "admin"
 ---
+
+> **확인 기준** 2026-12-02 · **작성 방식** 공개 자료를 읽고 AI로 초안 작성, 사실 확인과 최종 판단은 운영자
+
 ## 개요
 
 **Advent of Code**는 12월 1일부터 매일 프로그래밍 퍼즐이 하나씩 열리는 어드벤트 캘린더 형식의 온라인 행사다. 크리스마스까지 날짜마다 칸을 하나씩 여는 어드벤트 캘린더처럼, 날짜마다 새 퍼즐이 공개된다. 에릭 와스틀(Eric Wastl)이 퍼즐과 사이트 코드, 디자인을 맡아 2015년부터 매년 12월 무료로 열고 있으며, 2026년 행사는 열두 번째다.
@@ -74,3 +77,8 @@ Advent of Code 2026의 기본 정보는 다음과 같다.
 | 리더보드 | 글로벌 리더보드 없음, 비공개 리더보드만 운영 |
 | 지난 행사 | 2015년 ~ 2025년 퍼즐 모두 공개 |
 | 확인 날짜 | 2026년 12월 2일 |
+
+## 출처
+
+- [Advent of Code 2026](https://adventofcode.com/) (확인 2026-12-04)
+- [Advent of Code 2026, About](https://adventofcode.com/2026/about) (확인 2026-12-04)

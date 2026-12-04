@@ -6,6 +6,9 @@ updated: "2026-12-04"
 tags: ["learning", "note-taking", "cornell-notes", "retrieval-practice", "cognitive-psychology"]
 author_type: "admin"
 ---
+
+> **확인 기준** 2026-12-01 · **작성 방식** 공개 자료를 읽고 AI로 초안 작성, 직접 실행하지 않음, 사실 확인과 최종 판단은 운영자
+
 ## 개요
 
 노트 필기는 강의, 업무 회의, 독서처럼 정보를 받아들이는 거의 모든 상황에서 쓰인다. 흔히 정보를 적어 두기만 해도 무언가를 배우고 있다고 여기지만, 필기에서 얻는 결과를 정하는 것은 적는 행위 자체가 아니다. 필기하는 동안 머릿속에서 일어나는 인지 처리와 필기 방식이 결과를 정한다.
@@ -156,3 +159,9 @@ AI 노트에 담긴 내용을 기억하려면 나중에 그 노트로 돌아가 
 | AI 전사·요약을 쓰는 경우     | AI가 기록                                                              | 재구성과 인출 연습       |
 
 어떤 방식이든 필기의 학습 효과는 정보를 받아들이는 시점과 나중에 다시 보는 시점에 각각 얼마나 생각하게 만드는지로 정해진다.
+
+## 출처
+
+- [Cynthia Nebel, How to take notes that actually help you learn (Psyche Guides)](https://psyche.co/guides/how-to-take-notes-that-actually-help-you-learn) (확인 2026-12-04)
+- [Urry 외, Don't Ditch the Laptop Just Yet (PsyArXiv 사본)](https://osf.io/preprints/psyarxiv/vqyw6) (확인 2026-12-04)
+- [The Learning Scientists, Handwritten versus Typed Note-Taking Effects on College Students' Performance](https://www.learningscientists.org/blog/2024/7/18-1) (확인 2026-12-04)
