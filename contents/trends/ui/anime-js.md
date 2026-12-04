@@ -6,8 +6,6 @@ tags: ["ui", "animation", "javascript", "web-animation", "svg", "frontend", "ope
 author_type: "admin"
 ---
 
-> **확인 기준** 2026-12-01 · **작성 방식** 공개 자료를 읽고 AI로 초안 작성, 사실 확인과 최종 판단은 운영자
-
 ## 개요
 
 **Anime.js**는 웹 페이지 요소를 움직이는 자바스크립트 애니메이션 라이브러리다. CSS 속성과 transform, CSS 변수, SVG 속성, HTML 속성, 일반 자바스크립트 객체의 값을 모두 같은 `animate()` 호출로 다룬다. 여기에 타임라인, 스크롤 연동, 드래그, SVG 모핑, 텍스트 분할, 레이아웃 전환 기능이 함께 들어 있다. Julian Garnier가 2016년부터 GitHub에서 MIT 라이선스로 개발하고 있다. 2025년 4월 공개된 v4에서 ES 모듈 중심 구조로 전부 다시 작성됐고, 2026년 12월 1일 기준 최신 버전은 2026년 6월 22일 공개된 v4.5.0이다.

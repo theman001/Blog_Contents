@@ -7,8 +7,6 @@ author_type: "admin"
 related: "trends/ai/big-list-of-slop"
 ---
 
-> **확인 기준** 2026-12-02 · **작성 방식** 공식 문서를 읽고 AI로 초안 작성, 예시 스킬·훅은 AI가 Claude Code에서 실행해 확인, 사실 확인과 최종 판단은 운영자
-
 ## 개요
 
 슬롭(slop)은 통계적으로 그럴듯하지만 아무 가치도 주지 않는 코드다. 개발자 오하드 라비드(Ohad Ravid)는 실제 코드에서 마주친 슬롭을 MacGyver Class, Validate Don't Parse, Load-bearing Façade, Paranoia-Driven Tests, Insanity-Driven Tests, Sneaky Dict Side Dish, Thesaurus-Oriented Naming, Pinching Keystrokes, Parsing XML with Regexes, Disposable Reusable의 열 가지 패턴으로 정리하고, 패턴마다 처방을 붙였다. 패턴별 예시 코드와 등급은 [라비드의 슬롭 패턴 목록을 소개한 글](/posts/trends/ai/big-list-of-slop)에 정리되어 있다.

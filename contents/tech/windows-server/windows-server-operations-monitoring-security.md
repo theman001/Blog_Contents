@@ -7,8 +7,6 @@ tags: ["windows-server", "operations", "monitoring", "event-log", "patch-managem
 author_type: "admin"
 ---
 
-> **확인 기준** 2026-11-29 · **실습 환경** Windows Server 2022, PowerShell 5.1 · **작성 방식** 명령은 직접 실행해 확인, AI로 초안 작성, 사실 확인과 최종 판단은 운영자
-
 ## 개요
 
 [Windows Server의 구성 요소와 생태계를 다룬 이전 글](/posts/tech/windows-server/windows-server-overview-ecosystem)에 이어, 이 글은 서버와 도메인을 실제로 **운영**할 때 필요한 내용을 다룬다. 운영 작업은 크게 세 영역으로 나눌 수 있다.

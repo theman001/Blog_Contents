@@ -7,8 +7,6 @@ tags: ["linux", "operations", "monitoring", "systemd", "security", "ssh", "firew
 author_type: "admin"
 ---
 
-> **확인 기준** 2026-11-28 · **실습 환경** Ubuntu 22.04 LTS, RHEL 9 · **작성 방식** 명령은 직접 실행해 확인, AI로 초안 작성, 사실 확인과 최종 판단은 운영자
-
 ## 개요
 
 [리눅스의 구조와 배포판을 다룬 이전 글](/posts/tech/linux/linux-overview-architecture-distributions)에 이어, 이 글은 실제로 서버를 **운영**할 때 필요한 내용을 다룬다. 운영 작업은 크게 세 영역으로 나눌 수 있다.

@@ -7,8 +7,6 @@ author_type: "admin"
 related: "tech/ai/coding-agent-webgpu-scene"
 ---
 
-> **확인 기준** 2026-12-03 · **작성 방식** 공개 자료를 읽고 AI로 초안 작성, 사실 확인과 최종 판단은 운영자
-
 ## 개요
 
 Abyssal Garden은 GitHub 사용자 Noniv(Maksymilian Dendura)가 2026년 11월 12일 공개한, 브라우저에서 헤엄쳐 다닐 수 있는 수중 장면이다. 다시마 숲, 수면에서 내려오는 빛줄기, 가라앉은 범선, 돌로 된 고래 꼬리 조각, 만타가오리와 물고기 떼가 나오고, 이 모두를 게임 엔진이나 3D 라이브러리 없이 WebGPU로 직접 그린다.

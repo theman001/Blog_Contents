@@ -7,8 +7,6 @@ tags: ["windows-server", "active-directory", "group-policy", "wsus", "hyper-v", 
 author_type: "admin"
 ---
 
-> **확인 기준** 2026-11-29 · **실습 환경** Windows Server 2022 · **작성 방식** 명령은 직접 실행해 확인, AI로 초안 작성, 사실 확인과 최종 판단은 운영자
-
 ## 개요
 
 Windows Server는 Microsoft가 서버 용도로 배포하는 운영체제다. 데스크톱용 Windows와 같은 Windows NT 커널을 공유하지만, 여러 사용자와 컴퓨터를 한곳에서 관리하고 네트워크 서비스를 제공하는 데 필요한 기능을 **역할(Role)** 단위로 추가할 수 있다는 점이 다르다. 1993년 Windows NT 3.1 Advanced Server에서 출발해 Windows 2000 Server에서 Active Directory가 도입되었고, 이후 2003, 2008, 2012, 2016, 2019, 2022를 거쳐 현재 최신 장기 지원 버전은 2024년 11월에 정식 출시된 **Windows Server 2025**다.

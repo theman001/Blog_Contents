@@ -8,8 +8,6 @@ author_type: "admin"
 related: "tech/ai/ai-slop-prevention-skills"
 ---
 
-> **확인 기준** 2026-12-02 · **작성 방식** 공개 자료를 읽고 AI로 초안 작성, 사실 확인과 최종 판단은 운영자
-
 ## 개요
 
 슬롭(slop)은 통계적으로 그럴듯하지만(statistically likely) 아무 가치도 주지 않는 코드, 넓게는 그런 글 전체를 가리킨다. LLM은 구조상 사람보다 슬롭을 더 많이 만들고, 그래서 요즘 코드에는 슬롭이 훨씬 많아졌다.

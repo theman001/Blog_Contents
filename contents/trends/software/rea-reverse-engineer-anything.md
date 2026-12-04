@@ -7,8 +7,6 @@ author_type: "admin"
 related: "tech/security/reversing/rea-reversing-workflow"
 ---
 
-> **확인 기준** 2026-12-03 · **작성 방식** 공개 자료를 읽고 AI로 초안 작성, 사실 확인과 최종 판단은 운영자
-
 ## 개요
 
 REA(Reverse Engineer Anything)는 소스 코드가 없는 앱과 바이너리를 코딩 에이전트가 분석할 수 있도록, 디컴파일러·안드로이드 분석기·브라우저 같은 리버스 엔지니어링(reverse engineering) 도구를 MCP(Model Context Protocol) 서버 하나로 묶어 제공하는 오픈소스 도구다. 에이전트는 REA의 도구를 호출해 대상을 열고 관련 코드를 추적하며, 돌려받은 결과를 근거로 동작을 설명하거나 비슷한 기능을 구현하고 테스트한다. 같은 분석 워크플로는 터미널 명령(CLI)으로도 쓸 수 있다.

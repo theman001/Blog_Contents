@@ -7,8 +7,6 @@ author_type: "admin"
 related: "trends/ai/abyssal-garden"
 ---
 
-> **확인 기준** 2026-12-03 · **작성 방식** 공개 자료를 읽고 AI로 초안 작성, 직접 실행하지 않음, 사실 확인과 최종 판단은 운영자
-
 ## 개요
 
 Abyssal Garden은 코딩 에이전트가 쓴 JavaScript와 WGSL(WebGPU Shading Language) 코드로 수중 세계를 실시간 렌더하는 프로젝트다. 지형, 식생, 생물, 빛, 소리가 모두 코드로 만들어지고, 빌드 결과는 HTML 파일 하나다. 저장소에는 읽기 쉬운 소스와 첫 버전을 만든 35줄짜리 프롬프트(prompt.txt)가 함께 들어 있어, 프롬프트의 각 요구가 코드에서 어떻게 구현되었는지 대조할 수 있다.

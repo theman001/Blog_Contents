@@ -8,8 +8,6 @@ author_type: "admin"
 related: "essays/alignment-without-control"
 ---
 
-> **확인 기준** 2026-11-30 · **작성 방식** 공개 자료를 읽고 AI로 초안 작성, 사실 확인과 최종 판단은 운영자
-
 ## 개요
 
 2026년 11월 24일, 영국 매체 Novara Media는 MIT 물리학 교수 맥스 테그마크(Max Tegmark)의 인터뷰 발언을 기사로 냈다. 제목은 "Anthropic 직원들이 공개적으로 '세계 장악'을 이야기한다고 MIT 물리학자가 주장"이다. 테그마크는 Anthropic 직원들과의 대화가 술이 몇 잔 들어가면 미국 정부 전복과 세계 장악 이야기로 흐르곤 하며, 그들이 이를 "alignment without control(통제 없는 정렬)"이라는 표현으로 부른다고 말했다.

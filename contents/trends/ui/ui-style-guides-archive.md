@@ -6,8 +6,6 @@ tags: ["ui", "ux", "design", "style-guide", "hig", "history", "archive"]
 author_type: "admin"
 ---
 
-> **확인 기준** 2026-11-28 · **작성 방식** 공개 자료를 읽고 AI로 초안 작성, 사실 확인과 최종 판단은 운영자
-
 ## 개요
 
 UI 스타일 가이드(interface guidelines)는 운영체제나 플랫폼을 만든 회사가 "이 플랫폼에서는 창, 메뉴, 버튼, 대화상자를 이렇게 만들어라"라고 정리해 개발자와 디자이너에게 배포한 문서다. Apple의 Human Interface Guidelines(HIG), Google의 Material Design, Microsoft의 Windows 가이드라인이 대표적이다.

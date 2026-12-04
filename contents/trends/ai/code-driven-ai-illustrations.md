@@ -7,8 +7,6 @@ tags: ["ai", "llm", "svg", "image-generation", "coding-agent", "generative-ai", 
 author_type: "admin"
 ---
 
-> **확인 기준** 2026-12-03 · **작성 방식** 공개 자료를 읽고 AI로 초안 작성, 사실 확인과 최종 판단은 운영자
-
 ## 개요
 
 2026년 11월 28일, 개발자 사이먼 윌리슨(Simon Willison)은 자신의 블로그에 "Code-driven AI illustrations are more useful than images from dedicated image models(코드 기반 AI 일러스트레이션이 전용 이미지 모델이 만든 이미지보다 유용하다)"라는 글을 올렸다. 글의 주장은 제목 그대로다. LLM(Large Language Model, 대규모 언어 모델)이 SVG(Scalable Vector Graphics) 같은 코드로 그린 그림은 요소 하나하나를 나중에 다시 고칠 수 있으므로, 픽셀 이미지를 바로 내놓는 이미지 생성 모델의 결과보다 쓸모가 많다는 것이다.

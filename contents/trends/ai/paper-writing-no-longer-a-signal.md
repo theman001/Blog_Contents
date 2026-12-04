@@ -7,8 +7,6 @@ tags: ["ai", "ai-agent", "academia", "research", "peer-review", "daniel-lemire"]
 author_type: "admin"
 ---
 
-> **확인 기준** 2026-12-02 · **작성 방식** 공개 자료를 읽고 AI로 초안 작성, 사실 확인과 최종 판단은 운영자
-
 ## 개요
 
 2026년 11월 30일, 캐나다 퀘벡 대학교 TELUQ의 컴퓨터 과학 교수 다니엘 르미르(Daniel Lemire)는 자신의 블로그에 "Writing a paper is no longer a signal(논문 작성은 더 이상 신호가 아니다)"이라는 짧은 글을 올렸다. 글의 주장은 한 문장으로 요약된다. AI 에이전트가 진지해 보이는 논문까지 손쉽게 써 내면서, 논문을 썼다는 사실이 더 이상 높은 능력을 보여 주는 신호가 되지 못한다는 것이다.

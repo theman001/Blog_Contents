@@ -7,8 +7,6 @@ tags: ["security", "cryptography", "post-quantum", "pqc", "nsa", "ml-kem", "quan
 author_type: "admin"
 ---
 
-> **확인 기준** 2026-12-04 · **작성 방식** 공개 자료를 읽고 AI로 초안 작성, 사실 확인과 최종 판단은 운영자
-
 ## 개요
 
 2026년 12월 2일(미국 현지 시각), 미국 국가안보국(NSA, National Security Agency)은 국가안보시스템(NSS, National Security Systems)의 소유자·운영자·공급업체에 양자내성암호(Post-Quantum Cryptography, PQC)로의 전환을 즉시 가속하라고 권고했다. NSA가 든 근거는 두 가지다. 하나는 오래전부터 예고된 양자 컴퓨터의 위협이고, 다른 하나는 최첨단 AI 기업들이 현재 쓰이는 일부 암호 체계의 보안에 영향을 주는 발견을 미국 정부에 알려 왔다는 사실이다. 어떤 암호가 어떻게 영향을 받는지는 공개되지 않았다.
