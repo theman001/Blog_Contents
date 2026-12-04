@@ -155,6 +155,7 @@ function buildPlan() {
       authorType: post.data.author_type ?? "admin",
       tags: Array.isArray(post.data.tags) ? post.data.tags : [],
       createdAt: toDateString(post.data.date),
+      updatedAt: post.data.updated == null ? null : toDateString(post.data.updated),
       relatedSlug
     };
   });
@@ -281,9 +282,9 @@ async function runSync(plan) {
         `
         INSERT INTO reports (
           slug, title, description, content_md, category_id,
-          author_type, tags, created_at, related_slug
+          author_type, tags, created_at, related_slug, updated_at
         )
-        VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9)
+        VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10)
         ON CONFLICT (slug) DO UPDATE SET
           title = EXCLUDED.title,
           description = EXCLUDED.description,
@@ -292,7 +293,8 @@ async function runSync(plan) {
           author_type = EXCLUDED.author_type,
           tags = EXCLUDED.tags,
           created_at = EXCLUDED.created_at,
-          related_slug = EXCLUDED.related_slug
+          related_slug = EXCLUDED.related_slug,
+          updated_at = EXCLUDED.updated_at
         WHERE
           reports.content_md IS DISTINCT FROM EXCLUDED.content_md
           OR reports.description IS DISTINCT FROM EXCLUDED.description
@@ -302,8 +304,9 @@ async function runSync(plan) {
           OR reports.category_id IS DISTINCT FROM EXCLUDED.category_id
           OR reports.created_at IS DISTINCT FROM EXCLUDED.created_at
           OR reports.related_slug IS DISTINCT FROM EXCLUDED.related_slug
+          OR reports.updated_at IS DISTINCT FROM EXCLUDED.updated_at
         `,
-        [r.slug, r.title, r.description, r.content, categoryId, r.authorType, r.tags, r.createdAt, r.relatedSlug]
+        [r.slug, r.title, r.description, r.content, categoryId, r.authorType, r.tags, r.createdAt, r.relatedSlug, r.updatedAt]
       );
     }
 
