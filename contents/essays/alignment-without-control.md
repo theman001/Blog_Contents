@@ -1,6 +1,6 @@
 ---
 title: "alignment without control"
-description: "Anthropic의 '통제 없는 정렬'이라는 구상을 두고, 문제는 AI가 좋은 가치를 갖느냐가 아니라 한 회사의 AI만 바라보게 되는 시장 구조이며, 그 위험에 이름을 붙이고 지켜보는 일은 AI를 쓰는 우리 모두의 몫이다."
+description: "Anthropic의 '통제 없는 정렬'이라는 구상을 두고, 문제는 AI가 좋은 가치를 갖느냐가 아니라 한 회사의 AI만 바라보게 되는 시장 구조이며, 그 위험에 이름을 붙이고 지켜보는 일은 AI를 쓰는 우리 모두의 몫이라는 사유."
 date: "2026-11-29"
 tags: ["ai", "alignment", "anthropic", "monopoly", "democracy", "essay"]
 author_type: "admin"
@@ -30,8 +30,3 @@ url: https://novaramedia.com/2026/11/24/anthropic-staff-openly-talk-about-taking
 > 문제는 기계 신의 성품이 아니라, 신이 하나뿐인 세상이다.
 
 어려운 점은, 이 위험에는 아직 잘못한 사람이 없다는 것이다. 사람들이 하나의 AI로 모인다면 그건 그 AI가 가장 좋은 제품이어서일 것이다. 회사는 좋은 것을 만들었고 사람들은 좋은 것을 골랐을 뿐이다. 그 과정이 위법적이지 않다면-혹은, 비도덕적이지 않다면-, 그 결과는 자유시장 안에서 민주적으로 만들어진 독점이다. 그리고 그 독점은 독재라는 위험을 분명히 품고 있다. 위험의 대상은 독점 기업이지만, 그것을 비판하고 경계하는 몫은 소비자, 국가, 경쟁 기업, 그리고 그 기업 자신까지 모두에게 있다. AI 산업에서는 회사를 소유하고 경영하는 Owner와, 그 위에서 개발하고 연구하고 사용하는 Player가 뚜렷하게 나뉜다고 생각한다. 대부분의 우리는 Player다. Player로서 할 수 있는 일은 이 위험에 이름을 붙이고, 그것이 어디로 가는지 관심을 거두지 않고 지켜보는 것이다. 그게 지금 우리가 가진 가장 작지만 확실한 통제가 아닐까 싶다.
-
-## 출처
-
-- [Novara Media, Anthropic Staff Openly Talk About 'Taking Over the World', Claims Top MIT Physicist](https://novaramedia.com/2026/11/24/anthropic-staff-openly-talk-about-taking-over-the-world-claims-top-mit-physicist/) (확인 2026-12-04)
-- [GeekNews, 맥스 테그마크 "Anthropic 직원들, '세계 장악'을 공개적으로 이야기한다"](https://news.hada.io/topic?id=37792) (확인 2026-12-04)
