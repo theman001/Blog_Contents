@@ -2,7 +2,7 @@
 title: "AI 암호 해독 소문과 Anthropic 격자 암호 논문"
 description: "AI 기업이 암호를 깼다는 소문이 RSA-2048 루머와 언론 보도로 번진 경과, Anthropic 격자 암호 논문 4편이 실제로 보인 것과 ML-KEM·ML-DSA에 대한 영향, 공개 방식 논란을 정리한다."
 date: "2026-12-02"
-updated: "2026-12-04"
+updated: "2026-12-07"
 tags: ["ai", "anthropic", "cryptography", "post-quantum", "lattice", "quantum-computing"]
 author_type: "admin"
 ---
@@ -130,7 +130,7 @@ Anthropic이 11월 16일 일부 암호학자에게 결과를 공유한 뒤 30일
 
 ## 사실 정리
 
-'크립토포칼립스' 소동은 사실관계와 공개 방식이라는 두 층으로 나뉜다. 사실관계로 보면, 공개된 결과는 RSA를 깬 것이 아니라 NIST 격자 표준의 기반 구조에 대해 점근적으로 빠른 양자 알고리즘을 제시한 이론 결과이며, 현재 표준 파라미터에서는 실용적인 위협이 아니다. 다만 랭크 의존성과 상수가 개선될 여지가 있어 암호학계는 후속 연구를 지켜보고 있다. 공개 방식으로 보면, AI가 찾아낸 암호 관련 결과를 언제, 누구에게, 어떻게 알릴지에 대한 기준이 아직 없다는 점이 드러났다. 12월 2일에는 NSA가 AI 기업들이 알린 발견을 근거로 국가안보시스템의 양자내성암호 즉시 전환을 권고했다. NSA 권고가 Anthropic의 논문을 가리키는지는 확인되지 않았으며, 권고의 내용과 기업·정부의 대응은 [양자내성암호 전환 권고와 기업·정부의 대응](/posts/trends/security/post-quantum-cryptography-transition)에 정리했다.
+'크립토포칼립스' 소동은 사실관계와 공개 방식이라는 두 층으로 나뉜다. 사실관계로 보면, 공개된 결과는 RSA를 깬 것이 아니라 NIST 격자 표준의 기반 구조에 대해 점근적으로 빠른 양자 알고리즘을 제시한 이론 결과이며, 현재 표준 파라미터에서는 실용적인 위협이 아니다. 다만 랭크 의존성과 상수가 개선될 여지가 있어 암호학계는 후속 연구를 지켜보고 있다. 공개 방식으로 보면, AI가 찾아낸 암호 관련 결과를 언제, 누구에게, 어떻게 알릴지에 대한 기준이 아직 없다는 점이 드러났다. 12월 2일에는 NSA가 AI 기업들이 알린 발견을 근거로 국가안보시스템의 양자내성암호 즉시 전환을 권고했다. 12월 5일 Anthropic과 OpenAI는 공동 성명에서 이 발견이 두 회사가 출시 전 모델을 시험하다 찾은 별도의 암호 약점이며 Anthropic의 격자 암호 논문과는 무관하다고 밝혔다. 권고의 내용과 기업·정부의 대응은 [양자내성암호 전환 권고와 기업·정부의 대응](/posts/trends/security/post-quantum-cryptography-transition)에 정리했다.
 
 | 구분 | 내용 |
 | --- | --- |
@@ -163,3 +163,4 @@ CIRG와 Trail of Bits의 권고를 조직의 점검 항목으로 옮기면 다�
 
 - [Ben Recht, Cryptopocalypse (arg min)](https://www.argmin.net/p/cryptopocalypse) (확인 2026-12-04)
 - [anthropics/formal-math, lattices](https://github.com/anthropics/formal-math/tree/main/lattices) (확인 2026-12-04)
+- [Anthropic, Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) (확인 2026-12-07)

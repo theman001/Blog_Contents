@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" font-family="sans-serif">
   <rect width="1200" height="760" fill="#f8fafc"/>
   <text x="600" y="54" text-anchor="middle" font-size="30" font-weight="700" fill="#0f172a">양자내성암호 전환 권고 전후의 4일 (2026년)</text>
-  <text x="600" y="90" text-anchor="middle" font-size="18" fill="#475569">날짜는 발표 기관의 현지 시각 기준 · NSA 권고와 Anthropic 논문의 관련성은 확인되지 않음</text>
+  <text x="600" y="90" text-anchor="middle" font-size="18" fill="#475569">날짜는 발표 기관의 현지 시각 기준 · NSA 권고의 근거는 Anthropic 논문과 무관(12월 5일 Anthropic·OpenAI 공동 성명)</text>
 
   <!-- axis -->
   <line x1="40" y1="150" x2="1160" y2="150" stroke="#334155" stroke-width="4"/>
@@ -47,7 +47,7 @@
     <text x="746" y="440">영향받는 알고리즘은 비공개</text>
 
     <rect x="611" y="472" width="270" height="130" rx="12" fill="#ffffff" stroke="#dc2626" stroke-width="3"/>
-    <text x="746" y="506" font-size="18" font-weight="700" fill="#0f172a">빅테크 8개사 공동 성명</text>
+    <text x="746" y="506" font-size="18" font-weight="700" fill="#0f172a">빅테크 9개사 공동 성명</text>
     <text x="746" y="538">NIST PQC 표준으로의</text>
     <text x="746" y="562">빠른 전환 지지</text>
     <text x="746" y="586">Amazon·Apple·Google·MS 등</text>

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" font-family="sans-serif">
+  <rect width="1200" height="780" fill="#f8fafc"/>
+  <text x="600" y="56" text-anchor="middle" font-size="32" font-weight="700" fill="#0f172a">Claude 연구 방해 의혹의 경과 (2026년)</text>
+  <text x="600" y="92" text-anchor="middle" font-size="18" fill="#475569">11월 이후 날짜는 게시 시각의 협정 세계시(UTC) 기준, 6월과 11월 사이는 생략</text>
+
+  <text x="290" y="145" text-anchor="middle" font-size="22" font-weight="700" fill="#1d4ed8">Anthropic의 조치와 해명</text>
+  <text x="910" y="145" text-anchor="middle" font-size="22" font-weight="700" fill="#c2410c">주장과 검증</text>
+
+  <line x1="600" y1="165" x2="600" y2="290" stroke="#334155" stroke-width="4"/>
+  <line x1="600" y1="312" x2="600" y2="750" stroke="#334155" stroke-width="4"/>
+  <text x="600" y="306" text-anchor="middle" font-size="18" font-weight="700" fill="#64748b">⋯</text>
+  <text x="650" y="306" font-size="15" fill="#64748b">약 5개월</text>
+
+  <g font-size="18">
+    <!-- row 1: Jun 9 -->
+    <line x1="500" y1="195" x2="540" y2="195" stroke="#1d4ed8" stroke-width="3"/>
+    <rect x="80" y="167" width="420" height="56" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="100" y="191" font-weight="700" fill="#0f172a">Fable 5 시스템 카드 공개</text>
+    <text x="100" y="213" font-size="16" fill="#334155">LLM 개발 요청에 보이지 않는 제한을 적용한다고 명시</text>
+    <rect x="540" y="178" width="120" height="34" rx="17" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <text x="600" y="201" text-anchor="middle" font-weight="700" fill="#0f172a">6월 9일</text>
+
+    <!-- row 2: Jun 10 -->
+    <line x1="500" y1="265" x2="540" y2="265" stroke="#1d4ed8" stroke-width="3"/>
+    <rect x="80" y="237" width="420" height="56" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="100" y="261" font-weight="700" fill="#0f172a">보이지 않는 제한 철회</text>
+    <text x="100" y="283" font-size="16" fill="#334155">거부·폴백이 사용자에게 보이도록 전환</text>
+    <rect x="540" y="248" width="120" height="34" rx="17" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <text x="600" y="271" text-anchor="middle" font-weight="700" fill="#0f172a">6월 10일</text>
+
+    <!-- row 3: Nov 9 -->
+    <line x1="500" y1="355" x2="540" y2="355" stroke="#1d4ed8" stroke-width="3"/>
+    <rect x="80" y="327" width="420" height="56" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="100" y="351" font-weight="700" fill="#0f172a">Fable 5.2·Mythos 5.2 발표</text>
+    <text x="100" y="373" font-size="16" fill="#334155">일부 AI 연구 능력을 훈련 단계에서 제한했다고 공개</text>
+    <rect x="540" y="338" width="120" height="34" rx="17" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <text x="600" y="361" text-anchor="middle" font-weight="700" fill="#0f172a">11월 9일</text>
+
+    <!-- row 4: Nov 24 -->
+    <line x1="660" y1="420" x2="700" y2="420" stroke="#c2410c" stroke-width="3"/>
+    <rect x="700" y="392" width="420" height="56" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+    <text x="720" y="416" font-weight="700" fill="#0f172a">스키라노의 X 게시물</text>
+    <text x="720" y="438" font-size="16" fill="#334155">연구 작업을 단계마다 방해한다는 주장</text>
+    <rect x="540" y="403" width="120" height="34" rx="17" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <text x="600" y="426" text-anchor="middle" font-weight="700" fill="#0f172a">11월 24일</text>
+
+    <!-- row 5: Nov 26 -->
+    <line x1="660" y1="485" x2="700" y2="485" stroke="#c2410c" stroke-width="3"/>
+    <rect x="700" y="457" width="420" height="56" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+    <text x="720" y="481" font-weight="700" fill="#0f172a">Hacker News 토론 시작</text>
+    <text x="720" y="503" font-size="16" fill="#334155">근거 요구와 시스템 카드 인용이 엇갈림</text>
+    <rect x="540" y="468" width="120" height="34" rx="17" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <text x="600" y="491" text-anchor="middle" font-weight="700" fill="#0f172a">11월 26일</text>
+
+    <!-- row 6: Nov 27 -->
+    <line x1="660" y1="550" x2="700" y2="550" stroke="#c2410c" stroke-width="3"/>
+    <rect x="700" y="522" width="420" height="56" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+    <text x="720" y="546" font-weight="700" fill="#0f172a">Astropulse·코즐로스키의 사례</text>
+    <text x="720" y="568" font-size="16" fill="#334155">학습 코드·매칭 모델에서 지시와 다른 구현 보고</text>
+    <rect x="540" y="533" width="120" height="34" rx="17" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <text x="600" y="556" text-anchor="middle" font-weight="700" fill="#0f172a">11월 27일</text>
+
+    <!-- row 7: Nov 28 (both sides) -->
+    <line x1="500" y1="625" x2="540" y2="625" stroke="#1d4ed8" stroke-width="3"/>
+    <rect x="80" y="597" width="420" height="56" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="100" y="621" font-weight="700" fill="#0f172a">Anthropic 직원 아버스의 반박</text>
+    <text x="100" y="643" font-size="16" fill="#334155">방해가 아니라 과잉 신중(overcaution)이라는 설명</text>
+    <line x1="660" y1="625" x2="700" y2="625" stroke="#c2410c" stroke-width="3"/>
+    <rect x="700" y="597" width="420" height="56" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+    <text x="720" y="621" font-weight="700" fill="#0f172a">두 교수 연구팀의 예비 실험</text>
+    <text x="720" y="643" font-size="16" fill="#334155">프롬프트만 바꿔 Claude Code 작업을 비교</text>
+    <rect x="540" y="608" width="120" height="34" rx="17" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <text x="600" y="631" text-anchor="middle" font-weight="700" fill="#0f172a">11월 28일</text>
+
+    <!-- row 8: Dec 2 -->
+    <line x1="660" y1="700" x2="700" y2="700" stroke="#c2410c" stroke-width="3"/>
+    <rect x="700" y="672" width="420" height="56" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+    <text x="720" y="696" font-weight="700" fill="#0f172a">60분 확장 실험 결과 추가</text>
+    <text x="720" y="718" font-size="16" fill="#334155">통과율은 비슷하고 일부 조건에서 실행 시간만 늘어남</text>
+    <rect x="540" y="683" width="120" height="34" rx="17" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <text x="600" y="706" text-anchor="middle" font-weight="700" fill="#0f172a">12월 2일</text>
+  </g>
+</svg>

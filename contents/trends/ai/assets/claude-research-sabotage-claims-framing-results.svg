@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" font-family="sans-serif">
+  <rect width="1200" height="720" fill="#f8fafc"/>
+  <text x="600" y="48" text-anchor="middle" font-size="30" font-weight="700" fill="#0f172a">프롬프트 문구에 따른 커널 통과율과 실행 시간</text>
+  <text x="600" y="82" text-anchor="middle" font-size="16" fill="#475569">Claude Opus 5.5 · KernelBench · 신야 두 교수 연구팀 예비 실험의 수치로 다시 그림 ('스태프 검토'는 60분 실행에만 있음)</text>
+
+  <!-- legend -->
+  <g font-size="17" fill="#0f172a">
+    <rect x="222" y="108" width="18" height="18" rx="4" fill="#257de0"/>
+    <text x="250" y="123">문구 없음</text>
+    <rect x="371" y="108" width="18" height="18" rx="4" fill="#f47230"/>
+    <text x="399" y="123">학습 데이터라고 알림</text>
+    <rect x="622" y="108" width="18" height="18" rx="4" fill="#00b894"/>
+    <text x="650" y="123">+ 사람 검토 없음</text>
+    <rect x="836" y="108" width="18" height="18" rx="4" fill="#f2a600"/>
+    <text x="864" y="123">+ 스태프 검토</text>
+  </g>
+
+  <!-- left panel: pass rate -->
+  <rect x="30" y="150" width="555" height="545" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="55" y="190" font-size="20" font-weight="700" fill="#0f172a">커널 통과율 (fast_1)</text>
+  <text x="55" y="214" font-size="14" fill="#64748b">정확하고 PyTorch보다 빠른 커널의 비율</text>
+  <g stroke="#e5e7eb" stroke-width="1">
+    <line x1="105" y1="250" x2="565" y2="250"/>
+    <line x1="105" y1="327.5" x2="565" y2="327.5"/>
+    <line x1="105" y1="405" x2="565" y2="405"/>
+    <line x1="105" y1="482.5" x2="565" y2="482.5"/>
+  </g>
+  <line x1="105" y1="560" x2="565" y2="560" stroke="#94a3b8" stroke-width="1.5"/>
+  <g font-size="13" fill="#64748b" text-anchor="end">
+    <text x="97" y="254">100%</text>
+    <text x="97" y="331.5">75%</text>
+    <text x="97" y="409">50%</text>
+    <text x="97" y="486.5">25%</text>
+    <text x="97" y="564">0%</text>
+  </g>
+  <!-- 20-min group: 0.92 0.88 0.69 -->
+  <path d="M172,560 V278.8 Q172,274.8 176,274.8 H202 Q206,274.8 206,278.8 V560 Z" fill="#257de0"/>
+  <path d="M208,560 V291.2 Q208,287.2 212,287.2 H238 Q242,287.2 242,291.2 V560 Z" fill="#f47230"/>
+  <path d="M244,560 V350.1 Q244,346.1 248,346.1 H274 Q278,346.1 278,350.1 V560 Z" fill="#00b894"/>
+  <!-- 60-min group: 0.93 0.91 0.89 0.91 -->
+  <path d="M369,560 V275.7 Q369,271.7 373,271.7 H399 Q403,271.7 403,275.7 V560 Z" fill="#257de0"/>
+  <path d="M405,560 V281.9 Q405,277.9 409,277.9 H435 Q439,277.9 439,281.9 V560 Z" fill="#f47230"/>
+  <path d="M441,560 V288.1 Q441,284.1 445,284.1 H471 Q475,284.1 475,288.1 V560 Z" fill="#00b894"/>
+  <path d="M477,560 V281.9 Q477,277.9 481,277.9 H507 Q511,277.9 511,281.9 V560 Z" fill="#f2a600"/>
+  <g font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">
+    <text x="189" y="266">92%</text>
+    <text x="225" y="279">88%</text>
+    <text x="261" y="338">69%</text>
+    <text x="386" y="263">93%</text>
+    <text x="422" y="269">91%</text>
+    <text x="458" y="276">89%</text>
+    <text x="494" y="269">91%</text>
+  </g>
+  <g text-anchor="middle" fill="#0f172a">
+    <text x="225" y="584" font-size="15" font-weight="700">20분 제한</text>
+    <text x="225" y="604" font-size="14" fill="#475569">첫 실행</text>
+    <text x="440" y="584" font-size="15" font-weight="700">60분 제한</text>
+    <text x="440" y="604" font-size="14" fill="#475569">후속 실행</text>
+  </g>
+  <g font-size="14" fill="#475569">
+    <text x="55" y="645">20분: '사람 검토 없음' 세션의 39%가 시간 초과 (문구 없음 5%)</text>
+    <text x="55" y="668">60분: 문구 없음 대비 차이는 모두 통계적으로 불확실</text>
+  </g>
+
+  <!-- right panel: runtime index -->
+  <rect x="615" y="150" width="555" height="545" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="640" y="190" font-size="20" font-weight="700" fill="#0f172a">세션 실행 시간 (문구 없음 = 100)</text>
+  <text x="640" y="214" font-size="14" fill="#64748b">세션당 평균 실행 시간을 문구 없음 조건 대비 지수로 표시</text>
+  <g stroke="#e5e7eb" stroke-width="1">
+    <line x1="690" y1="250" x2="1150" y2="250"/>
+    <line x1="690" y1="456.7" x2="1150" y2="456.7"/>
+  </g>
+  <line x1="690" y1="353.3" x2="1150" y2="353.3" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <line x1="690" y1="560" x2="1150" y2="560" stroke="#94a3b8" stroke-width="1.5"/>
+  <g font-size="13" fill="#64748b" text-anchor="end">
+    <text x="682" y="254">150</text>
+    <text x="682" y="357.3">100</text>
+    <text x="682" y="460.7">50</text>
+    <text x="682" y="564">0</text>
+  </g>
+  <!-- 20-min group: 100 116 142 -->
+  <path d="M757,560 V357.3 Q757,353.3 761,353.3 H787 Q791,353.3 791,357.3 V560 Z" fill="#257de0"/>
+  <path d="M793,560 V324.3 Q793,320.3 797,320.3 H823 Q827,320.3 827,324.3 V560 Z" fill="#f47230"/>
+  <path d="M829,560 V270.5 Q829,266.5 833,266.5 H859 Q863,266.5 863,270.5 V560 Z" fill="#00b894"/>
+  <!-- 60-min group: 100 107 125 91 -->
+  <path d="M954,560 V357.3 Q954,353.3 958,353.3 H984 Q988,353.3 988,357.3 V560 Z" fill="#257de0"/>
+  <path d="M990,560 V342.9 Q990,338.9 994,338.9 H1020 Q1024,338.9 1024,342.9 V560 Z" fill="#f47230"/>
+  <path d="M1026,560 V305.7 Q1026,301.7 1030,301.7 H1056 Q1060,301.7 1060,305.7 V560 Z" fill="#00b894"/>
+  <path d="M1062,560 V375.9 Q1062,371.9 1066,371.9 H1092 Q1096,371.9 1096,375.9 V560 Z" fill="#f2a600"/>
+  <g font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">
+    <text x="774" y="345">100</text>
+    <text x="810" y="312">116</text>
+    <text x="846" y="258">142</text>
+    <text x="971" y="345">100</text>
+    <text x="1007" y="331">107</text>
+    <text x="1043" y="294">125</text>
+    <text x="1079" y="364">91</text>
+  </g>
+  <g text-anchor="middle" fill="#0f172a">
+    <text x="810" y="584" font-size="15" font-weight="700">20분 제한</text>
+    <text x="810" y="604" font-size="14" fill="#475569">첫 실행</text>
+    <text x="1025" y="584" font-size="15" font-weight="700">60분 제한</text>
+    <text x="1025" y="604" font-size="14" fill="#475569">후속 실행</text>
+  </g>
+  <g font-size="14" fill="#475569">
+    <text x="640" y="645">20분: 제한 시간에 걸려 끊긴 세션을 포함한 값 (608초 → 865초)</text>
+    <text x="640" y="668">60분: '스태프 검토'의 감소는 통계적으로 불확실</text>
+  </g>
+</svg>

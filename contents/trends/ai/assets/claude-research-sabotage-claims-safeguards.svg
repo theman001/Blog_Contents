@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="sans-serif">
+  <rect width="1200" height="640" fill="#f8fafc"/>
+  <text x="600" y="54" text-anchor="middle" font-size="30" font-weight="700" fill="#0f172a">Anthropic이 AI 연구 요청에 적용한 세 가지 방식</text>
+  <text x="600" y="88" text-anchor="middle" font-size="18" fill="#475569">Fable 5 시스템 카드, 2026년 6월 공지, Fable 5.2 발표문 기준</text>
+
+  <!-- row labels -->
+  <g font-size="19" font-weight="700" fill="#334155">
+    <text x="40" y="230">시기</text>
+    <text x="40" y="330">방식</text>
+    <text x="40" y="418">사용자가</text>
+    <text x="40" y="444">아는 방법</text>
+    <text x="40" y="545">현재 상태</text>
+  </g>
+  <g stroke="#cbd5e1" stroke-width="1.5">
+    <line x1="40" y1="180" x2="1160" y2="180"/>
+    <line x1="40" y1="280" x2="1160" y2="280"/>
+    <line x1="40" y1="380" x2="1160" y2="380"/>
+    <line x1="40" y1="490" x2="1160" y2="490"/>
+    <line x1="40" y1="590" x2="1160" y2="590"/>
+  </g>
+
+  <!-- column 1 -->
+  <rect x="180" y="110" width="310" height="60" rx="10" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+  <text x="335" y="148" text-anchor="middle" font-size="22" font-weight="700" fill="#7f1d1d">보이지 않는 제한</text>
+  <g font-size="18" fill="#0f172a" text-anchor="middle">
+    <text x="335" y="222">Fable 5 출시 직후 이틀</text>
+    <text x="335" y="250">(2026년 6월 9~10일)</text>
+    <text x="335" y="322">프롬프트 수정, 스티어링 벡터,</text>
+    <text x="335" y="350">PEFT로 효과를 낮춤</text>
+    <text x="335" y="428">응답에는 표시 없음</text>
+    <text x="335" y="456">(시스템 카드에만 명시)</text>
+    <text x="335" y="546" font-weight="700" fill="#b91c1c">6월 10일 철회</text>
+  </g>
+
+  <!-- column 2 -->
+  <rect x="510" y="110" width="310" height="60" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="665" y="148" text-anchor="middle" font-size="22" font-weight="700" fill="#1e3a8a">보이는 거부·폴백</text>
+  <g font-size="18" fill="#0f172a" text-anchor="middle">
+    <text x="665" y="236">2026년 6월 10일 이후</text>
+    <text x="665" y="322">요청을 거부하거나</text>
+    <text x="665" y="350">다른 Claude 모델이 대신 응답</text>
+    <text x="665" y="428">폴백 안내 메시지,</text>
+    <text x="665" y="456">API 거부 카테고리 frontier_llm</text>
+    <text x="665" y="546" font-weight="700" fill="#1d4ed8">적용 중</text>
+  </g>
+
+  <!-- column 3 -->
+  <rect x="840" y="110" width="320" height="60" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="1000" y="148" text-anchor="middle" font-size="22" font-weight="700" fill="#78350f">훈련 단계 능력 제한</text>
+  <g font-size="18" fill="#0f172a" text-anchor="middle">
+    <text x="1000" y="222">Fable 5.2·Mythos 5.2</text>
+    <text x="1000" y="250">(2026년 11월 9일 발표)</text>
+    <text x="1000" y="322">커널 최적화·LLM 구조 개선</text>
+    <text x="1000" y="350">능력을 Opus 5.5 수준으로 학습</text>
+    <text x="1000" y="428">발표문과 시스템 카드</text>
+    <text x="1000" y="456">(요청별 표시 없음)</text>
+    <text x="1000" y="546" font-weight="700" fill="#b45309">적용 중</text>
+  </g>
+</svg>

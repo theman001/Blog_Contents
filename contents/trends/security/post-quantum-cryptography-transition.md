@@ -2,28 +2,28 @@
 title: "NSA 양자내성암호(PQC) 즉시 전환 권고 정리"
 description: "NSA가 2026년 12월 2일 AI 기업들이 알린 암호 관련 발견을 근거로 양자내성암호(PQC) 즉시 전환을 권고했다. PQC의 개념과 NIST 표준, 권고 내용과 해석, 빅테크·Cloudflare·각국 정부의 대응을 정리한다."
 date: "2026-12-04"
-updated: "2026-12-04"
+updated: "2026-12-07"
 tags: ["security", "cryptography", "post-quantum", "pqc", "nsa", "ml-kem", "quantum-computing"]
 author_type: "admin"
 ---
 
 ## 개요
 
-2026년 12월 2일(미국 현지 시각), 미국 국가안보국(NSA, National Security Agency)은 국가안보시스템(NSS, National Security Systems)의 소유자·운영자·공급업체에 양자내성암호(Post-Quantum Cryptography, PQC)로의 전환을 즉시 가속하라고 권고했다. NSA가 든 근거는 두 가지다. 하나는 오래전부터 예고된 양자 컴퓨터의 위협이고, 다른 하나는 최첨단 AI 기업들이 현재 쓰이는 일부 암호 체계의 보안에 영향을 주는 발견을 미국 정부에 알려 왔다는 사실이다. 어떤 암호가 어떻게 영향을 받는지는 공개되지 않았다.
+2026년 12월 2일(미국 현지 시각), 미국 국가안보국(NSA, National Security Agency)은 국가안보시스템(NSS, National Security Systems)의 소유자·운영자·공급업체에 양자내성암호(Post-Quantum Cryptography, PQC)로의 전환을 즉시 가속하라고 권고했다. NSA가 든 근거는 두 가지다. 하나는 오래전부터 예고된 양자 컴퓨터의 위협이고, 다른 하나는 최첨단 AI 기업들이 현재 쓰이는 일부 암호 체계의 보안에 영향을 주는 발견을 미국 정부에 알려 왔다는 사실이다. 어떤 암호가 어떻게 영향을 받는지는 공개되지 않았다. 12월 5일 Anthropic과 OpenAI는 공동 성명에서 이 발견이 두 회사가 출시 전 모델을 시험하다 각각 찾은 암호의 수학적 약점이며 NIST 양자내성암호 표준과는 무관하다고 밝혔지만, 대상 알고리즘은 공개하지 않았다.
 
 ```link
 url: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
 ```
 
-같은 날 미국 국가사이버국장실(ONCD, Office of the National Cyber Director), NSA, 사이버보안·인프라보안청(CISA, Cybersecurity and Infrastructure Security Agency)은 공동 성명에서 이 발견이 즉각적이고 광범위한 위협은 아니라고 평가하면서도, 산업계와 정부가 디지털 인프라를 신속히 업그레이드해야 한다고 밝혔다. 이어 Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle 8개사가 미국 정부 지침을 지지하는 공동 성명을 냈고, 다음 날 Cloudflare는 모든 제품의 PQC 전환 목표를 2029년에서 2027년으로 앞당겼다.
+같은 날 미국 국가사이버국장실(ONCD, Office of the National Cyber Director), NSA, 사이버보안·인프라보안청(CISA, Cybersecurity and Infrastructure Security Agency)은 공동 성명에서 이 발견이 즉각적이고 광범위한 위협은 아니라고 평가하면서도, 산업계와 정부가 디지털 인프라를 신속히 업그레이드해야 한다고 밝혔다. 이어 Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, Oracle 9개사가 미국 정부 지침을 지지하는 공동 성명을 냈고, 다음 날 Cloudflare는 모든 제품의 PQC 전환 목표를 2029년에서 2027년으로 앞당겼다.
 
 이 글에서는 양자내성암호가 무엇인지, 권고가 나오기까지의 경과와 권고의 내용, 영향받는 암호를 둘러싼 해석, 기업과 각국 정부의 대응을 차례로 정리한다.
 
 > **핵심 요약**
 > - 양자내성암호(PQC)는 대규모 양자 컴퓨터로도 풀기 어렵다고 여겨지는 수학 문제에 기반한 공개키 암호로, 미국 NIST는 2024년 8월 ML-KEM(키 캡슐화)과 ML-DSA·SLH-DSA(전자서명)를 첫 표준으로 확정했다.
 > - 2026년 12월 2일 NSA는 AI 기업들이 알린 암호 관련 발견과 양자 컴퓨터 위협을 근거로 국가안보시스템에 PQC 즉시 전환을 권고했고, 같은 날 미국 정부 공동 성명은 이 발견이 즉각적이고 광범위한 위협은 아니라고 평가했다.
-> - 영향받는 알고리즘은 공개되지 않았으며, 암호 엔지니어 필리포 발소르다는 NSA 권고문의 점검 목록을 근거로 P-256·Curve25519 같은 256비트 타원곡선이 대상일 가능성을 제기했다.
-> - Amazon·Apple·Google·Microsoft·OpenAI 등 8개사가 전환 가속을 지지하는 공동 성명을 냈고, Cloudflare는 전면 전환 목표를 2027년으로 2년 앞당겼다.
+> - 발견의 주체는 12월 5일 Anthropic·OpenAI 공동 성명으로 밝혀졌지만 영향받는 알고리즘은 공개되지 않았으며, 암호 엔지니어 필리포 발소르다는 NSA 권고문의 점검 목록을 근거로 P-256·Curve25519 같은 256비트 타원곡선이 대상일 가능성을 제기했다.
+> - Amazon·Apple·Google·Meta·Microsoft·OpenAI 등 9개사가 전환 가속을 지지하는 공동 성명을 냈고, Cloudflare는 전면 전환 목표를 2027년으로 2년 앞당겼다.
 > - 미국은 행정명령 14412로 연방 고영향 시스템의 PQC 키 설정을 2030년 말, 전자서명을 2031년 말까지 요구하고, 한국 국가정보원은 중요시스템의 전환 목표를 2035년에서 2031년으로 앞당긴 초안을 냈다.
 
 ## 양자내성암호란 무엇인가
@@ -64,7 +64,7 @@ NSA 권고의 직접적인 계기는 AI 기업들이 미국 정부에 알린 비
 
 - **11월 30일(월)**: Anthropic이 NIST 표준 ML-KEM·ML-DSA가 쓰는 모듈 격자 구조에 대한 준다항 시간 양자 알고리즘을 담은 논문 4편을 공개했다. 표준 파라미터에서는 실용적인 위협이 아닌 점근적 결과이며, 경과와 내용은 [AI 암호 해독 소문과 Anthropic의 격자 암호 논문](/posts/trends/ai/anthropic-lattice-cryptography-rumor)에 정리했다.
 - **12월 1일(화)**: 영국 국가사이버보안센터(NCSC, National Cyber Security Centre)는 Anthropic의 결과가 표준화되어 배포된 ML-KEM·ML-DSA에 대한 위협이 아니며, 조직들에 대한 권고는 바뀌지 않았다는 성명을 냈다.
-- **12월 2일(수)**: NSA가 보도자료와 권고문 "Immediate Actions to Push Toward Post-Quantum"을 냈다. 같은 날 ONCD·NSA·CISA 공동 성명과 빅테크 8개사 공동 성명이 나왔고, 영국 NCSC는 NSA 권고를 언급하며 자국 일정에 맞춘 긴급 조치를 권고했다.
+- **12월 2일(수)**: NSA가 보도자료와 권고문 "Immediate Actions to Push Toward Post-Quantum"을 냈다. 같은 날 ONCD·NSA·CISA 공동 성명과 빅테크 9개사 공동 성명이 나왔고, 영국 NCSC는 NSA 권고를 언급하며 자국 일정에 맞춘 긴급 조치를 권고했다.
 - **12월 3일(목)**: Cloudflare가 전면 PQC 전환 목표를 2027년으로 앞당겼고, Tailscale은 v1.106에 넣은 양자내성 키 교환을 소개했다. 보안·양자 관련 종목 주가는 장 전 거래에서 올랐다.
 
 ## NSA 권고와 미국 정부 공동 성명의 내용
@@ -101,7 +101,8 @@ ONCD·NSA·CISA 공동 성명은 미국 SI 기업들이 현재 쓰이는 일부 
 | 공식 발표 | 일부 암호 체계에 영향을 주는 발견이 있으나 즉각적이고 광범위한 위협은 아니다. 대상 알고리즘은 밝히지 않았다 |
 | 발소르다의 해석 | 점검 목록이 P-384·P-521 이외의 곡선과 EdDSA를 지목하므로, P-256과 Curve25519 계열(X25519, Ed25519) 같은 256비트 타원곡선이 깨졌거나 예상보다 훨씬 약할 가능성이 크다. RSA는 지목되지 않았다. 대규모 양자 컴퓨터의 진전이 언급되지 않았으므로 고전 컴퓨터로 하는 공격으로 본다 |
 | 허스트의 해석 | 블로그 Unmitigated Risk의 라이언 허스트(Ryan Hurst)는 발소르다보다 확신이 낮다. NSA의 2025년 지침도 이미 P-384와 3072비트 이상 RSA를 지정했으므로, 공개된 문구만으로는 결론을 낼 수 없다고 본다 |
-| Anthropic 격자 논문 | 공개된 결과는 격자 기반 PQC를 겨냥한 점근적 양자 알고리즘이며, 영국 NCSC는 ML-KEM·ML-DSA에 대한 위협이 아니라고 평가했다. NSA 권고가 이 연구를 가리키는지는 확인되지 않았다 |
+| Anthropic·OpenAI 공동 성명 (12월 5일) | 발견은 두 회사가 출시 전 모델을 시험하다 찾은 암호의 수학적 약점이다. NIST PQC 표준에는 영향이 없고 즉각적인 위협이 아니라고 밝혔다. 대상 알고리즘과 방법은 공개하지 않았다 |
+| Anthropic 격자 논문 | 공개된 결과는 격자 기반 PQC를 겨냥한 점근적 양자 알고리즘이며, 영국 NCSC는 ML-KEM·ML-DSA에 대한 위협이 아니라고 평가했다. 12월 5일 Anthropic·OpenAI 공동 성명은 정부 발표가 가리킨 발견이 이 논문과 무관하다고 밝혔다 |
 
 발소르다는 "즉각적이고 광범위한 위협은 아니다"라는 문구도 위협이 없다는 뜻으로 읽지 않는다. 공격이 이미 가능하지만 많은 자원이 필요해 아직 널리 쓰이지 않는 상태일 수도 있다는 해석이다. 반대로 PQC 전환 대상인 ML-KEM·ML-DSA가 격자 기반이라는 점 때문에, 같은 주에 나온 격자 공격 결과와 PQC로 옮기라는 권고가 어떻게 맞물리는지 묻는 의견도 토론 참여자들 사이에서 나왔다. 하이브리드 구성은 두 방식 중 하나만 버텨도 키가 안전한 방식이며, NSA 권고문도 하이브리드 키 교환 규격(RFC 10024)을 명시한다.
 
@@ -116,16 +117,20 @@ ONCD·NSA·CISA 공동 성명은 미국 SI 기업들이 현재 쓰이는 일부 
 
 ## 기업들의 대응
 
-기업들의 대응은 8개사 공동 성명, 일정을 앞당긴 Cloudflare, 이미 진행 중이던 서비스별 배포로 나뉜다.
+기업들의 대응은 9개사 공동 성명, 일정을 앞당긴 Cloudflare, 이미 진행 중이던 서비스별 배포로 나뉜다.
 
-### 빅테크 8개사 공동 성명
+### 빅테크 9개사 공동 성명
 
-Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle은 12월 2일 NIST PQC 표준 알고리즘으로 옮기라는 미국 정부 지침을 강하게 지지하며 가능한 한 빨리 전환을 가속하겠다는 공동 성명을 냈다. 성명은 인터넷 전반에서 조직과 정부의 전환을 돕겠다고 밝혔지만, 기업별 일정이나 알고리즘은 담지 않았다. 순다르 피차이(Sundar Pichai) Google CEO는 X에서 업계가 함께 이 전환을 추진하는 것을 반기며, Google이 기업들의 전환을 지원하겠다고 밝혔다.
+Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, Oracle은 12월 2일 NIST PQC 표준 알고리즘으로 옮기라는 미국 정부 지침을 강하게 지지하며 가능한 한 빨리 전환을 가속하겠다는 공동 성명을 냈다. 성명은 인터넷 전반에서 조직과 정부의 전환을 돕겠다고 밝혔지만, 기업별 일정이나 알고리즘은 담지 않았다. 순다르 피차이(Sundar Pichai) Google CEO는 X에서 업계가 함께 이 전환을 추진하는 것을 반기며, Google이 기업들의 전환을 지원하겠다고 밝혔다.
 
 ```link
 url: https://openai.com/index/joint-statement-post-quantum-cryptography/
 ```
 
+
+### Anthropic·OpenAI 공동 성명
+
+Anthropic과 OpenAI는 12월 5일 [공동 성명](https://www.anthropic.com/news/joint-statement-cryptography)에서 NSA 권고의 계기가 된 발견의 출처를 밝혔다. 두 회사는 최근 몇 달 동안 출시 전 모델을 시험하다 인터넷을 보호하는 암호 일부에서 수학적 약점을 각각 찾았고, 이를 미국 정부에 알린 뒤 무엇을 언제 공개할지 협의해 왔다. 정부의 12월 2일 발표가 이 발견을 가리킨다. 성명은 이 약점이 NIST 양자내성암호 표준에는 영향이 없고 당장 대중에 위협이 되지 않으며, Anthropic의 격자 암호 논문과도 무관하다고 적었다. 두 회사는 자사 시스템의 PQC 전환을 몇 년 뒤에서 2027년 상반기로 앞당기고 핵심 시스템은 더 일찍 끝내겠다고 했다. 발견 내용의 접근은 제한하고 방법과 정확한 발견 시점은 공개하지 않으며, 상용·내부 모델이 널리 쓰이는 암호에 대한 새 공격 개발을 돕지 못하도록 안전장치를 늘리겠다고 밝혔다. 영향받는 알고리즘은 이 성명에서도 밝혀지지 않았다.
 ### Cloudflare: 전면 전환 목표를 2027년으로
 
 Cloudflare는 12월 3일 모든 제품과 내부 인프라의 PQC 전환 완료 목표를 2029년에서 2027년으로 2년 앞당겼다. Cloudflare가 든 이유는 AI로 가속된 연구, 자체 위험 분석, 12월 2일 미국 정부 공동 성명이다. Cloudflare 기준으로 브라우저가 만든 연결의 73%가 이미 PQ 암호화를 쓰지만 인증서와 토큰은 여전히 기존 암호에 기대고 있어, 새 일정은 인증 쪽에 집중된다.
@@ -193,18 +198,18 @@ CISA는 서명 후 270일 안에 NIST와 함께 암호 자재 명세서(CBOM, Cr
 
 ## 사실 정리
 
-2026년 12월 초의 양자내성암호 이슈는 오래 예고된 양자 컴퓨터 위협에, AI가 찾아낸 비공개 암호 관련 발견이 더해지면서 커졌다. 미국 정부는 즉각적이고 광범위한 위협은 아니라고 평가하면서도 국가안보시스템의 PQC 즉시 전환을 권고했고, 영향받는 알고리즘을 밝히지 않아 256비트 타원곡선을 둘러싼 해석이 나왔다. 빅테크 8개사가 공동 성명으로 전환 가속을 지지했고, Cloudflare는 일정을 2027년으로 당겼으며, 미국·영국·한국 정부는 중요 시스템의 전환 시점을 2030~2031년에 두고 있다.
+2026년 12월 초의 양자내성암호 이슈는 오래 예고된 양자 컴퓨터 위협에, AI가 찾아낸 비공개 암호 관련 발견이 더해지면서 커졌다. 미국 정부는 즉각적이고 광범위한 위협은 아니라고 평가하면서도 국가안보시스템의 PQC 즉시 전환을 권고했고, 영향받는 알고리즘을 밝히지 않아 256비트 타원곡선을 둘러싼 해석이 나왔다. 12월 5일 Anthropic과 OpenAI는 이 발견이 자사 출시 전 모델 시험에서 나왔고 NIST PQC 표준과는 무관하다고 밝혔다. 빅테크 9개사가 공동 성명으로 전환 가속을 지지했고, Cloudflare는 일정을 2027년으로 당겼으며, 미국·영국·한국 정부는 중요 시스템의 전환 시점을 2030~2031년에 두고 있다.
 
 | 구분 | 내용 |
 | --- | --- |
 | 대상 | 양자내성암호(PQC): ML-KEM(FIPS 203), ML-DSA(FIPS 204), SLH-DSA(FIPS 205), FN-DSA(FIPS 206 예정), HQC(2027년 표준 예정) |
-| 계기 | AI 기업들이 미국 정부에 알린 암호 관련 발견, 양자 컴퓨터 위협, 지금 수집·나중에 해독 공격 |
+| 계기 | Anthropic·OpenAI가 출시 전 모델 시험 중 찾아 미국 정부에 알린 암호 약점(12월 5일 공동 성명), 양자 컴퓨터 위협, 지금 수집·나중에 해독 공격 |
 | 미국 정부 | 12월 2일 NSA 즉시 전환 권고, ONCD·NSA·CISA 공동 성명("즉각적이고 광범위한 위협은 아님"), 행정명령 14412(2030년 키 설정, 2031년 서명) |
 | 공개되지 않은 것 | 영향받는 알고리즘, 줄어든 안전 여유, 공격 비용 |
 | 전문가 분석 | 발소르다: 256비트 타원곡선(P-256, Curve25519 계열) 약화 가능성. 허스트: 공개 문구로는 결론 불가 |
-| 기업 | 8개사 공동 성명, Cloudflare 2027년 전면 전환, Tailscale v1.106 하이브리드 키 교환. 기존 배포: Chrome, iMessage PQ3, Signal SPQR, OpenSSH 10.0 |
+| 기업 | 9개사 공동 성명, Anthropic·OpenAI 자사 시스템 전환 2027년 상반기, Cloudflare 2027년 전면 전환, Tailscale v1.106 하이브리드 키 교환. 기존 배포: Chrome, iMessage PQ3, Signal SPQR, OpenSSH 10.0 |
 | 다른 정부 | 영국 NCSC 2031년 1월 1일 최우선 전환 유지, 한국 중요시스템 2031년(초안) |
-| 확인 기준일 | 2026년 12월 4일 |
+| 확인 기준일 | 2026년 12월 4일 (Anthropic·OpenAI 공동 성명과 공동 성명 참여사는 12월 7일 확인) |
 
 ## 해석: 바꿀 준비가 되어 있는가
 
@@ -228,5 +233,6 @@ NSA, NCSC, 암호 전문가들의 권고를 항목별로 모으면 다음과 같
 ## 출처
 
 - [Filippo Valsorda, What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/) (확인 2026-12-04)
-- [Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography/) (확인 2026-12-04)
+- [Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography/) (확인 2026-12-07)
+- [Anthropic, Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) (확인 2026-12-07)
 - [Cloudflare, Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/) (확인 2026-12-04)
