@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="sans-serif">
+  <defs>
+    <marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#1b2330"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="600" fill="#f4f5f7"/>
+
+  <!-- user -->
+  <rect x="30" y="200" width="170" height="110" rx="10" fill="#ffffff" stroke="#8a93a6" stroke-width="2"/>
+  <text x="115" y="246" text-anchor="middle" font-size="20" fill="#1b2330">사용자</text>
+  <text x="115" y="274" text-anchor="middle" font-size="15" fill="#3a4151">질문 · 저장소 링크</text>
+
+  <line x1="200" y1="255" x2="246" y2="255" stroke="#1b2330" stroke-width="2.5" marker-end="url(#ah)"/>
+
+  <!-- renderer -->
+  <rect x="250" y="150" width="240" height="210" rx="12" fill="#ece7fe" stroke="#7a5af5" stroke-width="2"/>
+  <text x="370" y="192" text-anchor="middle" font-size="20" fill="#1b2330">화면(렌더러)</text>
+  <text x="370" y="222" text-anchor="middle" font-size="15" fill="#3a4151">React 앱</text>
+  <text x="370" y="262" text-anchor="middle" font-size="15" fill="#3a4151">셸 · 파일에 직접</text>
+  <text x="370" y="284" text-anchor="middle" font-size="15" fill="#3a4151">접근하지 않음</text>
+  <text x="370" y="324" text-anchor="middle" font-size="14" fill="#3a4151">contextIsolation · sandbox</text>
+
+  <line x1="490" y1="255" x2="576" y2="255" stroke="#1b2330" stroke-width="2.5" marker-end="url(#ah)"/>
+  <text x="533" y="242" text-anchor="middle" font-size="14" fill="#3a4151">IPC</text>
+  <text x="533" y="280" text-anchor="middle" font-size="13" fill="#3a4151">출처 검사</text>
+
+  <!-- main process -->
+  <rect x="580" y="150" width="210" height="210" rx="12" fill="#eef1f6" stroke="#2f6fed" stroke-width="2.5"/>
+  <text x="685" y="192" text-anchor="middle" font-size="20" fill="#1b2330">메인 프로세스</text>
+  <text x="685" y="222" text-anchor="middle" font-size="15" fill="#3a4151">Electron · Node.js</text>
+  <text x="685" y="262" text-anchor="middle" font-size="15" fill="#3a4151">AI CLI · git · 웹 요청을</text>
+  <text x="685" y="284" text-anchor="middle" font-size="15" fill="#3a4151">맡아 처리</text>
+
+  <line x1="790" y1="210" x2="856" y2="130" stroke="#1b2330" stroke-width="2.5" marker-end="url(#ah)"/>
+  <line x1="790" y1="295" x2="856" y2="295" stroke="#1b2330" stroke-width="2.5" marker-end="url(#ah)"/>
+
+  <!-- AI CLI -->
+  <rect x="860" y="40" width="310" height="170" rx="10" fill="#fff4e5" stroke="#e08a00" stroke-width="2"/>
+  <text x="1015" y="76" text-anchor="middle" font-size="18" fill="#1b2330">AI CLI(사용자의 구독)</text>
+  <text x="1015" y="106" text-anchor="middle" font-size="15" fill="#3a4151">claude · codex · gemini · copilot</text>
+  <text x="1015" y="144" text-anchor="middle" font-size="15" fill="#3a4151">도구 · MCP · 개인 설정을 끄고</text>
+  <text x="1015" y="168" text-anchor="middle" font-size="15" fill="#3a4151">텍스트만 쓰게 실행</text>
+  <text x="1015" y="194" text-anchor="middle" font-size="13" fill="#3a4151">지시문은 임시 파일 · 요청은 표준 입력</text>
+
+  <!-- Atlas -->
+  <rect x="860" y="230" width="310" height="140" rx="10" fill="#e2f4ec" stroke="#1f9d6b" stroke-width="2"/>
+  <text x="1015" y="266" text-anchor="middle" font-size="18" fill="#1b2330">저장소 분해(Atlas)</text>
+  <text x="1015" y="296" text-anchor="middle" font-size="15" fill="#3a4151">얕은 clone 뒤 정적 분석</text>
+  <text x="1015" y="322" text-anchor="middle" font-size="15" fill="#3a4151">분석 단계에는 AI를 쓰지 않음</text>
+  <text x="1015" y="348" text-anchor="middle" font-size="15" fill="#3a4151">저장소 코드는 읽기만 함</text>
+
+  <!-- sandbox -->
+  <line x1="370" y1="360" x2="370" y2="426" stroke="#1b2330" stroke-width="2.5" marker-end="url(#ah)"/>
+  <text x="382" y="400" font-size="14" fill="#3a4151">레슨 코드 실행</text>
+
+  <rect x="250" y="430" width="490" height="140" rx="12" fill="#e3ecfd" stroke="#2f6fed" stroke-width="2"/>
+  <text x="495" y="466" text-anchor="middle" font-size="18" fill="#1b2330">레슨 코드 샌드박스</text>
+  <text x="495" y="498" text-anchor="middle" font-size="15" fill="#3a4151">Python(Pyodide) · JavaScript · TypeScript</text>
+  <text x="495" y="522" text-anchor="middle" font-size="15" fill="#3a4151">Web Worker에서 실행 · 단계 · 시간 제한</text>
+  <text x="495" y="552" text-anchor="middle" font-size="15" fill="#3a4151">HTML은 별도 출처(play://)의 iframe</text>
+
+  <line x1="740" y1="500" x2="856" y2="480" stroke="#1b2330" stroke-width="2.5" marker-end="url(#ah)"/>
+  <text x="798" y="478" text-anchor="middle" font-size="13" fill="#3a4151">외부 요청</text>
+
+  <!-- net -->
+  <rect x="860" y="400" width="310" height="160" rx="10" fill="#ffffff" stroke="#8a93a6" stroke-width="2"/>
+  <text x="1015" y="436" text-anchor="middle" font-size="18" fill="#1b2330">웹 요청 중계(/__net)</text>
+  <text x="1015" y="468" text-anchor="middle" font-size="15" fill="#3a4151">http(s)만 허용</text>
+  <text x="1015" y="494" text-anchor="middle" font-size="15" fill="#3a4151">사설 · 루프백 주소 차단</text>
+  <text x="1015" y="520" text-anchor="middle" font-size="15" fill="#3a4151">연결 시점에 주소 재검사</text>
+  <text x="1015" y="546" text-anchor="middle" font-size="15" fill="#3a4151">15초 · 5MB 제한 · 쿠키 없음</text>
+</svg>
