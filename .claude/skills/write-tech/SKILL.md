@@ -32,7 +32,7 @@ description: Use when writing a tech-section Blog_Contents post that explains ho
 
 ## 경로
 
-`contents/tech/<하위폴더>/<slug>.md`. 새 하위 폴더면 `_category.md`도 만든다.
+`contents/tech/<하위폴더>/<slug>.md`. 새 하위 폴더면 `_category.md`(`name`, `description`)도 만든다(작성 기준 CLAUDE.md §3).
 
 `related` 필드는 같은 대상을 다룬 짝 글이 다른 섹션에 있을 때만 쓴다(예: 이
 글이 동작 원리를 설명하고, 짝이 되는 trends 글이 같은 대상을 소개하는 경우).

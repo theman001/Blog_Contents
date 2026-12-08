@@ -42,14 +42,20 @@ contents/
   (예: `tech/security/reversing/sample-android-auth`).
 - 폴더의 화면 표시 이름은 그 폴더의 `_category.md` 의 `name` 필드에서 읽습니다.
   `_category.md` 가 없으면 폴더명을 그대로 이름으로 씁니다.
-- `_category.md` 자체는 글이 아닙니다 — DB의 `reports` 테이블에 올라가지 않고,
-  본문은 무시됩니다. front matter는 `name` 하나만 봅니다:
+- `_category.md` 자체는 글이 아닙니다 — DB의 `reports` 테이블에 올라가지 않고
+  (`categories` 테이블에 들어갑니다), 본문은 무시됩니다. front matter는 `name`과
+  `description` 두 개를 봅니다:
 
   ```yaml
   ---
   name: "보안"
+  description: "보안 취약점의 원인과 분석 방법을 설명하는 글. ..."  # 하위 폴더는 필수
   ---
   ```
+
+  `description` 은 카테고리 페이지(`/categories/<경로>`)의 메타 설명이 됩니다.
+  하위 폴더(깊이 2 이상)에서 비어 있으면 sync가 실패합니다. 섹션 폴더
+  (`tech`/`trends`/`essays`)는 `name` 만 씁니다. 작성 기준은 `CLAUDE.md` §3.
 
 ## 글 Front Matter
 

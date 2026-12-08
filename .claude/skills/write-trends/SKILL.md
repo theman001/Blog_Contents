@@ -119,8 +119,8 @@ blockquote는 tech/trends 글에서 콜아웃으로 보인다.
 
 ## 경로
 
-`contents/trends/<하위폴더>/<slug>.md`. 새 하위 폴더면 `_category.md`도
-만든다.
+`contents/trends/<하위폴더>/<slug>.md`. 새 하위 폴더면 `_category.md`(`name`, `description`)도
+만든다(작성 기준 CLAUDE.md §3).
 
 `related` 필드는 같은 대상을 다룬 짝 글이 다른 섹션에 있을 때만 쓴다(예: 같은
 대상의 동작 원리를 설명한 tech 글, 이 글에 반응한 essays 글). 짝 글 양쪽이

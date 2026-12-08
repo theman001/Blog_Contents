@@ -3,7 +3,7 @@ import path from "path";
 import matter from "gray-matter";
 import { Client } from "pg";
 import { validateContentPath } from "./lib/slug.js";
-import { parseCategoryMeta, buildCategoryChain } from "./lib/category.js";
+import { parseCategoryMeta, buildCategoryChain, missingCategoryDescriptions } from "./lib/category.js";
 import { normalizeRelated, checkRelated } from "./lib/related.js";
 import { toDateString } from "./lib/date.js";
 import { validatePostFrontMatter } from "./lib/frontmatter.js";
@@ -79,7 +79,7 @@ function buildPlan() {
 
   const errors = [];
 
-  // pass 1: _category.md -> name map, keyed by folder slug
+  // pass 1: _category.md -> { name, description }, keyed by folder slug
   const categoryMetaByPath = new Map();
   for (const file of categoryFiles) {
     const relative = toPosixRelative(file);
@@ -87,8 +87,7 @@ function buildPlan() {
     errors.push(...validateContentPath(folderParts, null).map(e => `${relative}: ${e}`));
 
     const raw = fs.readFileSync(file, "utf-8");
-    const name = parseCategoryMeta(raw);
-    if (name) categoryMetaByPath.set(folderParts.join("/"), name);
+    categoryMetaByPath.set(folderParts.join("/"), parseCategoryMeta(raw));
   }
 
   // pass 2: posts
@@ -126,6 +125,11 @@ function buildPlan() {
     for (const cat of buildCategoryChain(folderParts, categoryMetaByPath)) {
       categoryChain.set(cat.slug, cat);
     }
+  }
+
+  const descriptionErrors = missingCategoryDescriptions([...categoryChain.values()]);
+  if (descriptionErrors.length > 0) {
+    throw new Error(`Content validation failed:\n${descriptionErrors.map(e => `  - ${e}`).join("\n")}`);
   }
 
   const relatedWarnings = [];
@@ -170,18 +174,19 @@ function buildPlan() {
 
 /* ---------- DB-dependent helpers ---------- */
 
-async function upsertCategory(client, slug, name, parentId, depth) {
+async function upsertCategory(client, slug, name, description, parentId, depth) {
   const res = await client.query(
     `
-    INSERT INTO categories (slug, name, parent_id, depth)
-    VALUES ($1, $2, $3, $4)
+    INSERT INTO categories (slug, name, description, parent_id, depth)
+    VALUES ($1, $2, $3, $4, $5)
     ON CONFLICT (slug) DO UPDATE SET
       name = EXCLUDED.name,
+      description = EXCLUDED.description,
       parent_id = EXCLUDED.parent_id,
       depth = EXCLUDED.depth
     RETURNING id
     `,
-    [slug, name, parentId, depth]
+    [slug, name, description, parentId, depth]
   );
   return res.rows[0].id;
 }
@@ -216,7 +221,7 @@ function checkMassDeleteGuard(deletions, dbReportCount) {
 async function runDryRun(plan) {
   console.log(`[dry-run] ${plan.reports.length} report(s), ${plan.categories.length} categor(y/ies) from files:`);
   for (const r of plan.reports) console.log(`  upsert report: ${r.slug}`);
-  for (const c of plan.categories) console.log(`  upsert category: ${c.slug} (${c.name})`);
+  for (const c of plan.categories) console.log(`  upsert category: ${c.slug} (${c.name})${c.description ? " +description" : ""}`);
 
   if (!process.env.DATABASE_URL) {
     console.log("[dry-run] DATABASE_URL not set; skipping DB diff (deletions unknown).");
@@ -272,7 +277,7 @@ async function runSync(plan) {
     for (const cat of sortedCategories) {
       const parentSlug = cat.slug.includes("/") ? cat.slug.slice(0, cat.slug.lastIndexOf("/")) : null;
       const parentId = parentSlug ? categoryIdBySlug.get(parentSlug) : null;
-      const id = await upsertCategory(client, cat.slug, cat.name, parentId, cat.depth);
+      const id = await upsertCategory(client, cat.slug, cat.name, cat.description, parentId, cat.depth);
       categoryIdBySlug.set(cat.slug, id);
     }
 
