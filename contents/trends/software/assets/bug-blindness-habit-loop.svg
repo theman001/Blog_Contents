@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" font-family="sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="660" fill="#f8fafc"/>
+  <text x="600" y="52" text-anchor="middle" font-size="30" font-weight="700" fill="#0f172a">버그 맹시가 생기는 과정</text>
+  <text x="600" y="86" text-anchor="middle" font-size="18" fill="#475569">댄 루가 든 Google 문서 제목 사례 기준</text>
+
+  <!-- four steps -->
+  <g stroke-width="2">
+    <rect x="45" y="125" width="245" height="175" rx="12" fill="#e0f2fe" stroke="#0369a1"/>
+    <rect x="330" y="125" width="245" height="175" rx="12" fill="#e0f2fe" stroke="#0369a1"/>
+    <rect x="615" y="125" width="245" height="175" rx="12" fill="#e0f2fe" stroke="#0369a1"/>
+    <rect x="900" y="125" width="245" height="175" rx="12" fill="#fee2e2" stroke="#b91c1c"/>
+  </g>
+  <g font-size="16" font-weight="700" fill="#475569">
+    <text x="62" y="152">1단계</text>
+    <text x="347" y="152">2단계</text>
+    <text x="632" y="152">3단계</text>
+    <text x="917" y="152">4단계</text>
+  </g>
+  <g font-size="21" font-weight="700" fill="#0f172a" text-anchor="middle">
+    <text x="167" y="190">결함을 만난다</text>
+    <text x="452" y="190">우회 방법을 찾는다</text>
+    <text x="737" y="190">우회가 습관이 된다</text>
+    <text x="1022" y="190" fill="#7f1d1d">결함이 보이지 않는다</text>
+  </g>
+  <g font-size="17" fill="#1e293b" text-anchor="middle">
+    <text x="167" y="236">새 문서를 열자마자</text>
+    <text x="167" y="262">입력한 제목이 지워진다</text>
+    <text x="452" y="236">다른 작업을 먼저 하고</text>
+    <text x="452" y="262">제목은 나중에 바꾼다</text>
+    <text x="737" y="236">생각하지 않아도</text>
+    <text x="737" y="262">손이 그 순서로 움직인다</text>
+    <text x="1022" y="236">"잘 동작한다"고</text>
+    <text x="1022" y="262">평가하고 넘어간다</text>
+  </g>
+  <g stroke="#334155" stroke-width="2.5" fill="none" marker-end="url(#arrow)">
+    <line x1="292" y1="212" x2="327" y2="212"/>
+    <line x1="577" y1="212" x2="612" y2="212"/>
+    <line x1="862" y1="212" x2="897" y2="212"/>
+    <path d="M1022,302 L1022,372 L167,372 L167,305"/>
+  </g>
+  <rect x="330" y="352" width="540" height="40" rx="8" fill="#f8fafc"/>
+  <text x="600" y="378" text-anchor="middle" font-size="17" fill="#0f172a">같은 결함을 처음 만난 사용자는 우회 방법을 모른 채 막힌다</text>
+
+  <!-- ways to break the blindness -->
+  <rect x="45" y="425" width="1100" height="200" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2"/>
+  <text x="600" y="463" text-anchor="middle" font-size="21" font-weight="700" fill="#064e3b">맹시를 깨는 방법</text>
+  <g stroke="#a7f3d0" stroke-width="2">
+    <line x1="415" y1="485" x2="415" y2="605"/>
+    <line x1="785" y1="485" x2="785" y2="605"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="230" y="520" font-size="19" font-weight="700" fill="#0f172a">외부의 지적 받아들이기</text>
+    <text x="230" y="552" font-size="16" fill="#1e293b">몇 주 뒤 스스로 버그를 보기 시작한다</text>
+    <text x="230" y="586" font-size="15" fill="#475569">댄 루</text>
+
+    <text x="600" y="520" font-size="19" font-weight="700" fill="#0f172a">처음 쓰는 사람 관찰하기</text>
+    <text x="600" y="552" font-size="16" fill="#1e293b">숙련자가 피하던 결함이 드러난다</text>
+    <text x="600" y="586" font-size="15" fill="#475569">존 레거, 보리스 바이저</text>
+
+    <text x="965" y="520" font-size="19" font-weight="700" fill="#0f172a">LLM으로 일반 사용자 재현</text>
+    <text x="965" y="552" font-size="16" fill="#1e293b">여러 시나리오에서 문제를 확인한다</text>
+    <text x="965" y="586" font-size="15" fill="#475569">댄 루</text>
+  </g>
+</svg>
