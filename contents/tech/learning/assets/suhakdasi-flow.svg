@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c2410c"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="640" fill="#f8fafc"/>
+  <text x="600" y="50" text-anchor="middle" font-size="28" font-weight="700" fill="#0f172a">수학 다시보기의 학습 흐름: 단원에서 복습까지</text>
+
+  <g font-size="16" fill="#0f172a" text-anchor="middle">
+    <rect x="40" y="100" width="196" height="130" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+    <text x="138" y="140" font-size="19" font-weight="700">시작점 진단</text>
+    <text x="138" y="175">12문항, 약 10분</text>
+    <text x="138" y="202">추천 시작 단원</text>
+
+    <rect x="276" y="100" width="196" height="130" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2.5"/>
+    <text x="374" y="140" font-size="19" font-weight="700" fill="#1d4ed8">개념</text>
+    <text x="374" y="175">먼저 떠올려 둘 것</text>
+    <text x="374" y="202">그래프·슬라이더</text>
+
+    <rect x="512" y="100" width="196" height="130" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2.5"/>
+    <text x="610" y="140" font-size="19" font-weight="700" fill="#1d4ed8">공식이 나온 과정</text>
+    <text x="610" y="175">공식을 누르면</text>
+    <text x="610" y="202">유도 과정이 펼쳐짐</text>
+
+    <rect x="748" y="100" width="196" height="130" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2.5"/>
+    <text x="846" y="140" font-size="19" font-weight="700" fill="#1d4ed8">문제</text>
+    <text x="846" y="175">단계별 힌트</text>
+    <text x="846" y="202">긴가민가해요 표시</text>
+
+    <rect x="984" y="100" width="176" height="130" rx="12" fill="#ffffff" stroke="#0f172a" stroke-width="3"/>
+    <text x="1072" y="150" font-size="19" font-weight="700">채점</text>
+    <text x="1072" y="185">맞음 · 틀림</text>
+  </g>
+  <g stroke="#334155" stroke-width="2.5" fill="none" marker-end="url(#arrow)">
+    <line x1="238" y1="165" x2="272" y2="165"/>
+    <line x1="474" y1="165" x2="508" y2="165"/>
+    <line x1="710" y1="165" x2="744" y2="165"/>
+    <line x1="946" y1="165" x2="980" y2="165"/>
+  </g>
+
+  <line x1="1110" y1="232" x2="1110" y2="296" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="1122" y="270" font-size="16" fill="#334155">맞음</text>
+  <path d="M1020,232 L1020,265 L944,265 L944,296" stroke="#c2410c" stroke-width="2.5" fill="none" marker-end="url(#arrow-red)"/>
+  <text x="900" y="256" font-size="16" fill="#c2410c" text-anchor="end">틀림·긴가민가</text>
+
+  <g font-size="16" fill="#0f172a" text-anchor="middle">
+    <rect x="984" y="300" width="176" height="130" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+    <text x="1072" y="345" font-size="18" font-weight="700">다음 문제</text>
+    <text x="1072" y="380">단원 퀴즈 5문항</text>
+    <text x="1072" y="407">다 맞히면 도장</text>
+
+    <rect x="512" y="300" width="432" height="150" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="2.5"/>
+    <text x="728" y="336" font-size="19" font-weight="700" fill="#c2410c">틀린 뒤 경로 (문제마다 다름)</text>
+    <text x="728" y="372">풀이 순서 맞춰 보기: 섞인 풀이 단계 정렬</text>
+    <text x="728" y="400">한 단계만 직접 풀어 보기</text>
+    <text x="728" y="428">내 풀이와 비교: 처음 다른 줄 찾기</text>
+
+    <rect x="40" y="300" width="432" height="150" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2.5"/>
+    <text x="256" y="336" font-size="19" font-weight="700" fill="#047857">복습 목록</text>
+    <text x="256" y="372">1일 → 3일 → 7일 뒤 다시 출제</text>
+    <text x="256" y="400">일부는 숫자만 바꿔 출제</text>
+    <text x="256" y="428">세 번 맞히면 목록에서 빠짐</text>
+  </g>
+  <line x1="510" y1="375" x2="476" y2="375" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <line x1="40" y1="490" x2="1160" y2="490" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="40" y="520" font-size="17" font-weight="700" fill="#475569">단원 밖에서</text>
+  <g font-size="16" fill="#0f172a" text-anchor="middle">
+    <rect x="40" y="535" width="356" height="80" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+    <text x="218" y="568" font-size="18" font-weight="700">섞어 풀기</text>
+    <text x="218" y="596">유형을 섞고 방법부터 고르기</text>
+
+    <rect x="422" y="535" width="356" height="80" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+    <text x="600" y="568" font-size="18" font-weight="700">실력 점검</text>
+    <text x="600" y="596">30문항·100분, 약한 단원 찾기</text>
+
+    <rect x="804" y="535" width="356" height="80" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+    <text x="982" y="568" font-size="18" font-weight="700">오늘의 놀이</text>
+    <text x="982" y="596">숨은 함수 · 직감 vs 수학 · 수상한 내기</text>
+  </g>
+</svg>
