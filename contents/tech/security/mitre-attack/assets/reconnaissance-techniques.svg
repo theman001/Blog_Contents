@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" font-family="sans-serif">
+<rect width="1200" height="400" fill="#f8fafc"/>
+<text x="600.0" y="50" text-anchor="middle" font-size="26" font-weight="bold" fill="#0f172a">정찰(Reconnaissance, TA0043) 기법 지도</text>
+<text x="600.0" y="84" text-anchor="middle" font-size="17" fill="#475569">ATT&amp;CK v20.1 Enterprise · 기법 12개 · 하위 기법 34개</text>
+<rect x="40" y="112" width="360" height="164" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<path d="M40 148 H400" stroke="#2563eb" stroke-width="1.5"/>
+<text x="52" y="140" font-size="18" font-weight="bold" fill="#1e3a8a">수집하는 정보</text>
+<text x="52" y="174" font-size="16" font-weight="bold" fill="#1e3a8a">T1589 피해자 신원 정보 수집</text>
+<text x="52" y="201" font-size="16" fill="#1e3a8a">T1590 피해자 네트워크 정보 수집</text>
+<text x="52" y="228" font-size="16" fill="#1e3a8a">T1591 피해자 조직 정보 수집</text>
+<text x="52" y="255" font-size="16" fill="#1e3a8a">T1592 피해자 호스트 정보 수집</text>
+<rect x="420" y="112" width="360" height="218" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<path d="M420 148 H780" stroke="#16a34a" stroke-width="1.5"/>
+<text x="432" y="140" font-size="18" font-weight="bold" fill="#14532d">수동 수집: 대상과 접촉하지 않음</text>
+<text x="432" y="174" font-size="16" fill="#14532d">T1593 공개 웹사이트·도메인 검색</text>
+<text x="432" y="201" font-size="16" fill="#14532d">T1594 피해 조직 웹사이트 검색</text>
+<text x="432" y="228" font-size="16" fill="#14532d">T1596 공개 기술 데이터베이스 검색</text>
+<text x="432" y="255" font-size="16" fill="#14532d">T1597 비공개 출처 검색</text>
+<text x="432" y="282" font-size="16" fill="#14532d">T1681 위협 벤더 데이터 검색</text>
+<text x="432" y="309" font-size="16" fill="#14532d">T1682 공개 AI 서비스 질의</text>
+<rect x="800" y="112" width="360" height="110" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<path d="M800 148 H1160" stroke="#d97706" stroke-width="1.5"/>
+<text x="812" y="140" font-size="18" font-weight="bold" fill="#78350f">능동 수집: 대상과 직접 접촉</text>
+<text x="812" y="174" font-size="16" font-weight="bold" fill="#78350f">T1595 능동 스캐닝</text>
+<text x="812" y="201" font-size="16" font-weight="bold" fill="#78350f">T1598 정보 수집용 피싱</text>
+<text x="40" y="372" font-size="15" fill="#475569">굵은 글씨: ATT&amp;CK 데이터에 사용 그룹이 가장 많이 기록된 기법 3개 · *: 다른 전술에도 속하는 기법</text>
+</svg>

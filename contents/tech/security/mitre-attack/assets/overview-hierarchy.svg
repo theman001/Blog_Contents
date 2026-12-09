@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="600" fill="#f8fafc"/>
+  <text x="600" y="50" text-anchor="middle" font-size="26" font-weight="bold" fill="#0f172a">ATT&amp;CK의 네 층: 전술 → 기법 → 하위 기법 → 절차</text>
+  <text x="285" y="96" text-anchor="middle" font-size="17" fill="#475569">층과 그 층이 답하는 질문</text>
+  <text x="815" y="96" text-anchor="middle" font-size="17" fill="#475569">예: 자격 증명 탈취</text>
+
+  <!-- level 1 -->
+  <rect x="60" y="115" width="450" height="90" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="85" y="152" font-size="21" font-weight="bold" fill="#1e3a8a">전술(Tactic) · TA####</text>
+  <text x="85" y="184" font-size="17" fill="#1e3a8a">왜 하는가: 공격자의 전술적 목표</text>
+  <rect x="560" y="115" width="580" height="90" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+  <text x="585" y="152" font-size="19" font-weight="bold" fill="#1e3a8a">TA0006 자격 증명 접근</text>
+  <text x="585" y="184" font-size="17" fill="#1e3a8a">계정 이름과 비밀번호를 훔치려 한다</text>
+
+  <!-- level 2 -->
+  <rect x="60" y="235" width="450" height="90" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="85" y="272" font-size="21" font-weight="bold" fill="#14532d">기법(Technique) · T####</text>
+  <text x="85" y="304" font-size="17" fill="#14532d">어떻게 하는가: 목표를 이루는 행동</text>
+  <rect x="560" y="235" width="580" height="90" rx="10" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+  <text x="585" y="272" font-size="19" font-weight="bold" fill="#14532d">T1003 OS 자격 증명 덤프</text>
+  <text x="585" y="304" font-size="17" fill="#14532d">운영체제가 보관한 해시·비밀번호를 빼낸다</text>
+
+  <!-- level 3 -->
+  <rect x="60" y="355" width="450" height="90" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="85" y="392" font-size="21" font-weight="bold" fill="#78350f">하위 기법(Sub-technique) · T####.###</text>
+  <text x="85" y="424" font-size="17" fill="#78350f">더 구체적으로: 기법을 세분한 행동</text>
+  <rect x="560" y="355" width="580" height="90" rx="10" fill="#ffffff" stroke="#d97706" stroke-width="2"/>
+  <text x="585" y="392" font-size="19" font-weight="bold" fill="#78350f">T1003.001 LSASS 메모리</text>
+  <text x="585" y="424" font-size="17" fill="#78350f">LSASS 프로세스 메모리에서 자격 증명을 꺼낸다</text>
+
+  <!-- level 4 -->
+  <rect x="60" y="475" width="450" height="90" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="85" y="512" font-size="21" font-weight="bold" fill="#4c1d95">절차(Procedure)</text>
+  <text x="85" y="544" font-size="17" fill="#4c1d95">실제로 무엇을 했는가: 관찰된 구현</text>
+  <rect x="560" y="475" width="580" height="90" rx="10" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="585" y="512" font-size="19" font-weight="bold" fill="#4c1d95">PowerShell로 lsass.exe에 코드를 주입해</text>
+  <text x="585" y="544" font-size="17" fill="#4c1d95">메모리를 긁어 자격 증명을 덤프한 실제 사례</text>
+
+  <!-- arrows between levels -->
+  <path d="M285 205 L285 233" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M285 325 L285 353" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M285 445 L285 473" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <!-- arrows to examples -->
+  <path d="M510 160 L558 160" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M510 280 L558 280" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M510 400 L558 400" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M510 520 L558 520" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+</svg>
