@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="sans-serif">
+  <rect width="1200" height="675" fill="#f8fafc"/>
+  <text x="600" y="52" text-anchor="middle" font-size="30" font-weight="700" fill="#0f172a">데이터 분석의 세 단계 '왼쪽 이동'</text>
+
+  <g font-size="20" font-weight="700" fill="#334155" text-anchor="middle">
+    <text x="387" y="112">목표·취향 설정</text>
+    <text x="612" y="112">질문 정하기</text>
+    <text x="837" y="112">가설 나열·결정</text>
+    <text x="1062" y="100">분석·파이프라인</text>
+    <text x="1062" y="126">실행</text>
+  </g>
+  <text x="387" y="150" text-anchor="middle" font-size="17" fill="#64748b">상류(왼쪽)</text>
+  <text x="1062" y="150" text-anchor="middle" font-size="17" fill="#64748b">하류(오른쪽)</text>
+  <path d="M470 145 L978 145" stroke="#94a3b8" stroke-width="2"/>
+  <path d="M470 137 L455 145 L470 153 Z" fill="#94a3b8"/>
+
+  <g font-size="21" font-weight="700" fill="#0f172a">
+    <text x="40" y="207">AI 이전</text>
+    <text x="40" y="317">1단계: 실행</text>
+    <text x="40" y="427">2단계: 결정</text>
+    <text x="40" y="537">3단계: 지휘</text>
+  </g>
+  <g font-size="16" fill="#475569">
+    <text x="40" y="236">사람이 모두 맡는다</text>
+    <text x="40" y="346">에이전트가 분석을 실행</text>
+    <text x="40" y="456">에이전트가 가설을 고름</text>
+    <text x="40" y="566">에이전트가 질문을 정함</text>
+  </g>
+
+  <g stroke-width="3">
+    <!-- AI 이전 -->
+    <rect x="280" y="175" width="215" height="90" rx="12" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="505" y="175" width="215" height="90" rx="12" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="730" y="175" width="215" height="90" rx="12" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="955" y="175" width="215" height="90" rx="12" fill="#dbeafe" stroke="#2563eb"/>
+    <!-- 1단계 -->
+    <rect x="280" y="285" width="215" height="90" rx="12" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="505" y="285" width="215" height="90" rx="12" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="730" y="285" width="215" height="90" rx="12" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="955" y="285" width="215" height="90" rx="12" fill="#ffedd5" stroke="#ea580c"/>
+    <!-- 2단계 -->
+    <rect x="280" y="395" width="215" height="90" rx="12" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="505" y="395" width="215" height="90" rx="12" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="730" y="395" width="215" height="90" rx="12" fill="#ffedd5" stroke="#ea580c"/>
+    <rect x="955" y="395" width="215" height="90" rx="12" fill="#ffedd5" stroke="#ea580c"/>
+    <!-- 3단계 -->
+    <rect x="280" y="505" width="215" height="90" rx="12" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="505" y="505" width="215" height="90" rx="12" fill="#ffedd5" stroke="#ea580c"/>
+    <rect x="730" y="505" width="215" height="90" rx="12" fill="#ffedd5" stroke="#ea580c"/>
+    <rect x="955" y="505" width="215" height="90" rx="12" fill="#ffedd5" stroke="#ea580c"/>
+  </g>
+
+  <g font-size="22" font-weight="700" text-anchor="middle">
+    <text x="387" y="228" fill="#1d4ed8">사람</text>
+    <text x="612" y="228" fill="#1d4ed8">사람</text>
+    <text x="837" y="228" fill="#1d4ed8">사람</text>
+    <text x="1062" y="228" fill="#1d4ed8">사람</text>
+
+    <text x="387" y="338" fill="#1d4ed8">사람</text>
+    <text x="612" y="338" fill="#1d4ed8">사람</text>
+    <text x="837" y="338" fill="#1d4ed8">사람</text>
+    <text x="1062" y="338" fill="#c2410c">에이전트</text>
+
+    <text x="387" y="448" fill="#1d4ed8">사람</text>
+    <text x="612" y="448" fill="#1d4ed8">사람</text>
+    <text x="837" y="448" fill="#c2410c">에이전트</text>
+    <text x="1062" y="448" fill="#c2410c">에이전트</text>
+
+    <text x="387" y="558" fill="#1d4ed8">사람</text>
+    <text x="612" y="558" fill="#c2410c">에이전트</text>
+    <text x="837" y="558" fill="#c2410c">에이전트</text>
+    <text x="1062" y="558" fill="#c2410c">에이전트</text>
+  </g>
+
+  <text x="600" y="645" text-anchor="middle" font-size="20" fill="#334155">단계마다 사람과 에이전트의 경계가 한 칸씩 상류로 옮겨 가고, 사람은 목표와 취향을 정하는 자리에 남는다</text>
+</svg>
