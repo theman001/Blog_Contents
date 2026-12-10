@@ -65,7 +65,7 @@ Enterprise 매트릭스의 15개 전술은 다음과 같다. "공격자의 목�
 | ID | 전술 | 공격자의 목표 | 기법 수 |
 | --- | --- | --- | --- |
 | TA0043 | [정찰(Reconnaissance)](/posts/tech/security/mitre-attack/reconnaissance) | 앞으로의 작전을 계획하는 데 쓸 정보를 모은다 | 12 |
-| TA0042 | 자원 개발(Resource Development) | 작전을 뒷받침할 자원을 마련한다 | 9 |
+| TA0042 | [자원 개발(Resource Development)](/posts/tech/security/mitre-attack/resource-development) | 작전을 뒷받침할 자원을 마련한다 | 9 |
 | TA0001 | 초기 접근(Initial Access) | 네트워크 안으로 들어온다 | 11 |
 | TA0002 | 실행(Execution) | 시스템에서 악성 코드나 명령을 실행한다 | 22 |
 | TA0003 | 지속성(Persistence) | 확보한 발판을 유지한다 | 22 |

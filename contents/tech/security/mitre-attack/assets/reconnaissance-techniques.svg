@@ -23,5 +23,5 @@
 <text x="812" y="140" font-size="18" font-weight="bold" fill="#78350f">능동 수집: 대상과 직접 접촉</text>
 <text x="812" y="174" font-size="16" font-weight="bold" fill="#78350f">T1595 능동 스캐닝</text>
 <text x="812" y="201" font-size="16" font-weight="bold" fill="#78350f">T1598 정보 수집용 피싱</text>
-<text x="40" y="372" font-size="15" fill="#475569">굵은 글씨: ATT&amp;CK 데이터에 사용 그룹이 가장 많이 기록된 기법 3개 · *: 다른 전술에도 속하는 기법</text>
+<text x="40" y="372" font-size="15" fill="#475569">굵은 글씨: ATT&amp;CK 데이터에 사용 그룹이 가장 많이 기록된 기법 3개</text>
 </svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="319" viewBox="0 0 1200 319" font-family="sans-serif">
+<rect width="1200" height="319" fill="#f8fafc"/>
+<text x="600.0" y="50" text-anchor="middle" font-size="26" font-weight="bold" fill="#0f172a">자원 개발(Resource Development, TA0042) 기법 지도</text>
+<text x="600.0" y="84" text-anchor="middle" font-size="17" fill="#475569">ATT&amp;CK v20.1 Enterprise · 기법 9개 · 하위 기법 42개</text>
+<rect x="40" y="112" width="265" height="110" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<path d="M40 148 H305" stroke="#2563eb" stroke-width="1.5"/>
+<text x="52" y="140" font-size="18" font-weight="bold" fill="#1e3a8a">인프라</text>
+<text x="52" y="174" font-size="16" font-weight="bold" fill="#1e3a8a">T1583 인프라 확보</text>
+<text x="52" y="201" font-size="16" fill="#1e3a8a">T1584 인프라 장악</text>
+<rect x="325" y="112" width="265" height="110" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<path d="M325 148 H590" stroke="#16a34a" stroke-width="1.5"/>
+<text x="337" y="140" font-size="18" font-weight="bold" fill="#14532d">계정</text>
+<text x="337" y="174" font-size="16" fill="#14532d">T1585 계정 개설</text>
+<text x="337" y="201" font-size="16" fill="#14532d">T1586 계정 장악</text>
+<rect x="610" y="112" width="265" height="137" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<path d="M610 148 H875" stroke="#d97706" stroke-width="1.5"/>
+<text x="622" y="140" font-size="18" font-weight="bold" fill="#78350f">능력: 악성코드·도구·인증서</text>
+<text x="622" y="174" font-size="16" fill="#78350f">T1587 능력 개발</text>
+<text x="622" y="201" font-size="16" font-weight="bold" fill="#78350f">T1588 능력 획득</text>
+<text x="622" y="228" font-size="16" font-weight="bold" fill="#78350f">T1608 능력 배치</text>
+<rect x="895" y="112" width="265" height="110" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<path d="M895 148 H1160" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="907" y="140" font-size="18" font-weight="bold" fill="#4c1d95">접근 권한·콘텐츠</text>
+<text x="907" y="174" font-size="16" fill="#4c1d95">T1650 접근 권한 획득</text>
+<text x="907" y="201" font-size="16" fill="#4c1d95">T1683 콘텐츠 생성</text>
+<text x="40" y="291" font-size="15" fill="#475569">굵은 글씨: ATT&amp;CK 데이터에 사용 그룹이 가장 많이 기록된 기법 3개</text>
+</svg>
