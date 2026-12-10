@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" font-family="sans-serif">
+  <rect width="1200" height="700" fill="#f8fafc"/>
+  <text x="600" y="52" text-anchor="middle" font-size="30" font-weight="700" fill="#0f172a">네 언어가 메모리를 해제하고 오류를 잡는 방식</text>
+
+  <!-- column headers -->
+  <g stroke-width="3">
+    <rect x="270" y="90" width="210" height="56" rx="10" fill="#dbeafe" stroke="#1d4ed8"/>
+    <rect x="500" y="90" width="210" height="56" rx="10" fill="#fef3c7" stroke="#a16207"/>
+    <rect x="730" y="90" width="210" height="56" rx="10" fill="#ccfbf1" stroke="#0f766e"/>
+    <rect x="960" y="90" width="210" height="56" rx="10" fill="#ffedd5" stroke="#c2410c"/>
+  </g>
+  <g font-size="24" font-weight="700" text-anchor="middle">
+    <text x="375" y="127" fill="#1e3a8a">C</text>
+    <text x="605" y="127" fill="#854d0e">Zig</text>
+    <text x="835" y="127" fill="#115e59">Go</text>
+    <text x="1065" y="127" fill="#9a3412">Rust</text>
+  </g>
+
+  <!-- row labels -->
+  <g font-size="19" font-weight="700" fill="#0f172a">
+    <text x="40" y="200">메모리 해제</text>
+    <text x="40" y="302">가비지 컬렉터</text>
+    <text x="40" y="400">해제 후 사용</text>
+    <text x="40" y="426">오류</text>
+    <text x="40" y="540">메모리 안전</text>
+    <text x="40" y="566">언어 목록</text>
+  </g>
+  <g font-size="14" fill="#64748b">
+    <text x="40" y="592">(CISA 등, 2023)</text>
+  </g>
+
+  <!-- cells -->
+  <g fill="#ffffff" stroke="#cbd5e1" stroke-width="2">
+    <rect x="270" y="160" width="210" height="80" rx="8"/>
+    <rect x="500" y="160" width="210" height="80" rx="8"/>
+    <rect x="730" y="160" width="210" height="80" rx="8"/>
+    <rect x="960" y="160" width="210" height="80" rx="8"/>
+
+    <rect x="270" y="262" width="210" height="60" rx="8"/>
+    <rect x="500" y="262" width="210" height="60" rx="8"/>
+    <rect x="730" y="262" width="210" height="60" rx="8"/>
+    <rect x="960" y="262" width="210" height="60" rx="8"/>
+
+    <rect x="270" y="344" width="210" height="130" rx="8"/>
+    <rect x="500" y="344" width="210" height="130" rx="8"/>
+    <rect x="730" y="344" width="210" height="130" rx="8"/>
+    <rect x="960" y="344" width="210" height="130" rx="8"/>
+
+    <rect x="270" y="510" width="210" height="64" rx="8"/>
+    <rect x="500" y="510" width="210" height="64" rx="8"/>
+    <rect x="730" y="510" width="210" height="64" rx="8"/>
+    <rect x="960" y="510" width="210" height="64" rx="8"/>
+  </g>
+
+  <g font-size="17" fill="#1e293b" text-anchor="middle">
+    <!-- 메모리 해제 -->
+    <text x="375" y="194">프로그래머가</text>
+    <text x="375" y="218">free()로 해제</text>
+    <text x="605" y="194">프로그래머가</text>
+    <text x="605" y="218">할당자로 해제</text>
+    <text x="835" y="194">가비지 컬렉터가</text>
+    <text x="835" y="218">해제</text>
+    <text x="1065" y="194">소유자가 범위를</text>
+    <text x="1065" y="218">벗어나면 해제</text>
+
+    <!-- GC -->
+    <text x="375" y="298">없음</text>
+    <text x="605" y="298">없음</text>
+    <text x="835" y="298" font-weight="700">있음</text>
+    <text x="1065" y="298">없음</text>
+
+    <!-- UAF -->
+    <text x="375" y="390">표준이 검사를</text>
+    <text x="375" y="414">요구하지 않음</text>
+    <text x="375" y="438">(정의되지 않은 동작)</text>
+    <text x="605" y="390">디버그·안전 빌드에서</text>
+    <text x="605" y="414">일부만 실행 중</text>
+    <text x="605" y="438">검출</text>
+    <text x="835" y="390">참조가 남은</text>
+    <text x="835" y="414">메모리는</text>
+    <text x="835" y="438">해제하지 않음</text>
+    <text x="1065" y="390">컴파일 시점에</text>
+    <text x="1065" y="414">빌림 검사기가 거부</text>
+    <text x="1065" y="438">(unsafe 밖 코드)</text>
+
+    <!-- CISA list -->
+    <text x="375" y="548">없음</text>
+    <text x="605" y="548">없음</text>
+    <text x="835" y="548" font-weight="700">있음</text>
+    <text x="1065" y="548" font-weight="700">있음</text>
+  </g>
+
+  <text x="600" y="650" text-anchor="middle" font-size="15" fill="#64748b">Zig 검출 범위는 추칼로스의 Zig 0.17.1 실험, 목록은 CISA 등의 The Case for Memory Safe Roadmaps(2023) 부록 기준</text>
+</svg>

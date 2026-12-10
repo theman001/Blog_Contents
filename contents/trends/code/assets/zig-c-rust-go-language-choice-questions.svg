@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1000" viewBox="0 0 1200 1000" font-family="sans-serif">
+  <rect width="1200" height="1000" fill="#f8fafc"/>
+  <text x="600" y="52" text-anchor="middle" font-size="30" font-weight="700" fill="#0f172a">추칼로스가 언어를 고르는 일곱 가지 질문</text>
+  <text x="600" y="88" text-anchor="middle" font-size="18" fill="#475569">위에서부터 차례로 묻고, 처음 '예'가 나온 질문에서 언어가 정해진다</text>
+
+  <!-- column headers -->
+  <text x="430" y="132" text-anchor="middle" font-size="18" font-weight="700" fill="#64748b">질문</text>
+  <text x="1015" y="132" text-anchor="middle" font-size="18" font-weight="700" fill="#64748b">'예'이면</text>
+
+  <!-- question boxes: y = 150 + i*118, height 84 -->
+  <g stroke-width="2.5" fill="#ffffff" stroke="#94a3b8">
+    <rect x="60" y="150" width="740" height="84" rx="12"/>
+    <rect x="60" y="268" width="740" height="84" rx="12"/>
+    <rect x="60" y="386" width="740" height="84" rx="12"/>
+    <rect x="60" y="504" width="740" height="84" rx="12"/>
+    <rect x="60" y="622" width="740" height="84" rx="12"/>
+    <rect x="60" y="740" width="740" height="84" rx="12"/>
+    <rect x="60" y="858" width="740" height="84" rx="12"/>
+  </g>
+
+  <!-- number badges -->
+  <g fill="#334155">
+    <circle cx="104" cy="192" r="22"/>
+    <circle cx="104" cy="310" r="22"/>
+    <circle cx="104" cy="428" r="22"/>
+    <circle cx="104" cy="546" r="22"/>
+    <circle cx="104" cy="664" r="22"/>
+    <circle cx="104" cy="782" r="22"/>
+    <circle cx="104" cy="900" r="22"/>
+  </g>
+  <g fill="#ffffff" font-size="22" font-weight="700" text-anchor="middle">
+    <text x="104" y="200">1</text>
+    <text x="104" y="318">2</text>
+    <text x="104" y="436">3</text>
+    <text x="104" y="554">4</text>
+    <text x="104" y="672">5</text>
+    <text x="104" y="790">6</text>
+    <text x="104" y="908">7</text>
+  </g>
+
+  <!-- question text -->
+  <g font-size="21" fill="#0f172a">
+    <text x="146" y="199">기존 프로젝트에 들어갈 코드인가?</text>
+    <text x="146" y="317">대상 하드웨어에 C 컴파일러만 있는가?</text>
+    <text x="146" y="420">신뢰할 수 없는 입력을 읽고,</text>
+    <text x="146" y="450">메모리 버그가 보안 문제가 되는가?</text>
+    <text x="146" y="538">다른 사람이 여러 해 유지보수할</text>
+    <text x="146" y="568">네트워크 서비스인가?</text>
+    <text x="146" y="671">명령과 하위 명령을 갖춘 명령줄 도구인가?</text>
+    <text x="146" y="774">작은 도구, 메모리 제한이 엄격한 프로그램,</text>
+    <text x="146" y="804">C 라이브러리를 호출하는 코드인가?</text>
+    <text x="146" y="907">아래에서 무엇이 일어나는지 배우고 싶은가?</text>
+  </g>
+
+  <!-- "아니요" down arrows between boxes -->
+  <g stroke="#94a3b8" stroke-width="2.5">
+    <line x1="430" y1="234" x2="430" y2="258"/>
+    <line x1="430" y1="352" x2="430" y2="376"/>
+    <line x1="430" y1="470" x2="430" y2="494"/>
+    <line x1="430" y1="588" x2="430" y2="612"/>
+    <line x1="430" y1="706" x2="430" y2="730"/>
+    <line x1="430" y1="824" x2="430" y2="848"/>
+  </g>
+  <g fill="#94a3b8">
+    <path d="M422 256 L438 256 L430 267 Z"/>
+    <path d="M422 374 L438 374 L430 385 Z"/>
+    <path d="M422 492 L438 492 L430 503 Z"/>
+    <path d="M422 610 L438 610 L430 621 Z"/>
+    <path d="M422 728 L438 728 L430 739 Z"/>
+    <path d="M422 846 L438 846 L430 857 Z"/>
+  </g>
+  <g font-size="15" fill="#64748b">
+    <text x="442" y="256">아니요</text>
+    <text x="442" y="374">아니요</text>
+    <text x="442" y="492">아니요</text>
+    <text x="442" y="610">아니요</text>
+    <text x="442" y="728">아니요</text>
+    <text x="442" y="846">아니요</text>
+  </g>
+
+  <!-- "예" right arrows -->
+  <g stroke="#475569" stroke-width="2.5">
+    <line x1="800" y1="192" x2="878" y2="192"/>
+    <line x1="800" y1="310" x2="878" y2="310"/>
+    <line x1="800" y1="428" x2="878" y2="428"/>
+    <line x1="800" y1="546" x2="878" y2="546"/>
+    <line x1="800" y1="664" x2="878" y2="664"/>
+    <line x1="800" y1="782" x2="878" y2="782"/>
+    <line x1="800" y1="900" x2="878" y2="900"/>
+  </g>
+  <g fill="#475569">
+    <path d="M876 184 L890 192 L876 200 Z"/>
+    <path d="M876 302 L890 310 L876 318 Z"/>
+    <path d="M876 420 L890 428 L876 436 Z"/>
+    <path d="M876 538 L890 546 L876 554 Z"/>
+    <path d="M876 656 L890 664 L876 672 Z"/>
+    <path d="M876 774 L890 782 L876 790 Z"/>
+    <path d="M876 892 L890 900 L876 908 Z"/>
+  </g>
+  <g font-size="16" font-weight="700" fill="#475569" text-anchor="middle">
+    <text x="839" y="182">예</text>
+    <text x="839" y="300">예</text>
+    <text x="839" y="418">예</text>
+    <text x="839" y="536">예</text>
+    <text x="839" y="654">예</text>
+    <text x="839" y="772">예</text>
+    <text x="839" y="890">예</text>
+  </g>
+
+  <!-- answer boxes -->
+  <g stroke-width="3">
+    <rect x="895" y="160" width="240" height="64" rx="12" fill="#e2e8f0" stroke="#475569"/>
+    <rect x="895" y="278" width="240" height="64" rx="12" fill="#dbeafe" stroke="#1d4ed8"/>
+    <rect x="895" y="396" width="240" height="64" rx="12" fill="#ffedd5" stroke="#c2410c"/>
+    <rect x="895" y="514" width="240" height="64" rx="12" fill="#ccfbf1" stroke="#0f766e"/>
+    <rect x="895" y="632" width="240" height="64" rx="12" fill="#ccfbf1" stroke="#0f766e"/>
+    <rect x="895" y="750" width="240" height="64" rx="12" fill="#fef3c7" stroke="#a16207"/>
+    <rect x="895" y="868" width="240" height="64" rx="12" fill="#fef3c7" stroke="#a16207"/>
+  </g>
+  <g font-size="24" font-weight="700" text-anchor="middle">
+    <text x="1015" y="200" font-size="20" fill="#334155">그 프로젝트의 언어</text>
+    <text x="1015" y="319" fill="#1e3a8a">C</text>
+    <text x="1015" y="437" fill="#9a3412">Rust</text>
+    <text x="1015" y="555" fill="#115e59">Go</text>
+    <text x="1015" y="673" fill="#115e59">Go</text>
+    <text x="1015" y="791" fill="#854d0e">Zig</text>
+    <text x="1015" y="909" fill="#854d0e">Zig</text>
+  </g>
+</svg>
