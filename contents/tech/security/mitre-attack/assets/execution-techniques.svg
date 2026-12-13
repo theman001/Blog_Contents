@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="530" viewBox="0 0 1200 530" font-family="sans-serif">
+<rect width="1200" height="530" fill="#f8fafc"/>
+<text x="600.0" y="50" text-anchor="middle" font-size="26" font-weight="bold" fill="#0f172a">실행(Execution, TA0002) 기법 지도</text>
+<text x="600.0" y="84" text-anchor="middle" font-size="17" fill="#475569">ATT&amp;CK v20.1 Enterprise · 기법 22개 · 하위 기법 44개</text>
+<rect x="40" y="112" width="360" height="164" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<path d="M40 148 H400" stroke="#2563eb" stroke-width="1.5"/>
+<text x="52" y="140" font-size="18" font-weight="bold" fill="#1e3a8a">인터프리터·API</text>
+<text x="52" y="174" font-size="16" font-weight="bold" fill="#1e3a8a">T1059 명령·스크립트 인터프리터</text>
+<text x="52" y="201" font-size="16" fill="#1e3a8a">T1106 네이티브 API</text>
+<text x="52" y="228" font-size="16" fill="#1e3a8a">T1129 공유 모듈</text>
+<text x="52" y="255" font-size="16" fill="#1e3a8a">T1559 프로세스 간 통신</text>
+<rect x="40" y="296" width="360" height="164" rx="10" fill="#ffe4e6" stroke="#e11d48" stroke-width="2"/>
+<path d="M40 332 H400" stroke="#e11d48" stroke-width="1.5"/>
+<text x="52" y="324" font-size="18" font-weight="bold" fill="#881337">클라우드·파이프라인·AI</text>
+<text x="52" y="358" font-size="16" fill="#881337">T1648 서버리스 실행</text>
+<text x="52" y="385" font-size="16" fill="#881337">T1677 오염된 파이프라인 실행</text>
+<text x="52" y="412" font-size="16" fill="#881337">T1698 간접 프롬프트 인젝션</text>
+<text x="52" y="439" font-size="16" fill="#881337">T1699 직접 프롬프트 인젝션</text>
+<rect x="420" y="112" width="360" height="137" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<path d="M420 148 H780" stroke="#16a34a" stroke-width="1.5"/>
+<text x="432" y="140" font-size="18" font-weight="bold" fill="#14532d">사용자·클라이언트</text>
+<text x="432" y="174" font-size="16" font-weight="bold" fill="#14532d">T1204 사용자 실행</text>
+<text x="432" y="201" font-size="16" fill="#14532d">T1203 클라이언트 실행용 익스플로잇</text>
+<text x="432" y="228" font-size="16" fill="#14532d">T1674 입력 주입</text>
+<rect x="420" y="269" width="360" height="191" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<path d="M420 305 H780" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="432" y="297" font-size="18" font-weight="bold" fill="#4c1d95">관리·배포 도구</text>
+<text x="432" y="331" font-size="16" fill="#4c1d95">T1072 소프트웨어 배포 도구 *</text>
+<text x="432" y="358" font-size="16" fill="#4c1d95">T1651 클라우드 관리 명령</text>
+<text x="432" y="385" font-size="16" fill="#4c1d95">T1675 ESXi 관리 명령</text>
+<text x="432" y="412" font-size="16" fill="#4c1d95">T1609 컨테이너 관리 명령</text>
+<text x="432" y="439" font-size="16" fill="#4c1d95">T1610 컨테이너 배포</text>
+<rect x="800" y="112" width="360" height="218" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<path d="M800 148 H1160" stroke="#d97706" stroke-width="1.5"/>
+<text x="812" y="140" font-size="18" font-weight="bold" fill="#78350f">OS 기능 악용</text>
+<text x="812" y="174" font-size="16" fill="#78350f">T1047 WMI</text>
+<text x="812" y="201" font-size="16" font-weight="bold" fill="#78350f">T1053 예약 작업 *</text>
+<text x="812" y="228" font-size="16" fill="#78350f">T1569 시스템 서비스</text>
+<text x="812" y="255" font-size="16" fill="#78350f">T1197 BITS 작업 *</text>
+<text x="812" y="282" font-size="16" fill="#78350f">T1127 신뢰된 개발자 유틸리티 프록시 실행 *</text>
+<text x="812" y="309" font-size="16" fill="#78350f">T1574 실행 흐름 가로채기 *</text>
+<text x="40" y="502" font-size="15" fill="#475569">굵은 글씨: ATT&amp;CK 데이터에 사용 그룹이 가장 많이 기록된 기법 3개 · *: 다른 전술에도 속하는 기법</text>
+</svg>
