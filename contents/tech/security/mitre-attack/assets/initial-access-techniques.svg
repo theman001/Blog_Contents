@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="449" viewBox="0 0 1200 449" font-family="sans-serif">
+<rect width="1200" height="449" fill="#f8fafc"/>
+<text x="600.0" y="50" text-anchor="middle" font-size="26" font-weight="bold" fill="#0f172a">초기 접근(Initial Access, TA0001) 기법 지도</text>
+<text x="600.0" y="84" text-anchor="middle" font-size="17" fill="#475569">ATT&amp;CK v20.1 Enterprise · 기법 11개 · 하위 기법 11개</text>
+<rect x="40" y="112" width="360" height="110" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<path d="M40 148 H400" stroke="#2563eb" stroke-width="1.5"/>
+<text x="52" y="140" font-size="18" font-weight="bold" fill="#1e3a8a">사용자를 노림</text>
+<text x="52" y="174" font-size="16" font-weight="bold" fill="#1e3a8a">T1566 피싱</text>
+<text x="52" y="201" font-size="16" fill="#1e3a8a">T1189 드라이브 바이 침해</text>
+<rect x="40" y="242" width="360" height="137" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<path d="M40 278 H400" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="52" y="270" font-size="18" font-weight="bold" fill="#4c1d95">신뢰·자격 증명</text>
+<text x="52" y="304" font-size="16" font-weight="bold" fill="#4c1d95">T1078 유효한 계정 *</text>
+<text x="52" y="331" font-size="16" fill="#4c1d95">T1199 신뢰 관계</text>
+<text x="52" y="358" font-size="16" fill="#4c1d95">T1195 공급망 침해</text>
+<rect x="420" y="112" width="360" height="110" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<path d="M420 148 H780" stroke="#16a34a" stroke-width="1.5"/>
+<text x="432" y="140" font-size="18" font-weight="bold" fill="#14532d">외부에 노출된 서비스</text>
+<text x="432" y="174" font-size="16" font-weight="bold" fill="#14532d">T1190 공개 애플리케이션 익스플로잇</text>
+<text x="432" y="201" font-size="16" fill="#14532d">T1133 외부 원격 서비스 *</text>
+<rect x="800" y="112" width="360" height="164" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<path d="M800 148 H1160" stroke="#d97706" stroke-width="1.5"/>
+<text x="812" y="140" font-size="18" font-weight="bold" fill="#78350f">네트워크·물리 경로</text>
+<text x="812" y="174" font-size="16" fill="#78350f">T1669 와이파이 네트워크</text>
+<text x="812" y="201" font-size="16" fill="#78350f">T1659 콘텐츠 주입 *</text>
+<text x="812" y="228" font-size="16" fill="#78350f">T1200 하드웨어 추가</text>
+<text x="812" y="255" font-size="16" fill="#78350f">T1091 이동식 미디어를 통한 복제 *</text>
+<text x="40" y="421" font-size="15" fill="#475569">굵은 글씨: ATT&amp;CK 데이터에 사용 그룹이 가장 많이 기록된 기법 3개 · *: 다른 전술에도 속하는 기법</text>
+</svg>
