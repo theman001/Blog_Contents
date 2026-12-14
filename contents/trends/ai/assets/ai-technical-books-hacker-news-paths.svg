@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="580" viewBox="0 0 1200 580" font-family="sans-serif">
+  <defs>
+    <marker id="arrow-navy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2B4C7E"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#B23A2E"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="580" fill="#F7F9FC"/>
+  <text x="600" y="48" text-anchor="middle" font-size="26" font-weight="700" fill="#1B2A41">AI 기술 서적을 읽는 두 가지 순서</text>
+
+  <!-- Lane 1: bottom-up -->
+  <text x="40" y="104" font-size="19" font-weight="700" fill="#2B4C7E">경로 1. 기초부터 올라가기 (수학 → LLM)</text>
+  <g font-size="17" fill="#1B2A41" text-anchor="middle">
+    <rect x="40" y="122" width="250" height="124" rx="12" fill="#FFFFFF" stroke="#2B4C7E" stroke-width="2"/>
+    <text x="165" y="160" font-weight="700" font-size="19">수학 기초</text>
+    <text x="165" y="192">선형대수·미적분·확률</text>
+    <text x="165" y="222" fill="#4A5568">Goodfellow 1부</text>
+
+    <rect x="330" y="122" width="250" height="124" rx="12" fill="#FFFFFF" stroke="#2B4C7E" stroke-width="2"/>
+    <text x="455" y="160" font-weight="700" font-size="19">고전 머신러닝</text>
+    <text x="455" y="192">회귀·분류·정규화</text>
+    <text x="455" y="222" fill="#4A5568">ISL, ESL</text>
+
+    <rect x="620" y="122" width="250" height="124" rx="12" fill="#FFFFFF" stroke="#2B4C7E" stroke-width="2"/>
+    <text x="745" y="160" font-weight="700" font-size="19">딥러닝</text>
+    <text x="745" y="192">신경망의 구조와 학습</text>
+    <text x="745" y="222" fill="#4A5568">UDL, Chollet, D2L</text>
+
+    <rect x="910" y="122" width="250" height="124" rx="12" fill="#FFFFFF" stroke="#2B4C7E" stroke-width="2"/>
+    <text x="1035" y="160" font-weight="700" font-size="19">LLM</text>
+    <text x="1035" y="192">트랜스포머·사전학습</text>
+    <text x="1035" y="222" fill="#4A5568">Raschka, SLP3</text>
+  </g>
+  <g stroke="#2B4C7E" stroke-width="3" marker-end="url(#arrow-navy)">
+    <line x1="292" y1="184" x2="326" y2="184"/>
+    <line x1="582" y1="184" x2="616" y2="184"/>
+    <line x1="872" y1="184" x2="906" y2="184"/>
+  </g>
+
+  <!-- Lane 2: top-down -->
+  <text x="40" y="318" font-size="19" font-weight="700" fill="#B23A2E">경로 2. LLM부터 만들고 기초로 돌아가기</text>
+  <g font-size="17" fill="#1B2A41" text-anchor="middle">
+    <rect x="40" y="336" width="250" height="124" rx="12" fill="#FFFFFF" stroke="#B23A2E" stroke-width="2"/>
+    <text x="165" y="374" font-weight="700" font-size="19">LLM 구현서 정독</text>
+    <text x="165" y="406">처음부터 끝까지</text>
+    <text x="165" y="436" fill="#4A5568">Raschka</text>
+
+    <rect x="330" y="336" width="250" height="124" rx="12" fill="#FFFFFF" stroke="#B23A2E" stroke-width="2"/>
+    <text x="455" y="374" font-weight="700" font-size="19">직접 구현</text>
+    <text x="455" y="406">공개 가중치 LLM을</text>
+    <text x="455" y="436">PyTorch로 다시 짜기</text>
+
+    <rect x="620" y="336" width="250" height="124" rx="12" fill="#FFFFFF" stroke="#B23A2E" stroke-width="2"/>
+    <text x="745" y="374" font-weight="700" font-size="19">기초로 돌아가기</text>
+    <text x="745" y="406">역전파·경사 하강법</text>
+    <text x="745" y="436" fill="#4A5568">UDL, Goodfellow</text>
+
+    <rect x="910" y="336" width="250" height="124" rx="12" fill="#FFFFFF" stroke="#B23A2E" stroke-width="2" stroke-dasharray="8 6"/>
+    <text x="1035" y="374" font-weight="700" font-size="19">LLM 밖의 AI (선택)</text>
+    <text x="1035" y="406">강화학습·고전 AI</text>
+    <text x="1035" y="436" fill="#4A5568">Sutton &amp; Barto, AIMA</text>
+  </g>
+  <g stroke="#B23A2E" stroke-width="3" marker-end="url(#arrow-red)">
+    <line x1="292" y1="398" x2="326" y2="398"/>
+    <line x1="582" y1="398" x2="616" y2="398"/>
+    <line x1="872" y1="398" x2="906" y2="398"/>
+  </g>
+
+  <text x="40" y="520" font-size="16" fill="#4A5568">회색 글씨: 그 단계에서 Hacker News 스레드에 자주 나온 책</text>
+  <text x="40" y="548" font-size="16" fill="#4A5568">점선 칸: LLM 밖으로 넓히고 싶을 때만 거치는 단계</text>
+</svg>
