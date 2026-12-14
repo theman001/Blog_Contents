@@ -68,6 +68,6 @@
     <line x1="872" y1="398" x2="906" y2="398"/>
   </g>
 
-  <text x="40" y="520" font-size="16" fill="#4A5568">회색 글씨: 그 단계에서 Hacker News 스레드에 자주 나온 책</text>
+  <text x="40" y="520" font-size="16" fill="#4A5568">회색 글씨: 그 단계에서 읽을 책</text>
   <text x="40" y="548" font-size="16" fill="#4A5568">점선 칸: LLM 밖으로 넓히고 싶을 때만 거치는 단계</text>
 </svg>
