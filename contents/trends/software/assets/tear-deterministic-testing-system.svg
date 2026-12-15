@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="sans-serif">
+  <defs>
+    <marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#1b2330"/>
+    </marker>
+    <marker id="ahs" markerWidth="10" markerHeight="10" refX="0" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M8,0 L0,3 L8,6 Z" fill="#1b2330"/>
+    </marker>
+    <marker id="ahr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#c2410c"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="640" fill="#f4f5f7"/>
+
+  <!-- test -->
+  <rect x="330" y="30" width="540" height="96" rx="10" fill="#e2f4ec" stroke="#1f9d6b" stroke-width="2"/>
+  <text x="600" y="66" text-anchor="middle" font-size="20" fill="#1b2330">테스트(*.system.ts)</text>
+  <text x="600" y="96" text-anchor="middle" font-size="15" fill="#3a4151">choices · act · reply · check, 각 앱의 스냅숏과 열린 호출을 읽는다</text>
+
+  <line x1="600" y1="126" x2="600" y2="170" stroke="#1b2330" stroke-width="2.5" marker-end="url(#ah)"/>
+  <text x="614" y="154" font-size="15" fill="#3a4151">동작, 대역 응답, 시간 진행</text>
+
+  <!-- tear -->
+  <rect x="330" y="176" width="540" height="262" rx="14" fill="#eef1f6" stroke="#2f6fed" stroke-width="2.5"/>
+  <text x="600" y="212" text-anchor="middle" font-size="22" fill="#1b2330">Tear</text>
+  <text x="600" y="238" text-anchor="middle" font-size="15" fill="#3a4151">앱들의 유일한 네트워크 · 시계 · 스케줄러</text>
+
+  <rect x="352" y="258" width="160" height="110" rx="10" fill="#e3ecfd" stroke="#2f6fed" stroke-width="2"/>
+  <text x="432" y="292" text-anchor="middle" font-size="18" fill="#1b2330">네트워크</text>
+  <text x="432" y="320" text-anchor="middle" font-size="14" fill="#3a4151">메시지를 어떤</text>
+  <text x="432" y="342" text-anchor="middle" font-size="14" fill="#3a4151">순서로 배달할지</text>
+
+  <rect x="520" y="258" width="160" height="110" rx="10" fill="#e3ecfd" stroke="#2f6fed" stroke-width="2"/>
+  <text x="600" y="292" text-anchor="middle" font-size="18" fill="#1b2330">시계</text>
+  <text x="600" y="320" text-anchor="middle" font-size="14" fill="#3a4151">가상 시간을</text>
+  <text x="600" y="342" text-anchor="middle" font-size="14" fill="#3a4151">얼마나 흘릴지</text>
+
+  <rect x="688" y="258" width="160" height="110" rx="10" fill="#e3ecfd" stroke="#2f6fed" stroke-width="2"/>
+  <text x="768" y="292" text-anchor="middle" font-size="18" fill="#1b2330">스케줄러</text>
+  <text x="768" y="320" text-anchor="middle" font-size="14" fill="#3a4151">앱 안의 작업을</text>
+  <text x="768" y="342" text-anchor="middle" font-size="14" fill="#3a4151">어떤 순서로 돌릴지</text>
+
+  <text x="600" y="410" text-anchor="middle" font-size="15" fill="#1b2330">같은 시드와 같은 테스트 → 같은 실행</text>
+
+  <!-- client -->
+  <rect x="40" y="220" width="230" height="170" rx="10" fill="#ffffff" stroke="#8a93a6" stroke-width="2"/>
+  <text x="155" y="262" text-anchor="middle" font-size="20" fill="#1b2330">클라이언트 앱</text>
+  <text x="155" y="292" text-anchor="middle" font-size="15" fill="#3a4151">프로세스 호스트</text>
+  <text x="155" y="326" text-anchor="middle" font-size="14" fill="#3a4151">예: 브라우저 페이지,</text>
+  <text x="155" y="348" text-anchor="middle" font-size="14" fill="#3a4151">WebSocket 클라이언트</text>
+
+  <line x1="276" y1="305" x2="324" y2="305" stroke="#1b2330" stroke-width="2.5" marker-start="url(#ahs)" marker-end="url(#ah)"/>
+
+  <!-- server -->
+  <rect x="930" y="160" width="230" height="140" rx="10" fill="#ffffff" stroke="#8a93a6" stroke-width="2"/>
+  <text x="1045" y="200" text-anchor="middle" font-size="20" fill="#1b2330">서버 앱</text>
+  <text x="1045" y="230" text-anchor="middle" font-size="15" fill="#3a4151">프로세스 호스트</text>
+  <text x="1045" y="262" text-anchor="middle" font-size="14" fill="#3a4151">예: API 서버, Worker,</text>
+  <text x="1045" y="284" text-anchor="middle" font-size="14" fill="#3a4151">Durable Object</text>
+
+  <line x1="876" y1="250" x2="924" y2="235" stroke="#1b2330" stroke-width="2.5" marker-start="url(#ahs)" marker-end="url(#ah)"/>
+
+  <!-- fake service -->
+  <rect x="930" y="330" width="230" height="140" rx="10" fill="#ece7fe" stroke="#7a5af5" stroke-width="2"/>
+  <text x="1045" y="370" text-anchor="middle" font-size="20" fill="#1b2330">외부 서비스 대역</text>
+  <text x="1045" y="400" text-anchor="middle" font-size="15" fill="#3a4151">LLM API · 결제 · OAuth</text>
+  <text x="1045" y="432" text-anchor="middle" font-size="14" fill="#3a4151">응답 · 청크 · 끊기를</text>
+  <text x="1045" y="454" text-anchor="middle" font-size="14" fill="#3a4151">테스트가 정한다</text>
+
+  <line x1="876" y1="380" x2="924" y2="395" stroke="#1b2330" stroke-width="2.5" marker-start="url(#ahs)" marker-end="url(#ah)"/>
+
+  <!-- escape -->
+  <path d="M155,390 L155,560 L404,560" fill="none" stroke="#c2410c" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#ahr)"/>
+  <text x="170" y="480" font-size="15" fill="#c2410c">Tear를 거치지 않은 접근</text>
+
+  <rect x="410" y="500" width="460" height="110" rx="10" fill="#fdecdf" stroke="#c2410c" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="640" y="540" text-anchor="middle" font-size="18" fill="#1b2330">실제 네트워크 · 시계 · 난수</text>
+  <text x="640" y="570" text-anchor="middle" font-size="15" fill="#3a4151">닿으면 unhooked-traffic, unhooked-time</text>
+  <text x="640" y="594" text-anchor="middle" font-size="15" fill="#3a4151">실패로 호출 위치와 함께 보고</text>
+</svg>
