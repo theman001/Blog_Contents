@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="584" viewBox="0 0 1200 584" font-family="sans-serif">
+<rect width="1200" height="584" fill="#f8fafc"/>
+<text x="600.0" y="50" text-anchor="middle" font-size="26" font-weight="bold" fill="#0f172a">지속성(Persistence, TA0003) 기법 지도</text>
+<text x="600.0" y="84" text-anchor="middle" font-size="17" fill="#475569">ATT&amp;CK v20.1 Enterprise · 기법 22개 · 하위 기법 91개</text>
+<rect x="40" y="112" width="360" height="164" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<path d="M40 148 H400" stroke="#2563eb" stroke-width="1.5"/>
+<text x="52" y="140" font-size="18" font-weight="bold" fill="#1e3a8a">부팅·로그온 시 자동 실행</text>
+<text x="52" y="174" font-size="16" font-weight="bold" fill="#1e3a8a">T1547 부팅·로그온 자동 실행 *</text>
+<text x="52" y="201" font-size="16" fill="#1e3a8a">T1037 부팅·로그온 초기화 스크립트 *</text>
+<text x="52" y="228" font-size="16" fill="#1e3a8a">T1542 OS 이전 부팅 *</text>
+<text x="52" y="255" font-size="16" fill="#1e3a8a">T1653 전원 설정</text>
+<rect x="40" y="296" width="360" height="218" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<path d="M40 332 H400" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="52" y="324" font-size="18" font-weight="bold" fill="#4c1d95">소프트웨어·이미지 변조</text>
+<text x="52" y="358" font-size="16" fill="#4c1d95">T1505 서버 소프트웨어 구성 요소</text>
+<text x="52" y="385" font-size="16" fill="#4c1d95">T1137 Office 애플리케이션 시작</text>
+<text x="52" y="412" font-size="16" fill="#4c1d95">T1176 소프트웨어 확장</text>
+<text x="52" y="439" font-size="16" fill="#4c1d95">T1554 호스트 소프트웨어 바이너리 변조</text>
+<text x="52" y="466" font-size="16" fill="#4c1d95">T1525 내부 이미지 이식</text>
+<text x="52" y="493" font-size="16" fill="#4c1d95">T1112 레지스트리 수정 *</text>
+<rect x="420" y="112" width="360" height="164" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<path d="M420 148 H780" stroke="#16a34a" stroke-width="1.5"/>
+<text x="432" y="140" font-size="18" font-weight="bold" fill="#14532d">예약·서비스·이벤트</text>
+<text x="432" y="174" font-size="16" font-weight="bold" fill="#14532d">T1053 예약 작업 *</text>
+<text x="432" y="201" font-size="16" fill="#14532d">T1543 시스템 프로세스 생성·수정 *</text>
+<text x="432" y="228" font-size="16" fill="#14532d">T1546 이벤트 트리거 실행 *</text>
+<text x="432" y="255" font-size="16" fill="#14532d">T1197 BITS 작업 *</text>
+<rect x="420" y="296" width="360" height="137" rx="10" fill="#ffe4e6" stroke="#e11d48" stroke-width="2"/>
+<path d="M420 332 H780" stroke="#e11d48" stroke-width="1.5"/>
+<text x="432" y="324" font-size="18" font-weight="bold" fill="#881337">원격 접근 유지</text>
+<text x="432" y="358" font-size="16" fill="#881337">T1133 외부 원격 서비스 *</text>
+<text x="432" y="385" font-size="16" fill="#881337">T1205 트래픽 시그널링 *</text>
+<text x="432" y="412" font-size="16" fill="#881337">T1668 배타적 통제</text>
+<rect x="800" y="112" width="360" height="191" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<path d="M800 148 H1160" stroke="#d97706" stroke-width="1.5"/>
+<text x="812" y="140" font-size="18" font-weight="bold" fill="#78350f">계정·인증</text>
+<text x="812" y="174" font-size="16" font-weight="bold" fill="#78350f">T1078 유효한 계정 *</text>
+<text x="812" y="201" font-size="16" fill="#78350f">T1098 계정 조작 *</text>
+<text x="812" y="228" font-size="16" fill="#78350f">T1136 계정 생성</text>
+<text x="812" y="255" font-size="16" fill="#78350f">T1556 인증 과정 수정 *</text>
+<text x="812" y="282" font-size="16" fill="#78350f">T1671 클라우드 애플리케이션 연동</text>
+<text x="40" y="556" font-size="15" fill="#475569">굵은 글씨: ATT&amp;CK 데이터에 사용 그룹이 가장 많이 기록된 기법 3개 · *: 다른 전술에도 속하는 기법</text>
+</svg>
