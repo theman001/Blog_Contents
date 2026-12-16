@@ -150,7 +150,7 @@ xdg-user-dirs: /etc/xdg/autostart/xdg-user-dirs.desktop
 | 최근 추가 | 배타적 통제 T1668, 클라우드 애플리케이션 연동 T1671(v17) |
 | 대응 | 자동 실행 위치의 변경 기록 탐지, 서비스·웹 디렉터리 쓰기 권한 제한, 드라이버 서명 강제, 침해 대응 시 키·웹 셸·OAuth 연동까지 점검 |
 
-지속성 기법 가운데 7개가 권한 상승 전술에도 속하는 것처럼, 자리를 잡은 공격자는 다음으로 더 높은 권한을 노린다. 다음 글에서는 이 단계를 다루는 권한 상승(Privilege Escalation) 전술을 살펴본다.
+지속성 기법 가운데 7개가 권한 상승 전술에도 속하는 것처럼, 자리를 잡은 공격자는 다음으로 더 높은 권한을 노린다. 다음 글에서는 이 단계를 다루는 [권한 상승(Privilege Escalation) 전술](/posts/tech/security/mitre-attack/privilege-escalation)을 살펴본다.
 
 ## 출처
 

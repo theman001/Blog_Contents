@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="449" viewBox="0 0 1200 449" font-family="sans-serif">
+<rect width="1200" height="449" fill="#f8fafc"/>
+<text x="600.0" y="50" text-anchor="middle" font-size="26" font-weight="bold" fill="#0f172a">권한 상승(Privilege Escalation, TA0004) 기법 지도</text>
+<text x="600.0" y="84" text-anchor="middle" font-size="17" fill="#475569">ATT&amp;CK v20.1 Enterprise · 기법 13개 · 하위 기법 83개</text>
+<rect x="40" y="112" width="360" height="137" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<path d="M40 148 H400" stroke="#2563eb" stroke-width="1.5"/>
+<text x="52" y="140" font-size="18" font-weight="bold" fill="#1e3a8a">취약점·제어 우회</text>
+<text x="52" y="174" font-size="16" fill="#1e3a8a">T1068 권한 상승용 익스플로잇</text>
+<text x="52" y="201" font-size="16" fill="#1e3a8a">T1548 권한 상승 제어 악용</text>
+<text x="52" y="228" font-size="16" fill="#1e3a8a">T1611 호스트로 탈출</text>
+<rect x="420" y="112" width="360" height="110" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<path d="M420 148 H780" stroke="#16a34a" stroke-width="1.5"/>
+<text x="432" y="140" font-size="18" font-weight="bold" fill="#14532d">토큰·프로세스</text>
+<text x="432" y="174" font-size="16" fill="#14532d">T1134 액세스 토큰 조작 *</text>
+<text x="432" y="201" font-size="16" fill="#14532d">T1055 프로세스 인젝션 *</text>
+<rect x="420" y="242" width="360" height="137" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<path d="M420 278 H780" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="432" y="270" font-size="18" font-weight="bold" fill="#4c1d95">계정·정책</text>
+<text x="432" y="304" font-size="16" font-weight="bold" fill="#4c1d95">T1078 유효한 계정 *</text>
+<text x="432" y="331" font-size="16" fill="#4c1d95">T1098 계정 조작 *</text>
+<text x="432" y="358" font-size="16" fill="#4c1d95">T1484 도메인·테넌트 정책 수정 *</text>
+<rect x="800" y="112" width="360" height="191" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<path d="M800 148 H1160" stroke="#d97706" stroke-width="1.5"/>
+<text x="812" y="140" font-size="18" font-weight="bold" fill="#78350f">높은 권한의 자동 실행</text>
+<text x="812" y="174" font-size="16" fill="#78350f">T1037 부팅·로그온 초기화 스크립트 *</text>
+<text x="812" y="201" font-size="16" font-weight="bold" fill="#78350f">T1053 예약 작업 *</text>
+<text x="812" y="228" font-size="16" fill="#78350f">T1543 시스템 프로세스 생성·수정 *</text>
+<text x="812" y="255" font-size="16" fill="#78350f">T1546 이벤트 트리거 실행 *</text>
+<text x="812" y="282" font-size="16" font-weight="bold" fill="#78350f">T1547 부팅·로그온 자동 실행 *</text>
+<text x="40" y="421" font-size="15" fill="#475569">굵은 글씨: ATT&amp;CK 데이터에 사용 그룹이 가장 많이 기록된 기법 3개 · *: 다른 전술에도 속하는 기법</text>
+</svg>
