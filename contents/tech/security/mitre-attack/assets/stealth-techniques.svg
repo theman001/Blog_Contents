@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="638" viewBox="0 0 1200 638" font-family="sans-serif">
+<rect width="1200" height="638" fill="#f8fafc"/>
+<text x="600.0" y="50" text-anchor="middle" font-size="26" font-weight="bold" fill="#0f172a">은닉(Stealth, TA0005) 기법 지도</text>
+<text x="600.0" y="84" text-anchor="middle" font-size="17" fill="#475569">ATT&amp;CK v20.1 Enterprise · 기법 31개 · 하위 기법 120개</text>
+<rect x="40" y="112" width="360" height="191" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<path d="M40 148 H400" stroke="#2563eb" stroke-width="1.5"/>
+<text x="52" y="140" font-size="18" font-weight="bold" fill="#1e3a8a">정상으로 위장</text>
+<text x="52" y="174" font-size="16" font-weight="bold" fill="#1e3a8a">T1036 위장</text>
+<text x="52" y="201" font-size="16" font-weight="bold" fill="#1e3a8a">T1078 유효한 계정 *</text>
+<text x="52" y="228" font-size="16" fill="#1e3a8a">T1134 액세스 토큰 조작 *</text>
+<text x="52" y="255" font-size="16" fill="#1e3a8a">T1684 사회공학</text>
+<text x="52" y="282" font-size="16" fill="#1e3a8a">T1696 자동화 방지 회피</text>
+<rect x="40" y="323" width="360" height="218" rx="10" fill="#ffe4e6" stroke="#e11d48" stroke-width="2"/>
+<path d="M40 359 H400" stroke="#e11d48" stroke-width="1.5"/>
+<text x="52" y="351" font-size="18" font-weight="bold" fill="#881337">흔적·자원 숨기기</text>
+<text x="52" y="385" font-size="16" fill="#881337">T1564 아티팩트 숨기기</text>
+<text x="52" y="412" font-size="16" fill="#881337">T1070 흔적 제거</text>
+<text x="52" y="439" font-size="16" fill="#881337">T1205 트래픽 시그널링 *</text>
+<text x="52" y="466" font-size="16" fill="#881337">T1006 볼륨 직접 접근</text>
+<text x="52" y="493" font-size="16" fill="#881337">T1535 미사용 클라우드 리전</text>
+<text x="52" y="520" font-size="16" fill="#881337">T1612 호스트에서 이미지 빌드</text>
+<rect x="420" y="112" width="360" height="164" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<path d="M420 148 H780" stroke="#16a34a" stroke-width="1.5"/>
+<text x="432" y="140" font-size="18" font-weight="bold" fill="#14532d">난독화</text>
+<text x="432" y="174" font-size="16" font-weight="bold" fill="#14532d">T1027 파일·정보 난독화</text>
+<text x="432" y="201" font-size="16" fill="#14532d">T1140 난독화 해제·디코딩</text>
+<text x="432" y="228" font-size="16" fill="#14532d">T1220 XSL 스크립트 처리</text>
+<text x="432" y="255" font-size="16" fill="#14532d">T1221 템플릿 인젝션</text>
+<rect x="420" y="296" width="360" height="164" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<path d="M420 332 H780" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="432" y="324" font-size="18" font-weight="bold" fill="#4c1d95">메모리·부팅 영역 은신</text>
+<text x="432" y="358" font-size="16" fill="#4c1d95">T1055 프로세스 인젝션 *</text>
+<text x="432" y="385" font-size="16" fill="#4c1d95">T1620 반사형 코드 로딩</text>
+<text x="432" y="412" font-size="16" fill="#4c1d95">T1014 루트킷</text>
+<text x="432" y="439" font-size="16" fill="#4c1d95">T1542 OS 이전 부팅 *</text>
+<rect x="800" y="112" width="360" height="218" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<path d="M800 148 H1160" stroke="#d97706" stroke-width="1.5"/>
+<text x="812" y="140" font-size="18" font-weight="bold" fill="#78350f">신뢰된 프로그램 경유 실행</text>
+<text x="812" y="174" font-size="16" fill="#78350f">T1218 시스템 바이너리 프록시 실행</text>
+<text x="812" y="201" font-size="16" fill="#78350f">T1216 시스템 스크립트 프록시 실행</text>
+<text x="812" y="228" font-size="16" fill="#78350f">T1127 신뢰된 개발자 유틸리티 프록시 실행 *</text>
+<text x="812" y="255" font-size="16" fill="#78350f">T1202 간접 명령 실행</text>
+<text x="812" y="282" font-size="16" fill="#78350f">T1197 BITS 작업 *</text>
+<text x="812" y="309" font-size="16" fill="#78350f">T1574 실행 흐름 가로채기 *</text>
+<rect x="800" y="350" width="360" height="218" rx="10" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<path d="M800 386 H1160" stroke="#0d9488" stroke-width="1.5"/>
+<text x="812" y="378" font-size="18" font-weight="bold" fill="#134e4a">분석·탐지 회피</text>
+<text x="812" y="412" font-size="16" fill="#134e4a">T1497 가상화·샌드박스 회피 *</text>
+<text x="812" y="439" font-size="16" fill="#134e4a">T1622 디버거 회피 *</text>
+<text x="812" y="466" font-size="16" fill="#134e4a">T1480 실행 가드레일</text>
+<text x="812" y="493" font-size="16" fill="#134e4a">T1678 실행 지연</text>
+<text x="812" y="520" font-size="16" fill="#134e4a">T1679 선택적 제외</text>
+<text x="812" y="547" font-size="16" fill="#134e4a">T1211 은닉용 익스플로잇</text>
+<text x="40" y="610" font-size="15" fill="#475569">굵은 글씨: ATT&amp;CK 데이터에 사용 그룹이 가장 많이 기록된 기법 3개 · *: 다른 전술에도 속하는 기법</text>
+</svg>
