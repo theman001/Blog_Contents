@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="640" fill="#f8fafc"/>
+  <text x="600" y="50" text-anchor="middle" font-size="30" font-weight="700" fill="#0f172a">서브에이전트의 컨텍스트 분리</text>
+
+  <!-- main agent context -->
+  <text x="270" y="100" text-anchor="middle" font-size="22" font-weight="700" fill="#1d4ed8">메인 에이전트 컨텍스트</text>
+  <rect x="70" y="118" width="400" height="430" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="3"/>
+  <g font-size="18" text-anchor="middle" fill="#0f172a">
+    <rect x="90" y="138" width="360" height="56" rx="8" fill="#dbeafe"/>
+    <text x="270" y="173">시스템 프롬프트</text>
+    <rect x="90" y="206" width="360" height="80" rx="8" fill="#dbeafe"/>
+    <text x="270" y="253">사용자와의 대화 기록</text>
+    <rect x="90" y="298" width="360" height="80" rx="8" fill="#dbeafe"/>
+    <text x="270" y="345">지금까지의 작업 기록</text>
+    <rect x="90" y="390" width="360" height="44" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+    <text x="270" y="419" font-weight="700" fill="#166534">서브에이전트의 요약 (몇 줄)</text>
+    <rect x="90" y="446" width="360" height="86" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8 6"/>
+    <text x="270" y="495" fill="#475569">남은 공간</text>
+  </g>
+
+  <!-- sub agent context -->
+  <text x="930" y="100" text-anchor="middle" font-size="22" font-weight="700" fill="#6d28d9">서브에이전트 컨텍스트</text>
+  <rect x="730" y="118" width="400" height="430" rx="14" fill="#ffffff" stroke="#7c3aed" stroke-width="3"/>
+  <g font-size="18" text-anchor="middle" fill="#0f172a">
+    <rect x="750" y="138" width="360" height="44" rx="8" fill="#ede9fe"/>
+    <text x="930" y="167">서브에이전트용 시스템 프롬프트</text>
+    <rect x="750" y="192" width="360" height="44" rx="8" fill="#ede9fe"/>
+    <text x="930" y="221">작업 지시문</text>
+    <rect x="750" y="248" width="360" height="226" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2" stroke-dasharray="8 6"/>
+    <text x="930" y="284" fill="#78350f">파일 읽기 결과</text>
+    <text x="930" y="318" fill="#78350f">검색(grep) 결과</text>
+    <text x="930" y="352" fill="#78350f">도구 호출과 출력</text>
+    <text x="930" y="386" fill="#78350f">… 수천~수만 토큰</text>
+    <text x="930" y="440" font-size="17" font-weight="700" fill="#92400e">탐색 기록: 작업이 끝나면 버려진다</text>
+    <rect x="750" y="486" width="360" height="44" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+    <text x="930" y="515" font-weight="700" fill="#166534">최종 응답</text>
+  </g>
+
+  <!-- arrows -->
+  <line x1="480" y1="214" x2="720" y2="214" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="600" y="198" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">① 작업 지시문만 전달</text>
+  <path d="M720,508 C640,508 600,412 480,412" fill="none" stroke="#16a34a" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="600" y="530" text-anchor="middle" font-size="17" font-weight="700" fill="#166534">② 최종 응답만 반환</text>
+
+  <text x="600" y="600" text-anchor="middle" font-size="19" fill="#334155">서브에이전트는 메인 대화 기록을 보지 못하고, 메인 에이전트는 탐색 기록을 받지 않는다</text>
+</svg>

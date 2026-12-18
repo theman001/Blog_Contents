@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" font-family="sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="660" fill="#f8fafc"/>
+  <text x="600" y="50" text-anchor="middle" font-size="30" font-weight="700" fill="#0f172a">도구형 위임과 핸드오프</text>
+
+  <!-- left panel -->
+  <rect x="40" y="80" width="540" height="540" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="310" y="122" text-anchor="middle" font-size="24" font-weight="700" fill="#1d4ed8">도구형 위임 (agents as tools)</text>
+  <g font-size="18" text-anchor="middle" fill="#0f172a">
+    <rect x="230" y="150" width="160" height="50" rx="25" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+    <text x="310" y="182">사용자</text>
+    <rect x="200" y="270" width="220" height="70" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+    <text x="310" y="302" font-weight="700" fill="#1d4ed8">매니저 에이전트</text>
+    <text x="310" y="326" font-size="15" fill="#334155">대화 주도권 유지</text>
+    <rect x="200" y="450" width="220" height="70" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="3"/>
+    <text x="310" y="482" font-weight="700" fill="#6d28d9">전문 에이전트</text>
+    <text x="310" y="506" font-size="15" fill="#334155">부모 대화 상태 없음</text>
+  </g>
+  <line x1="280" y1="206" x2="280" y2="262" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="340" y1="262" x2="340" y2="206" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="352" y="240" font-size="15" fill="#334155">최종 답변</text>
+  <text x="268" y="240" text-anchor="end" font-size="15" fill="#334155">요청</text>
+  <line x1="280" y1="346" x2="280" y2="442" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="340" y1="442" x2="340" y2="346" stroke="#16a34a" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="268" y="390" text-anchor="end" font-size="15" fill="#334155">도구 호출</text>
+  <text x="268" y="410" text-anchor="end" font-size="15" fill="#334155">(작업 지시문)</text>
+  <text x="352" y="400" font-size="15" fill="#166534">도구 결과</text>
+  <text x="310" y="580" text-anchor="middle" font-size="16" fill="#334155">결과는 매니저에게 돌아오고, 답은 매니저가 한다</text>
+
+  <!-- right panel -->
+  <rect x="620" y="80" width="540" height="540" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="890" y="122" text-anchor="middle" font-size="24" font-weight="700" fill="#c2410c">핸드오프 (handoff)</text>
+  <g font-size="18" text-anchor="middle" fill="#0f172a">
+    <rect x="810" y="150" width="160" height="50" rx="25" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+    <text x="890" y="182">사용자</text>
+    <rect x="650" y="270" width="200" height="70" rx="12" fill="#ffedd5" stroke="#ea580c" stroke-width="3"/>
+    <text x="750" y="302" font-weight="700" fill="#c2410c">분류 에이전트</text>
+    <text x="750" y="326" font-size="15" fill="#334155">요청을 보고 라우팅</text>
+    <rect x="930" y="270" width="200" height="70" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="3"/>
+    <text x="1030" y="302" font-weight="700" fill="#6d28d9">전문 에이전트</text>
+    <text x="1030" y="326" font-size="15" fill="#334155">대화를 이어받음</text>
+  </g>
+  <line x1="850" y1="200" x2="770" y2="262" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="790" y="222" text-anchor="end" font-size="15" fill="#334155">요청</text>
+  <line x1="856" y1="305" x2="922" y2="305" stroke="#ea580c" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="1030" y1="262" x2="950" y2="206" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="1000" y="222" font-size="15" fill="#334155">직접 답변</text>
+  <g font-size="16" text-anchor="middle" fill="#334155">
+    <rect x="660" y="400" width="460" height="130" rx="10" fill="#fff7ed" stroke="#fdba74" stroke-width="2"/>
+    <text x="890" y="434" font-family="monospace" font-size="17" fill="#9a3412">transfer_to_refund_agent</text>
+    <text x="890" y="464">핸드오프도 LLM에게는 도구 하나로 보인다</text>
+    <text x="890" y="492">넘겨받은 에이전트는 이전 대화 기록 전체를 본다</text>
+    <text x="890" y="518">제어권은 자동으로 돌아오지 않는다</text>
+  </g>
+  <line x1="890" y1="392" x2="890" y2="316" stroke="#fdba74" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="890" y="580" text-anchor="middle" font-size="16" fill="#334155">대화 자체가 전문 에이전트로 넘어간다</text>
+</svg>
