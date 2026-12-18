@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="530" viewBox="0 0 1200 530" font-family="sans-serif">
+<rect width="1200" height="530" fill="#f8fafc"/>
+<text x="600.0" y="50" text-anchor="middle" font-size="26" font-weight="bold" fill="#0f172a">방어 무력화(Defense Impairment, TA0112) 기법 지도</text>
+<text x="600.0" y="84" text-anchor="middle" font-size="17" fill="#475569">ATT&amp;CK v20.1 Enterprise · 기법 18개 · 하위 기법 39개</text>
+<rect x="40" y="112" width="360" height="191" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<path d="M40 148 H400" stroke="#2563eb" stroke-width="1.5"/>
+<text x="52" y="140" font-size="18" font-weight="bold" fill="#1e3a8a">보안 도구·로그</text>
+<text x="52" y="174" font-size="16" font-weight="bold" fill="#1e3a8a">T1685 도구 비활성화·수정</text>
+<text x="52" y="201" font-size="16" fill="#1e3a8a">T1686 시스템 방화벽 비활성화·수정</text>
+<text x="52" y="228" font-size="16" fill="#1e3a8a">T1690 명령 기록 차단</text>
+<text x="52" y="255" font-size="16" fill="#1e3a8a">T1688 안전 모드 부팅</text>
+<text x="52" y="282" font-size="16" fill="#1e3a8a">T1687 방어 무력화용 익스플로잇</text>
+<rect x="420" y="112" width="360" height="191" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<path d="M420 148 H780" stroke="#16a34a" stroke-width="1.5"/>
+<text x="432" y="140" font-size="18" font-weight="bold" fill="#14532d">신뢰·인증 체계</text>
+<text x="432" y="174" font-size="16" font-weight="bold" fill="#14532d">T1553 신뢰 제어 무력화</text>
+<text x="432" y="201" font-size="16" fill="#14532d">T1556 인증 과정 수정 *</text>
+<text x="432" y="228" font-size="16" fill="#14532d">T1207 비인가 도메인 컨트롤러</text>
+<text x="432" y="255" font-size="16" fill="#14532d">T1484 도메인·테넌트 정책 수정 *</text>
+<text x="432" y="282" font-size="16" fill="#14532d">T1689 다운그레이드 공격</text>
+<rect x="800" y="112" width="360" height="137" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<path d="M800 148 H1160" stroke="#d97706" stroke-width="1.5"/>
+<text x="812" y="140" font-size="18" font-weight="bold" fill="#78350f">설정·권한 변경</text>
+<text x="812" y="174" font-size="16" font-weight="bold" fill="#78350f">T1112 레지스트리 수정 *</text>
+<text x="812" y="201" font-size="16" fill="#78350f">T1222 파일·디렉터리 권한 수정</text>
+<text x="812" y="228" font-size="16" fill="#78350f">T1647 plist 파일 수정</text>
+<rect x="800" y="269" width="360" height="191" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<path d="M800 305 H1160" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="812" y="297" font-size="18" font-weight="bold" fill="#4c1d95">클라우드·네트워크 장비</text>
+<text x="812" y="331" font-size="16" fill="#4c1d95">T1578 클라우드 컴퓨팅 인프라 수정</text>
+<text x="812" y="358" font-size="16" fill="#4c1d95">T1666 클라우드 리소스 계층 수정</text>
+<text x="812" y="385" font-size="16" fill="#4c1d95">T1599 네트워크 경계 연결</text>
+<text x="812" y="412" font-size="16" fill="#4c1d95">T1600 암호화 약화</text>
+<text x="812" y="439" font-size="16" fill="#4c1d95">T1601 시스템 이미지 수정</text>
+<text x="40" y="502" font-size="15" fill="#475569">굵은 글씨: ATT&amp;CK 데이터에 사용 그룹이 가장 많이 기록된 기법 3개 · *: 다른 전술에도 속하는 기법</text>
+</svg>

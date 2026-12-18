@@ -71,7 +71,7 @@ Enterprise 매트릭스의 15개 전술은 다음과 같다. "공격자의 목�
 | TA0003 | [지속성(Persistence)](/posts/tech/security/mitre-attack/persistence) | 확보한 발판을 유지한다 | 22 |
 | TA0004 | [권한 상승(Privilege Escalation)](/posts/tech/security/mitre-attack/privilege-escalation) | 더 높은 권한을 얻는다 | 13 |
 | TA0005 | [은닉(Stealth)](/posts/tech/security/mitre-attack/stealth) | 행동을 숨겨 정상 활동처럼 보이게 한다 | 31 |
-| TA0112 | 방어 무력화(Defense Impairment) | 보안 장치·파이프라인·도구를 망가뜨려 방어자가 상황을 보거나 믿지 못하게 한다 | 18 |
+| TA0112 | [방어 무력화(Defense Impairment)](/posts/tech/security/mitre-attack/defense-impairment) | 보안 장치·파이프라인·도구를 망가뜨려 방어자가 상황을 보거나 믿지 못하게 한다 | 18 |
 | TA0006 | 자격 증명 접근(Credential Access) | 계정 이름과 비밀번호를 훔친다 | 18 |
 | TA0007 | 탐색(Discovery) | 침입한 환경을 파악한다 | 34 |
 | TA0008 | 측면 이동(Lateral Movement) | 환경 안의 다른 시스템으로 옮겨 간다 | 9 |
