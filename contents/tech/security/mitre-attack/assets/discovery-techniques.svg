@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="638" viewBox="0 0 1200 638" font-family="sans-serif">
+<rect width="1200" height="638" fill="#f8fafc"/>
+<text x="600.0" y="50" text-anchor="middle" font-size="26" font-weight="bold" fill="#0f172a">탐색(Discovery, TA0007) 기법 지도</text>
+<text x="600.0" y="84" text-anchor="middle" font-size="17" fill="#475569">ATT&amp;CK v20.1 Enterprise · 기법 34개 · 하위 기법 15개</text>
+<rect x="40" y="112" width="360" height="434" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<path d="M40 148 H400" stroke="#2563eb" stroke-width="1.5"/>
+<text x="52" y="140" font-size="18" font-weight="bold" fill="#1e3a8a">시스템</text>
+<text x="52" y="174" font-size="16" font-weight="bold" fill="#1e3a8a">T1082 시스템 정보</text>
+<text x="52" y="201" font-size="16" font-weight="bold" fill="#1e3a8a">T1083 파일·디렉터리</text>
+<text x="52" y="228" font-size="16" fill="#1e3a8a">T1057 프로세스</text>
+<text x="52" y="255" font-size="16" fill="#1e3a8a">T1007 시스템 서비스</text>
+<text x="52" y="282" font-size="16" fill="#1e3a8a">T1012 레지스트리 조회</text>
+<text x="52" y="309" font-size="16" fill="#1e3a8a">T1124 시스템 시간</text>
+<text x="52" y="336" font-size="16" fill="#1e3a8a">T1614 시스템 위치</text>
+<text x="52" y="363" font-size="16" fill="#1e3a8a">T1120 주변 장치</text>
+<text x="52" y="390" font-size="16" fill="#1e3a8a">T1652 장치 드라이버</text>
+<text x="52" y="417" font-size="16" fill="#1e3a8a">T1680 로컬 저장소</text>
+<text x="52" y="444" font-size="16" fill="#1e3a8a">T1010 애플리케이션 창</text>
+<text x="52" y="471" font-size="16" fill="#1e3a8a">T1217 브라우저 정보</text>
+<text x="52" y="498" font-size="16" fill="#1e3a8a">T1518 소프트웨어</text>
+<text x="52" y="525" font-size="16" fill="#1e3a8a">T1654 로그 열람</text>
+<rect x="420" y="112" width="360" height="218" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<path d="M420 148 H780" stroke="#16a34a" stroke-width="1.5"/>
+<text x="432" y="140" font-size="18" font-weight="bold" fill="#14532d">계정·권한</text>
+<text x="432" y="174" font-size="16" fill="#14532d">T1087 계정</text>
+<text x="432" y="201" font-size="16" fill="#14532d">T1069 권한 그룹</text>
+<text x="432" y="228" font-size="16" fill="#14532d">T1033 시스템 소유자·사용자</text>
+<text x="432" y="255" font-size="16" fill="#14532d">T1201 비밀번호 정책</text>
+<text x="432" y="282" font-size="16" fill="#14532d">T1615 그룹 정책</text>
+<text x="432" y="309" font-size="16" fill="#14532d">T1482 도메인 트러스트</text>
+<rect x="420" y="350" width="360" height="218" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<path d="M420 386 H780" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="432" y="378" font-size="18" font-weight="bold" fill="#4c1d95">클라우드·가상화·컨테이너</text>
+<text x="432" y="412" font-size="16" fill="#4c1d95">T1526 클라우드 서비스</text>
+<text x="432" y="439" font-size="16" fill="#4c1d95">T1538 클라우드 서비스 대시보드</text>
+<text x="432" y="466" font-size="16" fill="#4c1d95">T1580 클라우드 인프라</text>
+<text x="432" y="493" font-size="16" fill="#4c1d95">T1619 클라우드 스토리지 객체</text>
+<text x="432" y="520" font-size="16" fill="#4c1d95">T1613 컨테이너·리소스</text>
+<text x="432" y="547" font-size="16" fill="#4c1d95">T1673 가상 머신</text>
+<rect x="800" y="112" width="360" height="218" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<path d="M800 148 H1160" stroke="#d97706" stroke-width="1.5"/>
+<text x="812" y="140" font-size="18" font-weight="bold" fill="#78350f">네트워크</text>
+<text x="812" y="174" font-size="16" font-weight="bold" fill="#78350f">T1016 시스템 네트워크 설정</text>
+<text x="812" y="201" font-size="16" fill="#78350f">T1049 시스템 네트워크 연결</text>
+<text x="812" y="228" font-size="16" fill="#78350f">T1018 원격 시스템</text>
+<text x="812" y="255" font-size="16" fill="#78350f">T1046 네트워크 서비스</text>
+<text x="812" y="282" font-size="16" fill="#78350f">T1135 네트워크 공유</text>
+<text x="812" y="309" font-size="16" fill="#78350f">T1040 네트워크 스니핑 *</text>
+<rect x="800" y="350" width="360" height="110" rx="10" fill="#ffe4e6" stroke="#e11d48" stroke-width="2"/>
+<path d="M800 386 H1160" stroke="#e11d48" stroke-width="1.5"/>
+<text x="812" y="378" font-size="18" font-weight="bold" fill="#881337">분석 환경 확인</text>
+<text x="812" y="412" font-size="16" fill="#881337">T1497 가상화·샌드박스 회피 *</text>
+<text x="812" y="439" font-size="16" fill="#881337">T1622 디버거 회피 *</text>
+<text x="40" y="610" font-size="15" fill="#475569">굵은 글씨: ATT&amp;CK 데이터에 사용 그룹이 가장 많이 기록된 기법 3개 · *: 다른 전술에도 속하는 기법</text>
+</svg>
