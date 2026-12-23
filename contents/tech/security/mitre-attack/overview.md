@@ -76,7 +76,7 @@ Enterprise 매트릭스의 15개 전술은 다음과 같다. "공격자의 목�
 | TA0007 | [탐색(Discovery)](/posts/tech/security/mitre-attack/discovery) | 침입한 환경을 파악한다 | 34 |
 | TA0008 | [측면 이동(Lateral Movement)](/posts/tech/security/mitre-attack/lateral-movement) | 환경 안의 다른 시스템으로 옮겨 간다 | 9 |
 | TA0009 | [수집(Collection)](/posts/tech/security/mitre-attack/collection) | 목표에 필요한 데이터를 모은다 | 17 |
-| TA0011 | 명령 및 제어(Command and Control) | 장악한 시스템과 통신하며 조종한다 | 18 |
+| TA0011 | [명령 및 제어(Command and Control)](/posts/tech/security/mitre-attack/command-and-control) | 장악한 시스템과 통신하며 조종한다 | 18 |
 | TA0010 | 유출(Exfiltration) | 데이터를 훔쳐 낸다 | 10 |
 | TA0040 | 영향(Impact) | 시스템과 데이터를 조작·중단·파괴한다 | 15 |
 

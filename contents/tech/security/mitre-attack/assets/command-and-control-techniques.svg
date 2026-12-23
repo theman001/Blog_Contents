@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="530" viewBox="0 0 1200 530" font-family="sans-serif">
+<rect width="1200" height="530" fill="#f8fafc"/>
+<text x="600.0" y="50" text-anchor="middle" font-size="26" font-weight="bold" fill="#0f172a">명령 및 제어(Command and Control, TA0011) 기법 지도</text>
+<text x="600.0" y="84" text-anchor="middle" font-size="17" fill="#475569">ATT&amp;CK v20.1 Enterprise · 기법 18개 · 하위 기법 27개</text>
+<rect x="40" y="112" width="360" height="164" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<path d="M40 148 H400" stroke="#2563eb" stroke-width="1.5"/>
+<text x="52" y="140" font-size="18" font-weight="bold" fill="#1e3a8a">정상 트래픽에 섞기</text>
+<text x="52" y="174" font-size="16" font-weight="bold" fill="#1e3a8a">T1071 애플리케이션 계층 프로토콜</text>
+<text x="52" y="201" font-size="16" fill="#1e3a8a">T1102 웹 서비스</text>
+<text x="52" y="228" font-size="16" fill="#1e3a8a">T1219 원격 접근 도구</text>
+<text x="52" y="255" font-size="16" fill="#1e3a8a">T1659 콘텐츠 주입 *</text>
+<rect x="40" y="296" width="360" height="164" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<path d="M40 332 H400" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="52" y="324" font-size="18" font-weight="bold" fill="#4c1d95">채널 운영</text>
+<text x="52" y="358" font-size="16" font-weight="bold" fill="#4c1d95">T1105 도구 반입</text>
+<text x="52" y="385" font-size="16" fill="#4c1d95">T1008 대체 채널</text>
+<text x="52" y="412" font-size="16" fill="#4c1d95">T1104 다단계 채널</text>
+<text x="52" y="439" font-size="16" fill="#4c1d95">T1092 이동식 미디어를 통한 통신</text>
+<rect x="420" y="112" width="360" height="164" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<path d="M420 148 H780" stroke="#16a34a" stroke-width="1.5"/>
+<text x="432" y="140" font-size="18" font-weight="bold" fill="#14532d">내용 숨기기</text>
+<text x="432" y="174" font-size="16" fill="#14532d">T1001 데이터 난독화</text>
+<text x="432" y="201" font-size="16" fill="#14532d">T1132 데이터 인코딩</text>
+<text x="432" y="228" font-size="16" fill="#14532d">T1573 암호화된 채널</text>
+<text x="432" y="255" font-size="16" fill="#14532d">T1572 프로토콜 터널링</text>
+<rect x="800" y="112" width="360" height="218" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<path d="M800 148 H1160" stroke="#d97706" stroke-width="1.5"/>
+<text x="812" y="140" font-size="18" font-weight="bold" fill="#78350f">경로·인프라 숨기기</text>
+<text x="812" y="174" font-size="16" font-weight="bold" fill="#78350f">T1090 프록시</text>
+<text x="812" y="201" font-size="16" fill="#78350f">T1568 동적 해석</text>
+<text x="812" y="228" font-size="16" fill="#78350f">T1665 인프라 숨기기</text>
+<text x="812" y="255" font-size="16" fill="#78350f">T1205 트래픽 시그널링 *</text>
+<text x="812" y="282" font-size="16" fill="#78350f">T1571 비표준 포트</text>
+<text x="812" y="309" font-size="16" fill="#78350f">T1095 비애플리케이션 계층 프로토콜</text>
+<text x="40" y="502" font-size="15" fill="#475569">굵은 글씨: ATT&amp;CK 데이터에 사용 그룹이 가장 많이 기록된 기법 3개 · *: 다른 전술에도 속하는 기법</text>
+</svg>
