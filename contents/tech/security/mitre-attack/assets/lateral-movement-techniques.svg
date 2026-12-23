@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="373" viewBox="0 0 1200 373" font-family="sans-serif">
+<rect width="1200" height="373" fill="#f8fafc"/>
+<text x="600.0" y="50" text-anchor="middle" font-size="26" font-weight="bold" fill="#0f172a">측면 이동(Lateral Movement, TA0008) 기법 지도</text>
+<text x="600.0" y="84" text-anchor="middle" font-size="17" fill="#475569">ATT&amp;CK v20.1 Enterprise · 기법 9개 · 하위 기법 14개</text>
+<rect x="40" y="112" width="360" height="137" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<path d="M40 148 H400" stroke="#2563eb" stroke-width="1.5"/>
+<text x="52" y="140" font-size="18" font-weight="bold" fill="#1e3a8a">원격 서비스로 로그인</text>
+<text x="52" y="174" font-size="16" font-weight="bold" fill="#1e3a8a">T1021 원격 서비스</text>
+<text x="52" y="201" font-size="16" font-weight="bold" fill="#1e3a8a">T1550 대체 인증 수단 사용</text>
+<text x="52" y="228" font-size="16" fill="#1e3a8a">T1563 원격 서비스 세션 하이재킹</text>
+<rect x="420" y="112" width="360" height="83" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<path d="M420 148 H780" stroke="#16a34a" stroke-width="1.5"/>
+<text x="432" y="140" font-size="18" font-weight="bold" fill="#14532d">원격 서비스 공격</text>
+<text x="432" y="174" font-size="16" fill="#14532d">T1210 원격 서비스 익스플로잇</text>
+<rect x="800" y="112" width="360" height="191" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<path d="M800 148 H1160" stroke="#d97706" stroke-width="1.5"/>
+<text x="812" y="140" font-size="18" font-weight="bold" fill="#78350f">파일·도구·사람을 통한 전파</text>
+<text x="812" y="174" font-size="16" font-weight="bold" fill="#78350f">T1570 내부 도구 전송</text>
+<text x="812" y="201" font-size="16" fill="#78350f">T1072 소프트웨어 배포 도구 *</text>
+<text x="812" y="228" font-size="16" fill="#78350f">T1080 공유 콘텐츠 오염</text>
+<text x="812" y="255" font-size="16" fill="#78350f">T1091 이동식 미디어를 통한 복제 *</text>
+<text x="812" y="282" font-size="16" fill="#78350f">T1534 내부 스피어피싱</text>
+<text x="40" y="345" font-size="15" fill="#475569">굵은 글씨: ATT&amp;CK 데이터에 사용 그룹이 가장 많이 기록된 기법 3개 · *: 다른 전술에도 속하는 기법</text>
+</svg>
