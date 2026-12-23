@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" font-family="sans-serif">
+<rect width="1200" height="400" fill="#f8fafc"/>
+<text x="600.0" y="50" text-anchor="middle" font-size="26" font-weight="bold" fill="#0f172a">유출(Exfiltration, TA0010) 기법 지도</text>
+<text x="600.0" y="84" text-anchor="middle" font-size="17" fill="#475569">ATT&amp;CK v20.1 Enterprise · 기법 10개 · 하위 기법 10개</text>
+<rect x="40" y="112" width="360" height="83" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<path d="M40 148 H400" stroke="#2563eb" stroke-width="1.5"/>
+<text x="52" y="140" font-size="18" font-weight="bold" fill="#1e3a8a">기존 C2 채널</text>
+<text x="52" y="174" font-size="16" font-weight="bold" fill="#1e3a8a">T1041 C2 채널을 통한 유출</text>
+<rect x="420" y="112" width="360" height="218" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<path d="M420 148 H780" stroke="#16a34a" stroke-width="1.5"/>
+<text x="432" y="140" font-size="18" font-weight="bold" fill="#14532d">별도 경로</text>
+<text x="432" y="174" font-size="16" font-weight="bold" fill="#14532d">T1048 대체 프로토콜을 통한 유출</text>
+<text x="432" y="201" font-size="16" font-weight="bold" fill="#14532d">T1567 웹 서비스를 통한 유출</text>
+<text x="432" y="228" font-size="16" fill="#14532d">T1537 클라우드 계정으로 전송</text>
+<text x="432" y="255" font-size="16" fill="#14532d">T1011 다른 네트워크 매체를 통한 유출</text>
+<text x="432" y="282" font-size="16" fill="#14532d">T1052 물리 매체를 통한 유출</text>
+<text x="432" y="309" font-size="16" fill="#14532d">T1700 AI를 이용한 유출</text>
+<rect x="800" y="112" width="360" height="137" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<path d="M800 148 H1160" stroke="#d97706" stroke-width="1.5"/>
+<text x="812" y="140" font-size="18" font-weight="bold" fill="#78350f">전송 방식 조절</text>
+<text x="812" y="174" font-size="16" fill="#78350f">T1020 자동 유출</text>
+<text x="812" y="201" font-size="16" fill="#78350f">T1029 예약 전송</text>
+<text x="812" y="228" font-size="16" fill="#78350f">T1030 데이터 전송 크기 제한</text>
+<text x="40" y="372" font-size="15" fill="#475569">굵은 글씨: ATT&amp;CK 데이터에 사용 그룹이 가장 많이 기록된 기법 3개</text>
+</svg>

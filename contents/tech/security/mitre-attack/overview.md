@@ -77,7 +77,7 @@ Enterprise 매트릭스의 15개 전술은 다음과 같다. "공격자의 목�
 | TA0008 | [측면 이동(Lateral Movement)](/posts/tech/security/mitre-attack/lateral-movement) | 환경 안의 다른 시스템으로 옮겨 간다 | 9 |
 | TA0009 | [수집(Collection)](/posts/tech/security/mitre-attack/collection) | 목표에 필요한 데이터를 모은다 | 17 |
 | TA0011 | [명령 및 제어(Command and Control)](/posts/tech/security/mitre-attack/command-and-control) | 장악한 시스템과 통신하며 조종한다 | 18 |
-| TA0010 | 유출(Exfiltration) | 데이터를 훔쳐 낸다 | 10 |
+| TA0010 | [유출(Exfiltration)](/posts/tech/security/mitre-attack/exfiltration) | 데이터를 훔쳐 낸다 | 10 |
 | TA0040 | 영향(Impact) | 시스템과 데이터를 조작·중단·파괴한다 | 15 |
 
 15개 전술을 침입이 흔히 흘러가는 순서로 묶으면 그림 2와 같다. 정찰과 자원 개발은 피해 조직 바깥에서 일어나는 준비 단계이고, 초기 접근으로 들어온 공격자는 실행·지속성·권한 상승으로 자리를 잡는다. 은닉과 방어 무력화로 탐지를 피하면서 자격 증명 접근·탐색·측면 이동으로 내부를 넓히고, 마지막으로 수집·명령 및 제어·유출·영향으로 목표를 이룬다. 이 묶음은 이해를 돕기 위한 것이고, 앞에서 설명했듯 실제 침입은 이 순서를 따르지 않는 경우가 많다.
