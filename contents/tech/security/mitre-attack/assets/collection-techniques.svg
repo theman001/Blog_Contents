@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="476" viewBox="0 0 1200 476" font-family="sans-serif">
+<rect width="1200" height="476" fill="#f8fafc"/>
+<text x="600.0" y="50" text-anchor="middle" font-size="26" font-weight="bold" fill="#0f172a">수집(Collection, TA0009) 기법 지도</text>
+<text x="600.0" y="84" text-anchor="middle" font-size="17" fill="#475569">ATT&amp;CK v20.1 Enterprise · 기법 17개 · 하위 기법 24개</text>
+<rect x="40" y="112" width="360" height="137" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<path d="M40 148 H400" stroke="#2563eb" stroke-width="1.5"/>
+<text x="52" y="140" font-size="18" font-weight="bold" fill="#1e3a8a">파일 저장소</text>
+<text x="52" y="174" font-size="16" font-weight="bold" fill="#1e3a8a">T1005 로컬 시스템 데이터</text>
+<text x="52" y="201" font-size="16" fill="#1e3a8a">T1025 이동식 미디어 데이터</text>
+<text x="52" y="228" font-size="16" fill="#1e3a8a">T1039 네트워크 공유 드라이브 데이터</text>
+<rect x="40" y="269" width="360" height="137" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<path d="M40 305 H400" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="52" y="297" font-size="18" font-weight="bold" fill="#4c1d95">모으고 묶기</text>
+<text x="52" y="331" font-size="16" fill="#4c1d95">T1119 자동 수집</text>
+<text x="52" y="358" font-size="16" font-weight="bold" fill="#4c1d95">T1074 데이터 스테이징</text>
+<text x="52" y="385" font-size="16" font-weight="bold" fill="#4c1d95">T1560 수집 데이터 압축</text>
+<rect x="420" y="112" width="360" height="164" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<path d="M420 148 H780" stroke="#16a34a" stroke-width="1.5"/>
+<text x="432" y="140" font-size="18" font-weight="bold" fill="#14532d">서비스·저장소</text>
+<text x="432" y="174" font-size="16" fill="#14532d">T1530 클라우드 스토리지 데이터</text>
+<text x="432" y="201" font-size="16" fill="#14532d">T1213 정보 저장소 데이터</text>
+<text x="432" y="228" font-size="16" fill="#14532d">T1602 설정 저장소 데이터</text>
+<text x="432" y="255" font-size="16" fill="#14532d">T1114 이메일 수집</text>
+<rect x="800" y="112" width="360" height="245" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<path d="M800 148 H1160" stroke="#d97706" stroke-width="1.5"/>
+<text x="812" y="140" font-size="18" font-weight="bold" fill="#78350f">사용자 활동 엿보기</text>
+<text x="812" y="174" font-size="16" fill="#78350f">T1056 입력 캡처 *</text>
+<text x="812" y="201" font-size="16" fill="#78350f">T1113 화면 캡처</text>
+<text x="812" y="228" font-size="16" fill="#78350f">T1115 클립보드 데이터</text>
+<text x="812" y="255" font-size="16" fill="#78350f">T1123 오디오 캡처</text>
+<text x="812" y="282" font-size="16" fill="#78350f">T1125 비디오 캡처</text>
+<text x="812" y="309" font-size="16" fill="#78350f">T1185 브라우저 세션 하이재킹</text>
+<text x="812" y="336" font-size="16" fill="#78350f">T1557 중간자 공격 *</text>
+<text x="40" y="448" font-size="15" fill="#475569">굵은 글씨: ATT&amp;CK 데이터에 사용 그룹이 가장 많이 기록된 기법 3개 · *: 다른 전술에도 속하는 기법</text>
+</svg>
