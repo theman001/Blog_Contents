@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="427" viewBox="0 0 1200 427" font-family="sans-serif">
+<rect width="1200" height="427" fill="#f8fafc"/>
+<text x="600.0" y="50" text-anchor="middle" font-size="26" font-weight="bold" fill="#0f172a">영향(Impact, TA0040) 기법 지도</text>
+<text x="600.0" y="84" text-anchor="middle" font-size="17" fill="#475569">ATT&amp;CK v20.1 Enterprise · 기법 15개 · 하위 기법 18개</text>
+<rect x="40" y="112" width="360" height="164" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<path d="M40 148 H400" stroke="#2563eb" stroke-width="1.5"/>
+<text x="52" y="140" font-size="18" font-weight="bold" fill="#1e3a8a">데이터·장치 파괴</text>
+<text x="52" y="174" font-size="16" font-weight="bold" fill="#1e3a8a">T1485 데이터 파괴</text>
+<text x="52" y="201" font-size="16" font-weight="bold" fill="#1e3a8a">T1486 영향을 위한 데이터 암호화</text>
+<text x="52" y="228" font-size="16" fill="#1e3a8a">T1561 디스크 삭제</text>
+<text x="52" y="255" font-size="16" fill="#1e3a8a">T1495 펌웨어 손상</text>
+<rect x="420" y="112" width="360" height="245" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<path d="M420 148 H780" stroke="#16a34a" stroke-width="1.5"/>
+<text x="432" y="140" font-size="18" font-weight="bold" fill="#14532d">가용성 방해</text>
+<text x="432" y="174" font-size="16" fill="#14532d">T1489 서비스 중지</text>
+<text x="432" y="201" font-size="16" fill="#14532d">T1490 시스템 복구 방해</text>
+<text x="432" y="228" font-size="16" fill="#14532d">T1529 시스템 종료·재부팅</text>
+<text x="432" y="255" font-size="16" fill="#14532d">T1531 계정 접근 제거</text>
+<text x="432" y="282" font-size="16" fill="#14532d">T1498 네트워크 서비스 거부</text>
+<text x="432" y="309" font-size="16" fill="#14532d">T1499 엔드포인트 서비스 거부</text>
+<text x="432" y="336" font-size="16" fill="#14532d">T1667 이메일 폭탄</text>
+<rect x="800" y="112" width="360" height="164" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<path d="M800 148 H1160" stroke="#d97706" stroke-width="1.5"/>
+<text x="812" y="140" font-size="18" font-weight="bold" fill="#78350f">무결성 훼손·자원 악용</text>
+<text x="812" y="174" font-size="16" fill="#78350f">T1565 데이터 조작</text>
+<text x="812" y="201" font-size="16" fill="#78350f">T1491 변조</text>
+<text x="812" y="228" font-size="16" fill="#78350f">T1496 자원 하이재킹</text>
+<text x="812" y="255" font-size="16" font-weight="bold" fill="#78350f">T1657 금전 탈취</text>
+<text x="40" y="399" font-size="15" fill="#475569">굵은 글씨: ATT&amp;CK 데이터에 사용 그룹이 가장 많이 기록된 기법 3개</text>
+</svg>
