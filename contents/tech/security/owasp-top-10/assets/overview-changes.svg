@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" font-family="sans-serif">
+<rect width="1200" height="720" fill="#f8fafc"/>
+<text x="600" y="46" font-size="26" font-weight="700" fill="#0f172a" text-anchor="middle">OWASP Top 10: 2021년판에서 2025년판으로</text>
+<text x="230" y="96" font-size="20" font-weight="700" fill="#334155" text-anchor="middle">2021</text><text x="970" y="96" font-size="20" font-weight="700" fill="#334155" text-anchor="middle">2025</text>
+<path d="M420 148 C 560 148, 640 148, 768 148" fill="none" stroke="#64748b" stroke-width="2.5"/><path d="M780 148 l-12 -6 v12 z" fill="#64748b"/>
+<path d="M420 200 C 560 200, 640 304, 768 304" fill="none" stroke="#b45309" stroke-width="2.5"/><path d="M780 304 l-12 -6 v12 z" fill="#b45309"/>
+<path d="M420 252 C 560 252, 640 356, 768 356" fill="none" stroke="#b45309" stroke-width="2.5"/><path d="M780 356 l-12 -6 v12 z" fill="#b45309"/>
+<path d="M420 304 C 560 304, 640 408, 768 408" fill="none" stroke="#b45309" stroke-width="2.5"/><path d="M780 408 l-12 -6 v12 z" fill="#b45309"/>
+<path d="M420 356 C 560 356, 640 200, 768 200" fill="none" stroke="#15803d" stroke-width="2.5"/><path d="M780 200 l-12 -6 v12 z" fill="#15803d"/>
+<path d="M420 408 C 560 408, 640 252, 768 252" fill="none" stroke="#15803d" stroke-width="2.5"/><path d="M780 252 l-12 -6 v12 z" fill="#15803d"/>
+<path d="M420 460 C 560 460, 640 460, 768 460" fill="none" stroke="#64748b" stroke-width="2.5"/><path d="M780 460 l-12 -6 v12 z" fill="#64748b"/>
+<path d="M420 512 C 560 512, 640 512, 768 512" fill="none" stroke="#64748b" stroke-width="2.5"/><path d="M780 512 l-12 -6 v12 z" fill="#64748b"/>
+<path d="M420 564 C 560 564, 640 564, 768 564" fill="none" stroke="#64748b" stroke-width="2.5"/><path d="M780 564 l-12 -6 v12 z" fill="#64748b"/>
+<path d="M420 616 C 560 616, 640 157, 768 157" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="7 6"/><path d="M780 157 l-12 -6 v12 z" fill="#dc2626"/>
+<rect x="40" y="128" width="380" height="40" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/><text x="54" y="154" font-size="16" fill="#334155"><tspan font-weight="700">A01</tspan>  불충분한 접근 제어</text>
+<rect x="40" y="180" width="380" height="40" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/><text x="54" y="206" font-size="16" fill="#334155"><tspan font-weight="700">A02</tspan>  암호학적 실패</text>
+<rect x="40" y="232" width="380" height="40" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/><text x="54" y="258" font-size="16" fill="#334155"><tspan font-weight="700">A03</tspan>  인젝션</text>
+<rect x="40" y="284" width="380" height="40" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/><text x="54" y="310" font-size="16" fill="#334155"><tspan font-weight="700">A04</tspan>  안전하지 않은 설계</text>
+<rect x="40" y="336" width="380" height="40" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/><text x="54" y="362" font-size="16" fill="#334155"><tspan font-weight="700">A05</tspan>  보안 설정 오류</text>
+<rect x="40" y="388" width="380" height="40" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/><text x="54" y="414" font-size="16" fill="#334155"><tspan font-weight="700">A06</tspan>  취약하고 오래된 구성 요소</text>
+<rect x="40" y="440" width="380" height="40" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/><text x="54" y="466" font-size="16" fill="#334155"><tspan font-weight="700">A07</tspan>  식별 및 인증 실패</text>
+<rect x="40" y="492" width="380" height="40" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/><text x="54" y="518" font-size="16" fill="#334155"><tspan font-weight="700">A08</tspan>  소프트웨어 및 데이터 무결성 실패</text>
+<rect x="40" y="544" width="380" height="40" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/><text x="54" y="570" font-size="16" fill="#334155"><tspan font-weight="700">A09</tspan>  보안 로깅 및 모니터링 실패</text>
+<rect x="40" y="596" width="380" height="40" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/><text x="54" y="622" font-size="16" fill="#334155"><tspan font-weight="700">A10</tspan>  서버 측 요청 위조(SSRF)</text>
+<rect x="780" y="128" width="380" height="40" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/><text x="794" y="154" font-size="16" fill="#1e3a8a"><tspan font-weight="700">A01</tspan>  불충분한 접근 제어</text>
+<rect x="780" y="180" width="380" height="40" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/><text x="794" y="206" font-size="16" fill="#1e3a8a"><tspan font-weight="700">A02</tspan>  보안 설정 오류</text>
+<rect x="780" y="232" width="380" height="40" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/><text x="794" y="258" font-size="16" fill="#1e3a8a"><tspan font-weight="700">A03</tspan>  소프트웨어 공급망 실패</text>
+<rect x="780" y="284" width="380" height="40" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/><text x="794" y="310" font-size="16" fill="#1e3a8a"><tspan font-weight="700">A04</tspan>  암호학적 실패</text>
+<rect x="780" y="336" width="380" height="40" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/><text x="794" y="362" font-size="16" fill="#1e3a8a"><tspan font-weight="700">A05</tspan>  인젝션</text>
+<rect x="780" y="388" width="380" height="40" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/><text x="794" y="414" font-size="16" fill="#1e3a8a"><tspan font-weight="700">A06</tspan>  안전하지 않은 설계</text>
+<rect x="780" y="440" width="380" height="40" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/><text x="794" y="466" font-size="16" fill="#1e3a8a"><tspan font-weight="700">A07</tspan>  인증 실패</text>
+<rect x="780" y="492" width="380" height="40" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/><text x="794" y="518" font-size="16" fill="#1e3a8a"><tspan font-weight="700">A08</tspan>  소프트웨어 또는 데이터 무결성 실패</text>
+<rect x="780" y="544" width="380" height="40" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/><text x="794" y="570" font-size="16" fill="#1e3a8a"><tspan font-weight="700">A09</tspan>  보안 로깅 및 알림 실패</text>
+<rect x="780" y="596" width="380" height="40" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/><text x="794" y="622" font-size="16" fill="#7f1d1d"><tspan font-weight="700">A10</tspan>  부적절한 예외 처리 (신규)</text>
+<text x="40" y="684" font-size="16" font-weight="700" fill="#15803d">초록: 순위 상승</text>
+<text x="230" y="684" font-size="16" font-weight="700" fill="#b45309">주황: 순위 하락</text>
+<text x="420" y="684" font-size="16" font-weight="700" fill="#64748b">회색: 순위 유지</text>
+<text x="610" y="684" font-size="16" font-weight="700" fill="#dc2626">빨간 점선: A01로 통합</text>
+</svg>
