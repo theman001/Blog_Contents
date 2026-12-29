@@ -1,5 +1,5 @@
 ---
-title: "alignment without control"
+title: "통제 없는 정렬"
 description: "Anthropic의 '통제 없는 정렬'이라는 구상을 두고, 문제는 AI가 좋은 가치를 갖느냐가 아니라 한 회사의 AI만 바라보게 되는 시장 구조이며, 그 위험에 이름을 붙이고 지켜보는 일은 AI를 쓰는 우리 모두의 몫이라는 사유."
 date: "2026-11-29"
 tags: ["ai", "alignment", "anthropic", "monopoly", "democracy", "essay"]
