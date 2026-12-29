@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="718" viewBox="0 0 1200 718" font-family="sans-serif">
+<rect width="1200" height="718" fill="#f8fafc"/>
+<text x="600" y="56" text-anchor="middle" font-size="32" font-weight="700" fill="#0f172a">de-Claude 움직임의 경과 (2026년 12월)</text>
+<text x="290" y="118" text-anchor="middle" font-size="22" font-weight="700" fill="#1d4ed8">Anthropic의 발표</text>
+<text x="910" y="118" text-anchor="middle" font-size="22" font-weight="700" fill="#c2410c">외부의 반응과 보도</text>
+<line x1="600" y1="140" x2="600" y2="693" stroke="#334155" stroke-width="4"/>
+<line x1="500" y1="185" x2="540" y2="185" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="60" y="150" width="440" height="70" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="80" y="180" font-size="20" font-weight="700" fill="#0f172a">Claude Conjectures 공개</text>
+<text x="80" y="206" font-size="17" fill="#334155">생물학 가설 목록과 연구 보조금 프로그램</text>
+<rect x="540" y="168" width="120" height="34" rx="17" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600" y="191" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">12월 17일</text>
+<line x1="500" y1="273" x2="540" y2="273" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="60" y="238" width="440" height="70" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="80" y="268" font-size="20" font-weight="700" fill="#0f172a">AI 연구 안전장치 확대 발표</text>
+<text x="80" y="294" font-size="17" fill="#334155">다음 Opus부터 사전학습 연구 차단 예고</text>
+<rect x="540" y="256" width="120" height="34" rx="17" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600" y="279" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">12월 18일</text>
+<line x1="660" y1="361" x2="700" y2="361" stroke="#c2410c" stroke-width="3"/>
+<rect x="700" y="326" width="440" height="70" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+<text x="720" y="356" font-size="20" font-weight="700" fill="#0f172a">구독 해지와 MITNC 1.0</text>
+<text x="720" y="382" font-size="17" fill="#334155">카네기멜런대 연구 그룹 해지, Nvidia 게시물</text>
+<rect x="540" y="344" width="120" height="34" rx="17" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600" y="367" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">12월 19일</text>
+<line x1="500" y1="449" x2="540" y2="449" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="60" y="414" width="440" height="70" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="80" y="444" font-size="20" font-weight="700" fill="#0f172a">Opus 5.6·Sonnet 5.6 출시</text>
+<text x="80" y="470" font-size="17" fill="#334155">차단 적용, Opus 5.5로 전환</text>
+<rect x="540" y="432" width="120" height="34" rx="17" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600" y="455" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">12월 21일</text>
+<line x1="660" y1="537" x2="700" y2="537" stroke="#c2410c" stroke-width="3"/>
+<rect x="700" y="502" width="440" height="70" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+<text x="720" y="532" font-size="20" font-weight="700" fill="#0f172a">Nature의 특허 관련 보도</text>
+<text x="720" y="558" font-size="17" fill="#334155">270개 가설 중 8개가 특허 출원과 관련</text>
+<rect x="540" y="520" width="120" height="34" rx="17" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600" y="543" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">12월 21일</text>
+<line x1="660" y1="625" x2="700" y2="625" stroke="#c2410c" stroke-width="3"/>
+<rect x="700" y="590" width="440" height="70" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+<text x="720" y="620" font-size="20" font-weight="700" fill="#0f172a">인디언 익스프레스 기사, MITNC 1.1</text>
+<text x="720" y="646" font-size="17" fill="#334155">라이선스가 회사 이름 대신 행위 기준으로</text>
+<rect x="540" y="608" width="120" height="34" rx="17" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600" y="631" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">12월 24일</text>
+</svg>
