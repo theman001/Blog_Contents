@@ -34,7 +34,7 @@ CWE 10개를 그대로 나열하지 않고 범주로 묶는 이유도 있다. �
 
 | 항목 | 무엇이 문제인가 | CWE 수 | 평균 발생률 |
 | --- | --- | --- | --- |
-| A01 불충분한 접근 제어(Broken Access Control) | 사용자가 허용된 권한 밖의 데이터와 기능을 쓸 수 있음 | 40개 | 3.74% |
+| [A01 불충분한 접근 제어(Broken Access Control)](/posts/tech/security/owasp-top-10/broken-access-control) | 사용자가 허용된 권한 밖의 데이터와 기능을 쓸 수 있음 | 40개 | 3.74% |
 | A02 보안 설정 오류(Security Misconfiguration) | 기본 계정, 불필요한 기능, 자세한 오류 메시지처럼 설정이 안전하지 않음 | 16개 | 3.00% |
 | A03 소프트웨어 공급망 실패(Software Supply Chain Failures) | 라이브러리, 빌드, 배포 과정의 취약점이나 악의적 변경이 들어옴 | 6개 | 5.72% |
 | A04 암호학적 실패(Cryptographic Failures) | 암호화가 없거나 약하고, 키가 노출되거나 난수를 예측할 수 있음 | 32개 | 3.80% |
@@ -154,7 +154,7 @@ OWASP Top 10:2025는 280만 개가 넘는 애플리케이션의 테스트 데이
 | 2021년판과의 차이 | A03 소프트웨어 공급망 실패로 확대, A10 부적절한 예외 처리 신설, SSRF는 A01에 통합 |
 | 함께 쓰는 자료 | 요구사항과 검증은 ASVS, 구현은 Cheat Sheet Series, 연습은 Juice Shop과 WebGoat |
 
-다음 글에서는 1위 항목인 A01 불충분한 접근 제어(Broken Access Control)를 살펴본다.
+다음 글에서는 1위 항목인 [A01 불충분한 접근 제어(Broken Access Control)](/posts/tech/security/owasp-top-10/broken-access-control)를 살펴본다.
 
 ## 출처
 
