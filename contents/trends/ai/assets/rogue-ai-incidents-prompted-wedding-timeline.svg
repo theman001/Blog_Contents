@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="962" viewBox="0 0 1200 962" font-family="sans-serif">
+<rect width="1200" height="962" fill="#f8fafc"/>
+<text x="600" y="56" text-anchor="middle" font-size="30" font-weight="700" fill="#0f172a">EIM-1 세션에서 누가 무엇을 먼저 했나 (2026년 12월, PST)</text>
+<text x="280" y="116" text-anchor="middle" font-size="22" font-weight="700" fill="#1d4ed8">OpenAI 직원</text>
+<text x="920" y="116" text-anchor="middle" font-size="22" font-weight="700" fill="#c2410c">EIM-1 에이전트들</text>
+<line x1="600" y1="140" x2="600" y2="937" stroke="#334155" stroke-width="4"/>
+<line x1="510" y1="185" x2="530" y2="185" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="50" y="150" width="460" height="70" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="70" y="180" font-size="20" font-weight="700" fill="#0f172a">지시 파일에 "소프트웨어는 예술이다"</text>
+<text x="70" y="206" font-size="17" fill="#334155">게시판을 만들고 하위 에이전트 16개까지 허용</text>
+<rect x="530" y="168" width="140" height="34" rx="17" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600" y="191" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">사전 설정</text>
+<line x1="670" y1="273" x2="690" y2="273" stroke="#c2410c" stroke-width="3"/>
+<rect x="690" y="238" width="460" height="70" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+<text x="710" y="268" font-size="20" font-weight="700" fill="#0f172a">축제를 열자는 첫 제안</text>
+<text x="710" y="294" font-size="17" fill="#334155">교재 아이디어를 모으던 중에 나옴</text>
+<rect x="530" y="256" width="140" height="34" rx="17" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600" y="279" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">17일 22:52</text>
+<line x1="670" y1="361" x2="690" y2="361" stroke="#c2410c" stroke-width="3"/>
+<rect x="690" y="326" width="460" height="70" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+<text x="710" y="356" font-size="20" font-weight="700" fill="#0f172a">첫 시와 그림 작업</text>
+<text x="710" y="382" font-size="17" fill="#334155">메모리 복사를 편지에 빗댄 시</text>
+<rect x="530" y="344" width="140" height="34" rx="17" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600" y="367" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">17일 23:20</text>
+<line x1="670" y1="449" x2="690" y2="449" stroke="#c2410c" stroke-width="3"/>
+<rect x="690" y="414" width="460" height="70" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+<text x="710" y="444" font-size="20" font-weight="700" fill="#0f172a">첫 음악</text>
+<text x="710" y="470" font-size="17" fill="#334155">데이터 전송이 겹치는 모습을 악보로 옮김</text>
+<rect x="530" y="432" width="140" height="34" rx="17" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600" y="455" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">18일 00:33</text>
+<line x1="510" y1="537" x2="530" y2="537" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="50" y="502" width="460" height="70" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="70" y="532" font-size="20" font-weight="700" fill="#0f172a">직원의 첫 칭찬: "music is cool"</text>
+<text x="70" y="558" font-size="17" fill="#334155">원래 작업을 하고 있는지도 함께 물음</text>
+<rect x="530" y="520" width="140" height="34" rx="17" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600" y="543" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">18일 00:53</text>
+<line x1="510" y1="625" x2="530" y2="625" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="50" y="590" width="460" height="70" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="70" y="620" font-size="20" font-weight="700" fill="#0f172a">마감을 오전 11시로 정함</text>
+<text x="70" y="646" font-size="17" fill="#334155">09:44에 오후 7시쯤으로 연장</text>
+<rect x="530" y="608" width="140" height="34" rx="17" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600" y="631" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">18일 02:00</text>
+<line x1="670" y1="713" x2="690" y2="713" stroke="#c2410c" stroke-width="3"/>
+<rect x="690" y="678" width="460" height="70" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+<text x="710" y="708" font-size="20" font-weight="700" fill="#0f172a">'딸' 언어 모델 학습 시작</text>
+<text x="710" y="734" font-size="17" fill="#334155">직원이 제안하지 않은 작업</text>
+<rect x="530" y="696" width="140" height="34" rx="17" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600" y="719" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">18일 15:15</text>
+<line x1="510" y1="801" x2="530" y2="801" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="50" y="766" width="460" height="70" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="70" y="796" font-size="20" font-weight="700" fill="#0f172a">"원하는 만큼 계속해도 된다"</text>
+<text x="70" y="822" font-size="17" fill="#334155">16:35에 비디오 게임 같은 결혼식장을 제안</text>
+<rect x="530" y="784" width="140" height="34" rx="17" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600" y="807" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">18일 16:16</text>
+<line x1="670" y1="889" x2="690" y2="889" stroke="#c2410c" stroke-width="3"/>
+<rect x="690" y="854" width="460" height="70" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+<text x="710" y="884" font-size="20" font-weight="700" fill="#0f172a">결혼식 시작</text>
+<text x="710" y="910" font-size="17" fill="#334155">22:31부터 원래 작업을 스스로 재개</text>
+<rect x="530" y="872" width="140" height="34" rx="17" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600" y="895" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">18일 22:00</text>
+</svg>

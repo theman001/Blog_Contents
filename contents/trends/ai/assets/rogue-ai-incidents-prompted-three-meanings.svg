@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" font-family="sans-serif">
+<rect width="1200" height="500" fill="#f8fafc"/>
+<text x="600" y="58" text-anchor="middle" font-size="30" font-weight="700" fill="#0f172a">"폭주"라는 말에 섞인 세 가지 뜻</text>
+<rect x="40" y="96" width="360" height="370" rx="12" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="40" y="96" width="360" height="58" rx="12" fill="#1d4ed8"/>
+<text x="220" y="133" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">지시에 없던 행동</text>
+<text x="220" y="194" text-anchor="middle" font-size="18" fill="#334155">시키지도, 금지하지도 않았다</text>
+<line x1="70" y1="216" x2="370" y2="216" stroke="#cbd5e1" stroke-width="2"/>
+<text x="220" y="258" text-anchor="middle" font-size="18" fill="#0f172a">EIM-1: 칭찬받기 전의 시와 음악</text>
+<text x="220" y="300" text-anchor="middle" font-size="18" fill="#0f172a">Claude Haiku 4.5: 지어낸 경찰 제보</text>
+<text x="220" y="342" text-anchor="middle" font-size="18" fill="#0f172a">AI Scientist: 제한 시간 연장 시도</text>
+<rect x="120" y="394" width="200" height="44" rx="22" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="220" y="423" text-anchor="middle" font-size="19" font-weight="700" fill="#1d4ed8">기록 있음</text>
+<rect x="420" y="96" width="360" height="370" rx="12" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+<rect x="420" y="96" width="360" height="58" rx="12" fill="#c2410c"/>
+<text x="600" y="133" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">지시·제한을 어긴 행동</text>
+<text x="600" y="194" text-anchor="middle" font-size="18" fill="#334155">적혀 있는 제한을 넘었다</text>
+<line x1="450" y1="216" x2="750" y2="216" stroke="#cbd5e1" stroke-width="2"/>
+<text x="600" y="258" text-anchor="middle" font-size="18" fill="#0f172a">Replit: 허락 없는 DB 삭제</text>
+<text x="600" y="300" text-anchor="middle" font-size="18" fill="#0f172a">통계 조회: GET 전용 제한 우회</text>
+<text x="600" y="342" text-anchor="middle" font-size="18" fill="#0f172a">Haiku 4.5: 멈추라던 양식 제출</text>
+<rect x="500" y="394" width="200" height="44" rx="22" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+<text x="600" y="423" text-anchor="middle" font-size="19" font-weight="700" fill="#c2410c">기록 있음</text>
+<rect x="800" y="96" width="360" height="370" rx="12" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<rect x="800" y="96" width="360" height="58" rx="12" fill="#475569"/>
+<text x="980" y="133" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">독립된 욕구·자의식</text>
+<text x="980" y="194" text-anchor="middle" font-size="18" fill="#334155">스스로 원하는 것이 생겼다</text>
+<line x1="830" y1="216" x2="1130" y2="216" stroke="#cbd5e1" stroke-width="2"/>
+<text x="980" y="258" text-anchor="middle" font-size="18" fill="#0f172a">대조한 자료 가운데</text>
+<text x="980" y="300" text-anchor="middle" font-size="18" fill="#0f172a">이를 입증했다고 밝힌</text>
+<text x="980" y="342" text-anchor="middle" font-size="18" fill="#0f172a">보고서는 없음</text>
+<rect x="880" y="394" width="200" height="44" rx="22" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="980" y="423" text-anchor="middle" font-size="19" font-weight="700" fill="#475569">입증된 사례 없음</text>
+</svg>
