@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" font-family="sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="620" fill="#ffffff"/>
+
+  <text x="200" y="56" font-size="24" font-weight="700" text-anchor="middle" fill="#475569">저장소에 없는 것</text>
+  <text x="780" y="56" font-size="24" font-weight="700" text-anchor="middle" fill="#0f172a">저장소와 결과물에 있는 것</text>
+  <line x1="400" y1="36" x2="400" y2="590" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4 8"/>
+
+  <g fill="#f8fafc" stroke="#64748b" stroke-width="2" stroke-dasharray="10 6">
+    <rect x="40" y="96" width="320" height="120" rx="12"/>
+    <rect x="40" y="296" width="320" height="120" rx="12"/>
+  </g>
+  <g fill="#0f172a" font-size="24" text-anchor="middle">
+    <text x="200" y="148">Gemini가 그린 초상화</text>
+    <text x="200" y="184" font-size="20" fill="#475569">8 · 24 · 58 · 90세의 가상 인물</text>
+    <text x="200" y="348">측정 스크립트</text>
+    <text x="200" y="384" font-size="20" fill="#475569">형태·색·주름·점을 읽는다</text>
+  </g>
+
+  <g fill="#e0f2fe" stroke="#0369a1" stroke-width="2">
+    <rect x="440" y="296" width="320" height="120" rx="12"/>
+    <rect x="440" y="96" width="320" height="120" rx="12"/>
+    <rect x="840" y="196" width="320" height="120" rx="12"/>
+    <rect x="840" y="436" width="320" height="140" rx="12"/>
+  </g>
+  <g fill="#0f172a" font-size="24" text-anchor="middle">
+    <text x="600" y="148">렌더·물리·소리 코드</text>
+    <text x="600" y="184" font-size="20" fill="#334155">TypeScript, WebGPU 셰이더</text>
+    <text x="600" y="348">수치표</text>
+    <text x="600" y="384" font-size="20" fill="#334155">주름·점·격자·점 이동량</text>
+    <text x="1000" y="248">HTML 파일 하나</text>
+    <text x="1000" y="284" font-size="20" fill="#334155">약 3.3MB (gzip 2.5MB)</text>
+    <text x="1000" y="482">방문자의 브라우저</text>
+    <text x="1000" y="520" font-size="20" fill="#334155">워커가 머리·피부·털을 만들고</text>
+    <text x="1000" y="550" font-size="20" fill="#334155">GPU가 매 프레임 그린다</text>
+  </g>
+
+  <g fill="none" stroke="#334155" stroke-width="3" marker-end="url(#a)">
+    <path d="M200 216V290"/>
+    <path d="M360 356H434"/>
+    <path d="M760 156H800V236H834"/>
+    <path d="M760 356H800V276H834"/>
+    <path d="M1000 316V430"/>
+  </g>
+</svg>
