@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1008" viewBox="0 0 1200 1008" font-family="sans-serif">
+<rect width="1200" height="1008" fill="#f8fafc"/>
+<text x="600" y="56" text-anchor="middle" font-size="32" font-weight="700" fill="#0f172a">마커스의 글을 둘러싼 경과 (2026년 12월)</text>
+<text x="290" y="112" text-anchor="middle" font-size="22" font-weight="700" fill="#1d4ed8">Anthropic과 직원</text>
+<text x="910" y="112" text-anchor="middle" font-size="22" font-weight="700" fill="#c2410c">외부의 분석과 반응</text>
+<line x1="600" y1="134" x2="600" y2="984" stroke="#334155" stroke-width="4"/>
+<line x1="500" y1="179" x2="540" y2="179" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="60" y="144" width="440" height="70" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="80" y="174" font-size="20" font-weight="700" fill="#0f172a">기기 검사 시험 시작</text>
+<text x="80" y="200" font-size="17" fill="#334155">개인 요금제 일부의 Claude Desktop</text>
+<rect x="540" y="162" width="120" height="34" rx="17" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600" y="185" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">12월 15일</text>
+<line x1="500" y1="271" x2="540" y2="271" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="60" y="236" width="440" height="70" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="80" y="266" font-size="20" font-weight="700" fill="#0f172a">Claude Conjectures 공개</text>
+<text x="80" y="292" font-size="17" fill="#334155">생물학 가설 목록과 지원 약관</text>
+<rect x="540" y="254" width="120" height="34" rx="17" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600" y="277" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">12월 17일</text>
+<line x1="660" y1="363" x2="700" y2="363" stroke="#c2410c" stroke-width="3"/>
+<rect x="700" y="328" width="440" height="70" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+<text x="720" y="358" font-size="20" font-weight="700" fill="#0f172a">METR 평가 보고서 2건</text>
+<text x="720" y="384" font-size="17" fill="#334155">내부 에이전트 감시의 허점 지적</text>
+<rect x="540" y="346" width="120" height="34" rx="17" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600" y="369" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">12월 22일</text>
+<line x1="660" y1="455" x2="700" y2="455" stroke="#c2410c" stroke-width="3"/>
+<rect x="700" y="420" width="440" height="70" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+<text x="720" y="450" font-size="20" font-weight="700" fill="#0f172a">Umber Finch 분석 작성</text>
+<text x="720" y="476" font-size="17" fill="#334155">LiteLoaderCC 개발자의 역분석</text>
+<rect x="540" y="438" width="120" height="34" rx="17" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600" y="461" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">12월 25일</text>
+<line x1="500" y1="547" x2="540" y2="547" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="60" y="512" width="440" height="70" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="80" y="542" font-size="20" font-weight="700" fill="#0f172a">시험 확인과 중단 발표</text>
+<text x="80" y="568" font-size="17" fill="#334155">직원의 삭제 게시물에 동료가 반대 표명</text>
+<rect x="540" y="530" width="120" height="34" rx="17" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600" y="553" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">12월 27일</text>
+<line x1="660" y1="639" x2="700" y2="639" stroke="#c2410c" stroke-width="3"/>
+<rect x="700" y="604" width="440" height="70" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+<text x="720" y="634" font-size="20" font-weight="700" fill="#0f172a">#DeClaude 연구 도용 의혹</text>
+<text x="720" y="660" font-size="17" fill="#334155">삭제 게시물 캡처도 확산</text>
+<rect x="540" y="622" width="120" height="34" rx="17" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600" y="645" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">12월 27일</text>
+<line x1="660" y1="731" x2="700" y2="731" stroke="#c2410c" stroke-width="3"/>
+<rect x="700" y="696" width="440" height="70" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+<text x="720" y="726" font-size="20" font-weight="700" fill="#0f172a">게리 마커스의 글</text>
+<text x="720" y="752" font-size="17" fill="#334155">네 가지 소식과 에이전트 통제 문제</text>
+<rect x="540" y="714" width="120" height="34" rx="17" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600" y="737" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">12월 28일</text>
+<line x1="500" y1="823" x2="540" y2="823" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="60" y="788" width="440" height="70" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="80" y="818" font-size="20" font-weight="700" fill="#0f172a">지원 문서 공개와 사과</text>
+<text x="80" y="844" font-size="17" fill="#334155">수집 항목 공개, 모바일 앱도 해당</text>
+<rect x="540" y="806" width="120" height="34" rx="17" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600" y="829" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">12월 29일</text>
+<line x1="660" y1="915" x2="700" y2="915" stroke="#c2410c" stroke-width="3"/>
+<rect x="700" y="880" width="440" height="70" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+<text x="720" y="910" font-size="20" font-weight="700" fill="#0f172a">제안 집단소송 제기</text>
+<text x="720" y="936" font-size="17" fill="#334155">원고 측 로펌의 발표</text>
+<rect x="540" y="898" width="120" height="34" rx="17" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600" y="921" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">12월 30일</text>
+</svg>
