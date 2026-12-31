@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" font-family="sans-serif">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1200" height="620" fill="#f8fafc"/>
+<text x="600" y="50" text-anchor="middle" font-size="30" font-weight="700" fill="#0f172a">GRPO와 검증 가능한 보상</text>
+<rect x="40" y="260" width="170" height="90" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="125" y="297.48" text-anchor="middle" font-size="18" font-weight="700" fill="#1e40af">문제</text>
+<text x="125" y="325.48" text-anchor="middle" font-size="18" font-weight="400" fill="#334155">정답 있음</text>
+<rect x="270" y="260" width="170" height="90" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text x="355" y="297.48" text-anchor="middle" font-size="18" font-weight="700" fill="#5b21b6">정책 모델</text>
+<text x="355" y="325.48" text-anchor="middle" font-size="18" font-weight="400" fill="#334155">답 4개 생성</text>
+<path d="M210,305 H266" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M440,305 C475,305 470,154 506,154" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="510" y="118" width="150" height="72" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="2.5"/>
+<text x="585" y="160.48" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">답 1</text>
+<path d="M660,154 H706" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="710" y="118" width="170" height="72" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+<text x="795" y="146.48" text-anchor="middle" font-size="18" font-weight="700" fill="#166534">보상 1</text>
+<text x="795" y="174.48" text-anchor="middle" font-size="18" font-weight="400" fill="#334155">정답</text>
+<path d="M880,154 H926" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="930" y="118" width="230" height="72" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+<text x="1045" y="146.48" text-anchor="middle" font-size="18" font-weight="700" fill="#166534">이점 +1.73</text>
+<text x="1045" y="174.48" text-anchor="middle" font-size="18" font-weight="400" fill="#334155">확률 올림</text>
+<path d="M440,305 C475,305 470,258 506,258" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="510" y="222" width="150" height="72" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="2.5"/>
+<text x="585" y="264.48" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">답 2</text>
+<path d="M660,258 H706" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="710" y="222" width="170" height="72" rx="12" fill="#fee2e2" stroke="#dc2626" stroke-width="2.5"/>
+<text x="795" y="250.48" text-anchor="middle" font-size="18" font-weight="700" fill="#991b1b">보상 0</text>
+<text x="795" y="278.48" text-anchor="middle" font-size="18" font-weight="400" fill="#334155">오답</text>
+<path d="M880,258 H926" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="930" y="222" width="230" height="72" rx="12" fill="#fee2e2" stroke="#dc2626" stroke-width="2.5"/>
+<text x="1045" y="250.48" text-anchor="middle" font-size="18" font-weight="700" fill="#991b1b">이점 -0.58</text>
+<text x="1045" y="278.48" text-anchor="middle" font-size="18" font-weight="400" fill="#334155">확률 내림</text>
+<path d="M440,305 C475,305 470,362 506,362" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="510" y="326" width="150" height="72" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="2.5"/>
+<text x="585" y="368.48" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">답 3</text>
+<path d="M660,362 H706" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="710" y="326" width="170" height="72" rx="12" fill="#fee2e2" stroke="#dc2626" stroke-width="2.5"/>
+<text x="795" y="354.48" text-anchor="middle" font-size="18" font-weight="700" fill="#991b1b">보상 0</text>
+<text x="795" y="382.48" text-anchor="middle" font-size="18" font-weight="400" fill="#334155">오답</text>
+<path d="M880,362 H926" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="930" y="326" width="230" height="72" rx="12" fill="#fee2e2" stroke="#dc2626" stroke-width="2.5"/>
+<text x="1045" y="354.48" text-anchor="middle" font-size="18" font-weight="700" fill="#991b1b">이점 -0.58</text>
+<text x="1045" y="382.48" text-anchor="middle" font-size="18" font-weight="400" fill="#334155">확률 내림</text>
+<path d="M440,305 C475,305 470,466 506,466" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="510" y="430" width="150" height="72" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="2.5"/>
+<text x="585" y="472.48" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">답 4</text>
+<path d="M660,466 H706" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="710" y="430" width="170" height="72" rx="12" fill="#fee2e2" stroke="#dc2626" stroke-width="2.5"/>
+<text x="795" y="458.48" text-anchor="middle" font-size="18" font-weight="700" fill="#991b1b">보상 0</text>
+<text x="795" y="486.48" text-anchor="middle" font-size="18" font-weight="400" fill="#334155">오답</text>
+<path d="M880,466 H926" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="930" y="430" width="230" height="72" rx="12" fill="#fee2e2" stroke="#dc2626" stroke-width="2.5"/>
+<text x="1045" y="458.48" text-anchor="middle" font-size="18" font-weight="700" fill="#991b1b">이점 -0.58</text>
+<text x="1045" y="486.48" text-anchor="middle" font-size="18" font-weight="400" fill="#334155">확률 내림</text>
+<text x="795" y="100" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">검증기</text>
+<text x="1045" y="100" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">그룹 평균 기준 정규화</text>
+<path d="M1045,502 V560 H355 V354" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="700" y="590" text-anchor="middle" font-size="18" font-weight="400" fill="#334155">가중치 갱신 (critic 모델 없음)</text>
+</svg>

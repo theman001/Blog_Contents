@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="610" viewBox="0 0 1200 610" font-family="sans-serif">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1200" height="610" fill="#f8fafc"/>
+<text x="600" y="50" text-anchor="middle" font-size="30" font-weight="700" fill="#0f172a">Darwin Gödel Machine의 자기 수정 루프</text>
+<rect x="300" y="90" width="590" height="300" rx="18" fill="none" stroke="#dc2626" stroke-width="3" stroke-dasharray="10 8"/>
+<text x="595" y="122" text-anchor="middle" font-size="18" font-weight="700" fill="#991b1b">격리 샌드박스 (시간 제한, 호스트 수정 불가)</text>
+<rect x="30" y="180" width="220" height="130" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="140" y="223.48" text-anchor="middle" font-size="18" font-weight="700" fill="#1e40af">에이전트 아카이브</text>
+<text x="140" y="251.48" text-anchor="middle" font-size="18" font-weight="400" fill="#334155">지금까지 만든</text>
+<text x="140" y="279.48" text-anchor="middle" font-size="18" font-weight="400" fill="#334155">모든 버전</text>
+<rect x="330" y="180" width="230" height="130" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text x="445" y="223.48" text-anchor="middle" font-size="18" font-weight="700" fill="#5b21b6">자기 코드 수정</text>
+<text x="445" y="251.48" text-anchor="middle" font-size="18" font-weight="400" fill="#334155">부모 에이전트가</text>
+<text x="445" y="279.48" text-anchor="middle" font-size="18" font-weight="400" fill="#334155">기능을 구현</text>
+<rect x="630" y="180" width="230" height="130" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="2.5"/>
+<text x="745" y="223.48" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">벤치마크 실행</text>
+<text x="745" y="251.48" text-anchor="middle" font-size="18" font-weight="400" fill="#334155">새 에이전트가</text>
+<text x="745" y="279.48" text-anchor="middle" font-size="18" font-weight="400" fill="#334155">과제를 풀이</text>
+<rect x="940" y="180" width="230" height="130" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+<text x="1055" y="223.48" text-anchor="middle" font-size="18" font-weight="700" fill="#166534">판정</text>
+<text x="1055" y="251.48" text-anchor="middle" font-size="18" font-weight="400" fill="#334155">실행되고 코드를</text>
+<text x="1055" y="279.48" text-anchor="middle" font-size="18" font-weight="400" fill="#334155">고칠 수 있는가</text>
+<path d="M250,245 H326" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M560,245 H626" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M860,245 H936" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M1055,310 V460 H140 V314" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="440" y="446" text-anchor="middle" font-size="18" font-weight="400" fill="#334155">통과하면 아카이브에 추가, 아니면 폐기</text>
+<rect x="330" y="500" width="530" height="80" rx="12" fill="#fee2e2" stroke="#dc2626" stroke-width="2.5"/>
+<text x="595" y="532.48" text-anchor="middle" font-size="18" font-weight="700" fill="#991b1b">평가기와 평가 로그</text>
+<text x="595" y="560.48" text-anchor="middle" font-size="18" font-weight="400" fill="#334155">에이전트가 쓸 수 없어야 하는 영역</text>
+<path d="M745,500 V314" fill="none" stroke="#334155" stroke-width="2.5" stroke-dasharray="9 7" marker-end="url(#arrow)"/>
+</svg>
