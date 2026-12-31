@@ -1,8 +1,9 @@
 ---
 title: "Nobody: 브라우저가 WebGPU로 실시간 렌더링하는 가상의 얼굴"
-description: "Nobody는 브라우저가 WebGPU로 실시간 렌더링하는 실존하지 않는 남자의 얼굴이다. 볼 당기기·물·나이 조절 기능, 피부와 연조직을 계산하는 렌더링 구조, Gemini 초상화에서 측정한 값의 출처, 실행 방법과 권장 사양을 정리한다."
+description: "Nobody는 브라우저가 WebGPU로 실시간 렌더링하는 실존하지 않는 남자의 얼굴이다. 기능과 렌더링 구조, 측정값의 출처, 실행 방법, 같은 측정 방식을 담은 Claude Code 스킬 PhotoSkin을 정리한다."
 date: "2026-12-30"
-tags: ["ai", "claude-code", "webgpu", "coding-agent", "procedural-generation", "digital-human", "typescript"]
+updated: "2026-12-31"
+tags: ["ai", "claude-code", "webgpu", "coding-agent", "procedural-generation", "digital-human", "typescript", "agent-skills", "threejs"]
 author_type: "admin"
 ---
 
@@ -28,6 +29,7 @@ url: https://lab.edizegemercan.com/play/nobody/
 > - 볼 당기기, 물·손전등·헤어드라이어, 온도 조절, 8~90세 나이 변경을 지원한다.
 > - 코드는 Claude Opus 5.6이 Claude Code에서 작성했고, 얼굴 수치는 Gemini가 생성한 초상화를 측정해 넣었다.
 > - 데모를 열거나 `npm ci` 뒤 `npm run build`로 HTML 파일 하나를 만들어 실행하며, 라이선스는 MIT다.
+> - 같은 측정 방식을 담은 Claude Code 스킬 PhotoSkin은 평범한 three.js 모델의 표면을 이미지 파일 없이 코드로 만들며, 실험 단계다.
 
 ## 만져 보는 기능: 볼, 물, 온도, 나이
 
@@ -127,6 +129,65 @@ npm run build    # dist/index.html 생성
 
 주소 뒤에 `?yas=24`를 붙이면 그 나이로 시작하고, `?lang=en`으로 언어를 고른다. 지원 언어는 영어, 터키어, 스페인어, 중국어, 일본어이며 한국어는 없다. 사양이 낮으면 `?hafif=1`로 가벼운 버전을 강제할 수 있지만, 처음 여는 부담은 거의 줄지 않는다.
 
+## PhotoSkin: 같은 측정 방식을 담은 Claude Code 스킬
+
+PhotoSkin은 Nobody의 얼굴에 쓴 "그리고, 재고, 코드로 옮기는" 방식을 물체의 표면에 적용한 Claude Code 스킬로, Ediz Ege Mercan이 2026년 12월 30일 공개했다. 밋밋한 three.js 3D 모델에 나무 결, 금속의 망치 자국, 마모 같은 표면을 이미지 파일 없이 숫자 텍스트 파일과 셰이더로 입힌다. 실험 단계이며 라이선스는 MIT다.
+
+```link
+url: https://github.com/EddizEge/photoskin
+```
+
+PhotoSkin은 네 단계로 동작한다.
+
+1. **그림**: 사용자의 모델을 렌더링해 Google Gemini에게 "이 렌더와 똑같은 장면의 실제 사진"을 요청한다. 직접 찍은 사진이나 다른 생성기를 쓸 수도 있다.
+2. **측정**: 카메라 위치가 같아 렌더와 그림이 그대로 겹친다. 맞지 않는 그림은 다시 요청하고, 그림에서 빛을 걷어낸다.
+3. **표**: 색, 긁힘, 마모를 색 격자와 붓 획, 재질별 결의 세기와 방향 수치로 바꾼다.
+4. **코드**: 페이지를 열 때 셰이더가 표를 한 번 그리고, 픽셀마다 모공·결·주름을 더해 가까이서도 선명하게 만든다.
+
+![왼쪽은 단색의 방패 모델, 가운데는 Gemini가 그 렌더 위에 그린 참나무와 철 방패, 오른쪽은 수치로 다시 그린 방패](./assets/nobody-webgpu-digital-human-photoskin-steps.jpg)
+*그림 5. 평범한 모델, Gemini가 그린 그림, 텍스트와 코드로 그린 결과 (출처: [EddizEge/photoskin](https://github.com/EddizEge/photoskin), MIT 라이선스)*
+
+사진을 텍스처로 붙이는 대신, 사진을 보고 받아 적은 그리기 설명서를 브라우저에 보내는 셈이다. 다만 설명서대로 다시 그리기 때문에 결이나 모공의 선 하나하나는 사진과 다르고, 재질도 실제 물건을 스캔한 것이 아니라 생성기가 만들어 낸 것이다.
+
+### 내려받는 크기
+
+PhotoSkin이 줄이는 것은 내려받는 양이다. 아래는 참나무 방패 하나의 다섯 가지 상태(새것, 불탄 것, 얼어붙은 것, 녹슨 것, 낡은 것)를 담는 방식별 측정값이다(README 기준, RTX 4060 Ti의 Chrome, 빈 캐시, 세 번 중 중간값).
+
+| 담는 방식 | 내려받는 크기 | 20Mbit/s에서 첫 화면까지 |
+| --- | --- | --- |
+| 4096px 이미지 | 33.2MB | 15.3초 |
+| 2048px 이미지 | 8.8MB | 6.9초 |
+| 게임식 마스크와 디테일 타일 | 7.0MB | 6.5초 |
+| PhotoSkin(텍스트와 코드) | 1.2MB | 4.3초 |
+
+1Gbit/s에서는 PhotoSkin과 게임식 마스크 방식의 첫 화면 시간이 4.1초로 같다. 그래픽 카드 메모리는 줄지 않는다. 페이지가 수치를 텍스처 크기의 맵으로 다시 그려 두기 때문이다.
+
+### 되는 것과 안 되는 것
+
+PhotoSkin은 나무, 가죽, 철에서 가장 잘 되고, 유리·거울·크롬은 베낄 표면 무늬가 없어 되지 않는다. 모양은 바꾸지 않으며, 거칠기와 요철은 명암에서 추정한 값이다. 지원 대상은 three.js r163 이상의 `WebGLRenderer`이고 GLB 가져오기·내보내기는 아직 없다. Windows 11에서만 시험했다.
+
+방패 데모에서 불, 서리, 비가 번지는 규칙은 그 방패용으로 Claude Code가 따로 짠 것이다. 스킬을 설치해서 얻는 것은 표면이고, 이런 규칙은 따라오지 않는다.
+
+### 설치와 요구 사항
+
+PhotoSkin을 쓰려면 Claude Code와 그림 생성기인 Google의 `agy`(Antigravity CLI, 다른 생성기나 직접 찍은 사진으로 대신할 수 있다), Python 3.9 이상(numpy, Pillow), three.js로 모델을 보여 주는 페이지가 필요하다. 화면 자동 캡처에는 Node 22 이상과 Chrome 또는 Edge를 쓴다.
+
+- **Google 계정**: 그림은 본인 계정의 `agy`가 그린다. 유료 요금제(Pro 또는 Ultra)를 권장하며, 무료 한도로 충분한지는 확인되지 않았다.
+- **그림 수**: 첫 표면에는 최대 10장(여러 방향 6장, 재질 확대 최대 4장)이 들고, 맞지 않는 그림이 있으면 몇 장 더 요청한다.
+- **외부 전송**: 모델 화면이 Google이나 지정한 생성기로 나간다. 스킬 지침은 첫 그림 전에 장수를 알리고 동의를 받도록 정한다.
+- **얼굴**: 실존하지 않는 인물, 사용자 본인, 명시적으로 허락한 사람만 대상으로 한다. 유명인, 스톡·소셜 미디어 사진, 18세 미만 실존 인물은 쓰지 않는다는 규칙이 스킬 지침에 있다.
+
+스킬은 Claude Code가 따르는 지침과 실행 스크립트 묶음이므로, 내려받아 내용을 확인한 뒤 설치한다.
+
+```sh
+git clone https://github.com/EddizEge/photoskin.git
+less photoskin/SKILL.md          # 지침을 읽고 scripts/, helpers/도 확인한다
+mkdir -p ~/.claude/skills
+cp -r photoskin ~/.claude/skills/photoskin
+```
+
+설치한 뒤에는 Claude Code에 "make my shield model look real"처럼 요청한다.
+
 ## 정리
 
 Nobody는 이미지 파일 없이 WebGPU와 Web Audio만으로 만질 수 있는 얼굴을 그리는 웹 페이지이며, 코드와 측정값이 함께 MIT 라이선스로 공개되어 있다. 코드만으로 장면을 만든 다른 사례로는 [Abyssal Garden 소개 글](/posts/trends/ai/abyssal-garden)이 있다. Abyssal Garden은 이미지와 3D 모델 없이 지형과 생물을 절차적으로 생성하고, Nobody는 생성 초상화에서 측정한 수치표를 코드에 함께 담는다는 점이 다르다.
@@ -141,6 +202,7 @@ Nobody는 이미지 파일 없이 WebGPU와 Web Audio만으로 만질 수 있는
 | 언어·플랫폼 | TypeScript, WGSL(WebGPU 셰이더 언어), Web Audio API. WebGPU를 지원하는 브라우저 |
 | 확인한 버전 | 커밋 285b40c(2026년 12월 28일), 릴리스 태그 없음 |
 | GitHub 반응 | 공개 사흘 만에 스타 1천 개 이상 |
+| 후속 스킬 | [PhotoSkin](https://github.com/EddizEge/photoskin), MIT, 실험 단계(2026년 12월 31일 확인) |
 | 확인 날짜 | 2026년 12월 30일 |
 
 ## 출처
@@ -148,3 +210,5 @@ Nobody는 이미지 파일 없이 WebGPU와 Web Audio만으로 만질 수 있는
 - [EddizEge/nobody](https://github.com/EddizEge/nobody) (확인 2026-12-30)
 - [How Nobody was made](https://lab.edizegemercan.com/posts/how-nobody-was-made/) (확인 2026-12-30)
 - [Nobody 소개 페이지](https://lab.edizegemercan.com/posts/nobody/) (확인 2026-12-30)
+- [EddizEge/photoskin](https://github.com/EddizEge/photoskin) (확인 2026-12-31)
+- [PhotoSkin: from picture to code](https://lab.edizegemercan.com/posts/photoskin/) (확인 2026-12-31)
